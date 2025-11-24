@@ -1,0 +1,41 @@
+# COI Extraction Pipeline Requirements
+
+# Core dependencies
+openai>=1.0.0
+requests>=2.31.0
+tqdm>=4.65.0
+
+# Stage 2 enrichment
+duckduckgo-search>=3.0.0
+
+# Stage 3 canonicalization
+sentence-transformers>=2.2.0
+rapidfuzz>=3.0.0
+numpy>=1.24.0
+
+# Company name normalization
+cleanco>=2.2
+
+# Optional but recommended
+python-dotenv>=1.0.0
+
+# Standard library (included with Python)
+# - json
+# - sqlite3
+# - argparse
+# - logging
+# - pathlib
+# - concurrent.futures
+# - multiprocessing
+# - typing
+# - dataclasses
+# - xml.etree.ElementTree
+# - difflib
+# - functools
+# - collections
+# - threading
+# - time
+# - re
+# - hashlib
+# - datetime
+# - unicodedata
