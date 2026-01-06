@@ -4,7 +4,8 @@ Supporting materials for analyzing Conflict of Interest (COI) statements in biom
 
 ## Architecture
 
-![Architecture](architecture.png)
+<img width="1880" height="668" alt="pipeline" src="https://github.com/user-attachments/assets/e4d9325a-dc53-4c53-875b-6cdadf8d556d" />
+
 
 ## Pipelines
 
