@@ -586,6 +586,8 @@ def save_results_to_db(db_path: str, results: List[Dict]):
     conn.close()
 
 def main():
+    import os
+    
     parser = argparse.ArgumentParser(description='Pre-enrich companies from COI consensus output')
     parser.add_argument('--input-json', required=True, help='Input JSON with COI consensus output')
     parser.add_argument('--output-db', required=True, help='Output SQLite database')
@@ -595,16 +597,23 @@ def main():
     
     args = parser.parse_args()
     
-    # Load API key
-    config_path = Path(args.config)
-    if config_path.exists():
-        with open(config_path, 'r') as f:
-            config = json.load(f)
-            api_key = config.get('google_kg_api_key', '')
-            logger.info(f"✓ Loaded API key from {args.config}")
+    # Load API key - try .env first, then config file
+    api_key = os.getenv('GOOGLE_KG_API_KEY', '')
+    
+    if api_key:
+        logger.info(f" Loaded Google API key from .env")
     else:
-        logger.error(f"Config file not found: {args.config}")
-        return
+        # Fallback to config file
+        config_path = Path(args.config)
+        if config_path.exists():
+            with open(config_path, 'r') as f:
+                config = json.load(f)
+                api_key = config.get('google_kg_api_key', '')
+                logger.info(f"✓ Loaded API key from {args.config}")
+        else:
+            # No API key available - continue without Google KG enrichment
+            logger.warning(f" No Google KG API key found (optional). Proceeding with other APIs only.")
+            api_key = ''
     
     # Check if database exists and has data
     db_exists = Path(args.output_db).exists()
@@ -690,17 +699,20 @@ def main():
     logger.info(f"Total unique companies: {len(unique_companies)}")
     logger.info(f"Successfully processed: {len(results)}")
     
-    stats = {
-        'crossref': sum(1 for r in results if r['results']['crossref']),
-        'google_kg': sum(1 for r in results if r['results']['google_kg']),
-        'wikidata': sum(1 for r in results if r['results']['wikidata']),
-        'ror': sum(1 for r in results if r['results']['ror']),
-        'duckduckgo': sum(1 for r in results if r['results']['duckduckgo'])
-    }
-    
-    logger.info(f"\nAPI Match Rates:")
-    for api, count in stats.items():
-        logger.info(f"  {api:15s}: {count:4d} ({count/len(results)*100:.1f}%)")
+    if results:
+        stats = {
+            'crossref': sum(1 for r in results if r['results']['crossref']),
+            'google_kg': sum(1 for r in results if r['results']['google_kg']),
+            'wikidata': sum(1 for r in results if r['results']['wikidata']),
+            'ror': sum(1 for r in results if r['results']['ror']),
+            'duckduckgo': sum(1 for r in results if r['results']['duckduckgo'])
+        }
+        
+        logger.info(f"\nAPI Match Rates:")
+        for api, count in stats.items():
+            logger.info(f"  {api:15s}: {count:4d} ({count/len(results)*100:.1f}%)")
+    else:
+        logger.info(f"\nNo new companies to process - all already enriched!")
     
     logger.info(f"\nDatabase: {args.output_db}")
     logger.info(f"{'='*80}\n")

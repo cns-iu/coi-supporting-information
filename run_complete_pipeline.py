@@ -144,22 +144,49 @@ def run_stage3():
     print("="*80 + "\n")
     
     input_file = DATA_DIR / 'stage1_extracted.json'
-    input_db = DATA_DIR / 'stage2_enriched.db'
+    enrichment_db = DATA_DIR / 'stage2_enriched.db'
+    output_db = DATA_DIR / 'stage3_canonical.db'
     
-    print(f"Input JSON: {input_file}")
-    print(f"Input DB:   {input_db}")
+    print(f"Input JSON:    {input_file}")
+    print(f"Enrichment DB: {enrichment_db}")
+    print(f"Output DB:     {output_db}")
     
-    if not input_file.exists() or not input_db.exists():
-        print(f"Required inputs not found")
+    if not input_file.exists() or not enrichment_db.exists():
+        print(f"✗ Required inputs not found")
         print("  Run Stages 1 and 2 first")
         return False
     
-    # Stage 3 has hardcoded paths, so we need to modify or copy files
-    print("\nStage 3 requires modification for custom paths")
-    print("  Skipping for now - database is ready for manual canonicalization")
-    print("  To run: Modify stage3_canonicalization.py main() function")
+    start_time = time.time()
     
-    return None  # None = skipped
+    try:
+        cmd = [
+            'python',
+            str(PIPELINE_DIR / 'stage3_canonicalization.py'),
+            '--input-json', str(input_file),
+            '--output-db', str(output_db),
+            '--enrichment-db', str(enrichment_db),
+            '--workers', '4'
+        ]
+        
+        print(f"\nRunning: {' '.join(cmd)}\n")
+        result = subprocess.run(cmd, capture_output=False, text=True)
+        
+        elapsed = time.time() - start_time
+        
+        if result.returncode == 0 and output_db.exists():
+            size = output_db.stat().st_size / 1024 / 1024
+            print(f"\nStage 3 completed in {elapsed:.1f}s")
+            print(f"  Database: {size:.2f} MB")
+            return True
+        else:
+            print(f"\nStage 3 failed")
+            return False
+            
+    except Exception as e:
+        print(f"\nStage 3 error: {e}")
+        import traceback
+        traceback.print_exc()
+        return False
 
 def show_summary():
     """Show summary of all outputs"""
