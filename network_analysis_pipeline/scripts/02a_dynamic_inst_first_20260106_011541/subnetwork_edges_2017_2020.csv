@@ -1,0 +1,260 @@
+﻿"from","to","weight"
+"AbbVie","AbbVie",51
+"Amgen","Amgen",19
+"AbbVie","Amsterdam University Medical Centers",1
+"Amgen","Amsterdam University Medical Centers",1
+"Astellas Pharma","Astellas Pharma",4
+"Amsterdam University Medical Centers","AstraZeneca",2
+"AstraZeneca","AstraZeneca",139
+"Amsterdam University Medical Centers","Bayer",1
+"Bayer","Bayer",6
+"Amsterdam University Medical Centers","Biogen",4
+"Biogen","Biogen",6
+"Amsterdam University Medical Centers","Boehringer Ingelheim",4
+"Boehringer Ingelheim","Boehringer Ingelheim",1
+"Amsterdam University Medical Centers","Bristol-Myers Squibb",1
+"AstraZeneca","Bristol-Myers Squibb",1
+"Bristol-Myers Squibb","Bristol-Myers Squibb",2
+"Daiichi Sankyo","Daiichi Sankyo",8
+"AbbVie","Dana-Farber Cancer Institute",1
+"AstraZeneca","Dana-Farber Cancer Institute",2
+"Bayer","Dana-Farber Cancer Institute",3
+"Bristol-Myers Squibb","Dana-Farber Cancer Institute",6
+"Amsterdam University Medical Centers","Eli Lilly",2
+"Eli Lilly","Eli Lilly",24
+"Amsterdam University Medical Centers","Gilead Sciences",1
+"AstraZeneca","Gilead Sciences",1
+"Dana-Farber Cancer Institute","Gilead Sciences",1
+"Gilead Sciences","Gilead Sciences",17
+"Amsterdam University Medical Centers","GlaxoSmithKline",2
+"Dana-Farber Cancer Institute","GlaxoSmithKline",3
+"GlaxoSmithKline","GlaxoSmithKline",23
+"AbbVie","Harvard University",3
+"Amgen","Harvard University",6
+"AstraZeneca","Harvard University",5
+"Bayer","Harvard University",6
+"Boehringer Ingelheim","Harvard University",4
+"Bristol-Myers Squibb","Harvard University",7
+"Eli Lilly","Harvard University",2
+"Gilead Sciences","Harvard University",3
+"GlaxoSmithKline","Harvard University",4
+"AstraZeneca","Incyte",1
+"Incyte","Incyte",5
+"AbbVie","Inserm",4
+"Amgen","Inserm",4
+"Astellas Pharma","Inserm",1
+"AstraZeneca","Inserm",4
+"Bayer","Inserm",3
+"Biogen","Inserm",2
+"Boehringer Ingelheim","Inserm",3
+"Bristol-Myers Squibb","Inserm",3
+"Daiichi Sankyo","Inserm",1
+"Eli Lilly","Inserm",4
+"Gilead Sciences","Inserm",2
+"GlaxoSmithKline","Inserm",3
+"Incyte","Inserm",2
+"AbbVie","Istituti di Ricovero e Cura a Carattere Scientifico",2
+"Astellas Pharma","Istituti di Ricovero e Cura a Carattere Scientifico",2
+"AstraZeneca","Istituti di Ricovero e Cura a Carattere Scientifico",3
+"Bayer","Istituti di Ricovero e Cura a Carattere Scientifico",3
+"Biogen","Istituti di Ricovero e Cura a Carattere Scientifico",1
+"Boehringer Ingelheim","Istituti di Ricovero e Cura a Carattere Scientifico",1
+"Bristol-Myers Squibb","Istituti di Ricovero e Cura a Carattere Scientifico",2
+"Eli Lilly","Istituti di Ricovero e Cura a Carattere Scientifico",3
+"Gilead Sciences","Istituti di Ricovero e Cura a Carattere Scientifico",1
+"Amsterdam University Medical Centers","Janssen",2
+"Dana-Farber Cancer Institute","Janssen",2
+"Harvard University","Janssen",3
+"Inserm","Janssen",1
+"Istituti di Ricovero e Cura a Carattere Scientifico","Janssen",4
+"Janssen","Janssen",8
+"Amsterdam University Medical Centers","Johnson & Johnson",1
+"Harvard University","Johnson & Johnson",3
+"Istituti di Ricovero e Cura a Carattere Scientifico","Johnson & Johnson",3
+"Janssen","Johnson & Johnson",13
+"Amsterdam University Medical Centers","MSD",4
+"Harvard University","MSD",1
+"Inserm","MSD",3
+"Istituti di Ricovero e Cura a Carattere Scientifico","MSD",2
+"AbbVie","Massachusetts General Hospital",3
+"Amgen","Massachusetts General Hospital",5
+"AstraZeneca","Massachusetts General Hospital",1
+"Boehringer Ingelheim","Massachusetts General Hospital",1
+"Bristol-Myers Squibb","Massachusetts General Hospital",1
+"Janssen","Massachusetts General Hospital",1
+"Johnson & Johnson","Massachusetts General Hospital",2
+"MSD","Massachusetts General Hospital",2
+"AbbVie","Memorial Sloan Kettering Cancer Center",2
+"Amgen","Memorial Sloan Kettering Cancer Center",2
+"AstraZeneca","Memorial Sloan Kettering Cancer Center",3
+"Bristol-Myers Squibb","Memorial Sloan Kettering Cancer Center",8
+"Daiichi Sankyo","Memorial Sloan Kettering Cancer Center",1
+"Eli Lilly","Memorial Sloan Kettering Cancer Center",2
+"Incyte","Memorial Sloan Kettering Cancer Center",2
+"Janssen","Memorial Sloan Kettering Cancer Center",1
+"MSD","Memorial Sloan Kettering Cancer Center",1
+"Amsterdam University Medical Centers","Novartis",3
+"Daiichi Sankyo","Novartis",1
+"Dana-Farber Cancer Institute","Novartis",5
+"GlaxoSmithKline","Novartis",1
+"GlaxoSmithKline","Novartis",2
+"Harvard University","Novartis",14
+"Incyte","Novartis",1
+"Inserm","Novartis",7
+"Istituti di Ricovero e Cura a Carattere Scientifico","Novartis",7
+"Janssen","Novartis",1
+"Johnson & Johnson","Novartis",1
+"Massachusetts General Hospital","Novartis",5
+"Memorial Sloan Kettering Cancer Center","Novartis",7
+"Novartis","Novartis",33
+"Amsterdam University Medical Centers","Novo Nordisk",1
+"Harvard University","Novo Nordisk",1
+"Istituti di Ricovero e Cura a Carattere Scientifico","Novo Nordisk",3
+"Novo Nordisk","Novo Nordisk",20
+"Amsterdam University Medical Centers","Pfizer",1
+"Dana-Farber Cancer Institute","Pfizer",1
+"Harvard University","Pfizer",7
+"Inserm","Pfizer",4
+"Istituti di Ricovero e Cura a Carattere Scientifico","Pfizer",7
+"Massachusetts General Hospital","Pfizer",1
+"Memorial Sloan Kettering Cancer Center","Pfizer",2
+"Pfizer","Pfizer",45
+"Amsterdam University Medical Centers","Roche",5
+"Dana-Farber Cancer Institute","Roche",1
+"Harvard University","Roche",6
+"Inserm","Roche",7
+"Istituti di Ricovero e Cura a Carattere Scientifico","Roche",5
+"Memorial Sloan Kettering Cancer Center","Roche",3
+"Novartis","Roche",1
+"Roche","Roche",27
+"Amsterdam University Medical Centers","Sanofi",1
+"Dana-Farber Cancer Institute","Sanofi",1
+"Harvard University","Sanofi",3
+"Inserm","Sanofi",1
+"Istituti di Ricovero e Cura a Carattere Scientifico","Sanofi",3
+"Massachusetts General Hospital","Sanofi",2
+"Memorial Sloan Kettering Cancer Center","Sanofi",1
+"Sanofi","Sanofi",18
+"Amgen","Stanford University",1
+"Astellas Pharma","Stanford University",1
+"AstraZeneca","Stanford University",2
+"Bayer","Stanford University",1
+"Gilead Sciences","Stanford University",1
+"Janssen","Stanford University",1
+"Novartis","Stanford University",1
+"Pfizer","Stanford University",2
+"Sanofi","Stanford University",1
+"Amsterdam University Medical Centers","Takeda",1
+"Dana-Farber Cancer Institute","Takeda",3
+"Harvard University","Takeda",11
+"Inserm","Takeda",1
+"Massachusetts General Hospital","Takeda",3
+"Memorial Sloan Kettering Cancer Center","Takeda",2
+"Takeda","Takeda",6
+"AbbVie","The University of Texas MD Anderson Cancer Center",8
+"Amgen","The University of Texas MD Anderson Cancer Center",4
+"AstraZeneca","The University of Texas MD Anderson Cancer Center",5
+"Bayer","The University of Texas MD Anderson Cancer Center",7
+"Bristol-Myers Squibb","The University of Texas MD Anderson Cancer Center",8
+"Daiichi Sankyo","The University of Texas MD Anderson Cancer Center",1
+"Gilead Sciences","The University of Texas MD Anderson Cancer Center",1
+"GlaxoSmithKline","The University of Texas MD Anderson Cancer Center",8
+"Incyte","The University of Texas MD Anderson Cancer Center",5
+"Janssen","The University of Texas MD Anderson Cancer Center",1
+"Johnson & Johnson","The University of Texas MD Anderson Cancer Center",3
+"MSD","The University of Texas MD Anderson Cancer Center",1
+"Novartis","The University of Texas MD Anderson Cancer Center",15
+"Pfizer","The University of Texas MD Anderson Cancer Center",12
+"Roche","The University of Texas MD Anderson Cancer Center",2
+"Sanofi","The University of Texas MD Anderson Cancer Center",1
+"Takeda","The University of Texas MD Anderson Cancer Center",4
+"Amgen","University College London",1
+"Astellas Pharma","University College London",1
+"AstraZeneca","University College London",3
+"Bayer","University College London",4
+"Biogen","University College London",3
+"Boehringer Ingelheim","University College London",1
+"Bristol-Myers Squibb","University College London",2
+"Eli Lilly","University College London",1
+"Gilead Sciences","University College London",2
+"GlaxoSmithKline","University College London",2
+"Incyte","University College London",1
+"Janssen","University College London",1
+"Novartis","University College London",5
+"Pfizer","University College London",3
+"Roche","University College London",3
+"Takeda","University College London",2
+"AbbVie","University of Oxford",4
+"Amgen","University of Oxford",4
+"AstraZeneca","University of Oxford",3
+"Bayer","University of Oxford",3
+"Biogen","University of Oxford",2
+"Boehringer Ingelheim","University of Oxford",4
+"Bristol-Myers Squibb","University of Oxford",1
+"Eli Lilly","University of Oxford",7
+"GlaxoSmithKline","University of Oxford",4
+"Janssen","University of Oxford",5
+"Johnson & Johnson","University of Oxford",1
+"MSD","University of Oxford",1
+"Novartis","University of Oxford",1
+"Novo Nordisk","University of Oxford",3
+"Pfizer","University of Oxford",5
+"Roche","University of Oxford",3
+"Sanofi","University of Oxford",2
+"Takeda","University of Oxford",4
+"Amsterdam University Medical Centers","Merck_unknown",2
+"Dana-Farber Cancer Institute","Merck_unknown",4
+"Harvard University","Merck_unknown",4
+"Inserm","Merck_unknown",1
+"Istituti di Ricovero e Cura a Carattere Scientifico","Merck_unknown",1
+"Memorial Sloan Kettering Cancer Center","Merck_unknown",3
+"The University of Texas MD Anderson Cancer Center","Merck_unknown",6
+"University College London","Merck_unknown",2
+"University of Oxford","Merck_unknown",3
+"Dana-Farber Cancer Institute","Eisai",1
+"Harvard University","Eisai",3
+"Inserm","Eisai",1
+"Memorial Sloan Kettering Cancer Center","Eisai",2
+"The University of Texas MD Anderson Cancer Center","Eisai",3
+"Amsterdam University Medical Centers","Genentech",1
+"Dana-Farber Cancer Institute","Genentech",2
+"Harvard University","Genentech",4
+"Inserm","Genentech",1
+"Istituti di Ricovero e Cura a Carattere Scientifico","Genentech",3
+"Memorial Sloan Kettering Cancer Center","Genentech",5
+"Stanford University","Genentech",2
+"The University of Texas MD Anderson Cancer Center","Genentech",6
+"University of Oxford","Genentech",2
+"Amsterdam University Medical Centers","Celgene",5
+"AstraZeneca","Celgene",1
+"Dana-Farber Cancer Institute","Celgene",1
+"Inserm","Celgene",1
+"Istituti di Ricovero e Cura a Carattere Scientifico","Celgene",2
+"Memorial Sloan Kettering Cancer Center","Celgene",2
+"Novartis","Celgene",1
+"Stanford University","Celgene",1
+"The University of Texas MD Anderson Cancer Center","Celgene",2
+"University College London","Celgene",2
+"University of Oxford","Celgene",1
+"Harvard University","Roche Diagnostics",2
+"Massachusetts General Hospital","Roche Diagnostics",2
+"Roche","Roche Diagnostics",4
+"The University of Texas MD Anderson Cancer Center","Roche Diagnostics",1
+"University of Oxford","Roche Diagnostics",3
+"Harvard University","Genentech/Roche",2
+"Inserm","Genentech/Roche",1
+"Massachusetts General Hospital","Genentech/Roche",1
+"Memorial Sloan Kettering Cancer Center","Genentech/Roche",1
+"The University of Texas MD Anderson Cancer Center","Genentech/Roche",3
+"University College London","Genentech/Roche",1
+"University of Oxford","Genentech/Roche",1
+"Dana-Farber Cancer Institute","Exelixis",2
+"Harvard University","Exelixis",3
+"Memorial Sloan Kettering Cancer Center","Exelixis",2
+"The University of Texas MD Anderson Cancer Center","Exelixis",4
+"Dana-Farber Cancer Institute","EMD Serono",4
+"Harvard University","EMD Serono",3
+"The University of Texas MD Anderson Cancer Center","EMD Serono",4
+"Janssen","Janssen Research & Development",11
+"Memorial Sloan Kettering Cancer Center","Janssen Research & Development",1
+"The University of Texas MD Anderson Cancer Center","Janssen Research & Development",1

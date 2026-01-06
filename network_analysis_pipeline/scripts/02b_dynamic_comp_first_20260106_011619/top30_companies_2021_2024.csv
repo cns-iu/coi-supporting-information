@@ -1,0 +1,31 @@
+﻿"organization","total_count","aa_count","coi_count","type","degree"
+"Novartis",852,27,851,"Shared",946
+"AstraZeneca",888,64,888,"Shared",877
+"Pfizer",794,22,792,"Shared",801
+"Roche",589,41,586,"Shared",672
+"Sanofi",566,18,564,"Shared",654
+"Bristol-Myers Squibb",563,5,563,"Shared",621
+"Janssen",587,17,577,"Shared",614
+"Boehringer Ingelheim",553,30,535,"Shared",600
+"Eli Lilly",542,14,542,"Shared",596
+"Bayer",509,27,502,"Shared",587
+"Amgen",451,2,451,"Shared",550
+"MSD",512,7,506,"Shared",547
+"Takeda",506,24,501,"Shared",536
+"GlaxoSmithKline",434,13,434,"Shared",510
+"AbbVie",479,10,477,"Shared",495
+"Merck_unknown",389,0,389,"COI_only",447
+"Novo Nordisk",259,21,259,"Shared",353
+"Astellas Pharma",288,1,288,"Shared",335
+"Medtronic",233,2,233,"Shared",309
+"Daiichi Sankyo",249,17,249,"Shared",306
+"Gilead Sciences",239,5,239,"Shared",301
+"Eisai",193,4,192,"Shared",263
+"Abbott",192,8,191,"Shared",252
+"Ipsen",158,5,157,"Shared",249
+"Genentech",209,1,209,"Shared",241
+"Biogen",160,4,159,"Shared",214
+"Servier",148,2,147,"Shared",212
+"Celgene",174,0,174,"COI_only",205
+"Boston Scientific",127,4,127,"Shared",177
+"Kyowa Kirin",137,2,137,"Shared",172

@@ -1,0 +1,391 @@
+==============================================================================
+Network Analysis Pipeline - Full Execution
+==============================================================================
+
+Starting analysis...
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Step 1/3: Dynamic Network Analysis (Institution-First)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Attaching package: ‘igraph’
+
+The following objects are masked from ‘package:stats’:
+
+    decompose, spectrum
+
+The following object is masked from ‘package:base’:
+
+    union
+
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:igraph’:
+
+    as_data_frame, groups, union
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+✓ Common functions loaded successfully
+================================================================================ 
+Step 02a: Dynamic Network Analysis (Institution-First)
+================================================================================ 
+
+✓ Created output directory: 02a_dynamic_inst_first_20260106_011156 
+Loading network data...
+Total records with year: 102603 
+Year range: 2009 - 2024 
+
+Analyzing 4 time periods:
+  - 2009-2012 ( 2009 - 2012 )
+  - 2013-2016 ( 2013 - 2016 )
+  - 2017-2020 ( 2017 - 2020 )
+  - 2021-2024 ( 2021 - 2024 )
+
+ ============================================================ 
+Processing period: 2009-2012  ( 2009 - 2012 )
+============================================================ 
+Total records in this period (full network): 834 
+Unique edges after aggregation: 834 
+Full network: nodes = 696  edges = 801 
+Largest connected component: nodes = 322  edges = 529 
+✓ Top 30  institutions saved
+✓ Top 30  companies saved
+Initial subnetwork: nodes = 51  edges = 140 
+⚠ Found 1 isolated node(s), removing...
+Filtered subnetwork: nodes = 50  edges = 140 
+✓ Subnetwork edges saved
+Creating river plot visualization...
+✓ River plot saved: river_plot_institution_first_2009_2012.png 
+Period 2009-2012 completed
+
+
+ ============================================================ 
+Processing period: 2013-2016  ( 2013 - 2016 )
+============================================================ 
+Total records in this period (full network): 3034 
+Unique edges after aggregation: 3034 
+Full network: nodes = 1903  edges = 2747 
+Largest connected component: nodes = 1019  edges = 2103 
+✓ Top 30  institutions saved
+✓ Top 30  companies saved
+Initial subnetwork: nodes = 47  edges = 152 
+⚠ Found 1 isolated node(s), removing...
+Filtered subnetwork: nodes = 46  edges = 152 
+✓ Subnetwork edges saved
+Creating river plot visualization...
+✓ River plot saved: river_plot_institution_first_2013_2016.png 
+Period 2013-2016 completed
+
+
+ ============================================================ 
+Processing period: 2017-2020  ( 2017 - 2020 )
+============================================================ 
+Total records in this period (full network): 18295 
+Unique edges after aggregation: 18295 
+Full network: nodes = 6663  edges = 15445 
+Largest connected component: nodes = 5165  edges = 14470 
+✓ Top 30  institutions saved
+✓ Top 30  companies saved
+Initial subnetwork: nodes = 42  edges = 259 
+Filtered subnetwork: nodes = 42  edges = 259 
+✓ Subnetwork edges saved
+Creating river plot visualization...
+✓ River plot saved: river_plot_institution_first_2017_2020.png 
+Period 2017-2020 completed
+
+
+ ============================================================ 
+Processing period: 2021-2024  ( 2021 - 2024 )
+============================================================ 
+Total records in this period (full network): 80440 
+Unique edges after aggregation: 80440 
+Full network: nodes = 19031  edges = 54791 
+Largest connected component: nodes = 14496  edges = 51996 
+✓ Top 30  institutions saved
+✓ Top 30  companies saved
+Initial subnetwork: nodes = 40  edges = 317 
+Filtered subnetwork: nodes = 40  edges = 317 
+✓ Subnetwork edges saved
+Creating river plot visualization...
+✓ River plot saved: river_plot_institution_first_2021_2024.png 
+Period 2021-2024 completed
+
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+
+ ================================================================================ 
+✅ Analysis Complete!
+================================================================================ 
+
+Summary statistics:
+             period year_start year_end n_records n_unique_edges n_nodes_full
+2009-2012 2009-2012       2009     2012       834            801          696
+2013-2016 2013-2016       2013     2016      3034           2747         1903
+2017-2020 2017-2020       2017     2020     18295          15445         6663
+2021-2024 2021-2024       2021     2024     80440          54791        19031
+          n_edges_full n_nodes_main n_edges_main n_nodes_sub n_edges_sub
+2009-2012          801          322          529          50         140
+2013-2016         2747         1019         2103          46         152
+2017-2020        15445         5165        14470          42         259
+2021-2024        54791        14496        51996          40         317
+          n_top_institutions n_top_companies
+2009-2012                 30              30
+2013-2016                 30              30
+2017-2020                 30              30
+2021-2024                 30              30
+
+All results saved to: 02a_dynamic_inst_first_20260106_011156 
+
+Generated files per period:
+  - top*_institutions_*.csv: Top institutions by degree centrality
+  - top*_companies_for_institutions_*.csv: Top companies connected to top institutions
+  - subnetwork_edges_*.csv: Edge list of subnetwork
+  - river_plot_institution_first_*.png: Network visualization
+  - analysis_summary.csv: Overall summary statistics
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Step 2/3: Dynamic Network Analysis (Company-First)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Attaching package: ‘igraph’
+
+The following objects are masked from ‘package:stats’:
+
+    decompose, spectrum
+
+The following object is masked from ‘package:base’:
+
+    union
+
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:igraph’:
+
+    as_data_frame, groups, union
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+✓ Common functions loaded successfully
+================================================================================ 
+Step 02b: Dynamic Network Analysis (Company-First)
+================================================================================ 
+
+✓ Created output directory: 02b_dynamic_comp_first_20260106_011202 
+Loading network data...
+Total records with year: 102603 
+Year range: 2009 - 2024 
+
+Analyzing 4 time periods:
+  - 2009-2012 ( 2009 - 2012 )
+  - 2013-2016 ( 2013 - 2016 )
+  - 2017-2020 ( 2017 - 2020 )
+  - 2021-2024 ( 2021 - 2024 )
+
+ ============================================================ 
+Processing period: 2009-2012  ( 2009 - 2012 )
+============================================================ 
+Total records in this period (full network): 834 
+Unique edges after aggregation: 834 
+Full network: nodes = 696  edges = 801 
+Largest connected component: nodes = 322  edges = 529 
+✓ Top 30  companies saved
+✓ Top 30  institutions saved
+Initial subnetwork: nodes = 56  edges = 146 
+⚠ Found 3 isolated node(s), removing...
+Filtered subnetwork: nodes = 53  edges = 146 
+✓ Subnetwork edges saved
+Creating river plot visualization...
+✓ River plot saved: river_plot_company_first_2009_2012.png 
+Period 2009-2012 completed
+
+
+ ============================================================ 
+Processing period: 2013-2016  ( 2013 - 2016 )
+============================================================ 
+Total records in this period (full network): 3034 
+Unique edges after aggregation: 3034 
+Full network: nodes = 1903  edges = 2747 
+Largest connected component: nodes = 1019  edges = 2103 
+✓ Top 30  companies saved
+✓ Top 30  institutions saved
+Initial subnetwork: nodes = 51  edges = 224 
+⚠ Found 1 isolated node(s), removing...
+Filtered subnetwork: nodes = 50  edges = 224 
+✓ Subnetwork edges saved
+Creating river plot visualization...
+✓ River plot saved: river_plot_company_first_2013_2016.png 
+Period 2013-2016 completed
+
+
+ ============================================================ 
+Processing period: 2017-2020  ( 2017 - 2020 )
+============================================================ 
+Total records in this period (full network): 18295 
+Unique edges after aggregation: 18295 
+Full network: nodes = 6663  edges = 15445 
+Largest connected component: nodes = 5165  edges = 14470 
+✓ Top 30  companies saved
+✓ Top 30  institutions saved
+Initial subnetwork: nodes = 56  edges = 522 
+Filtered subnetwork: nodes = 56  edges = 522 
+✓ Subnetwork edges saved
+Creating river plot visualization...
+✓ River plot saved: river_plot_company_first_2017_2020.png 
+Period 2017-2020 completed
+
+
+ ============================================================ 
+Processing period: 2021-2024  ( 2021 - 2024 )
+============================================================ 
+Total records in this period (full network): 80440 
+Unique edges after aggregation: 80440 
+Full network: nodes = 19031  edges = 54791 
+Largest connected component: nodes = 14496  edges = 51996 
+✓ Top 30  companies saved
+✓ Top 30  institutions saved
+Initial subnetwork: nodes = 59  edges = 790 
+Filtered subnetwork: nodes = 59  edges = 790 
+✓ Subnetwork edges saved
+Creating river plot visualization...
+✓ River plot saved: river_plot_company_first_2021_2024.png 
+Period 2021-2024 completed
+
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+
+ ================================================================================ 
+✅ Analysis Complete!
+================================================================================ 
+
+Summary statistics:
+             period year_start year_end n_records n_unique_edges n_nodes_full
+2009-2012 2009-2012       2009     2012       834            801          696
+2013-2016 2013-2016       2013     2016      3034           2747         1903
+2017-2020 2017-2020       2017     2020     18295          15445         6663
+2021-2024 2021-2024       2021     2024     80440          54791        19031
+          n_edges_full n_nodes_main n_edges_main n_nodes_sub n_edges_sub
+2009-2012          801          322          529          53         146
+2013-2016         2747         1019         2103          50         224
+2017-2020        15445         5165        14470          56         522
+2021-2024        54791        14496        51996          59         790
+          n_top_companies n_top_institutions
+2009-2012              30                 30
+2013-2016              30                 30
+2017-2020              30                 30
+2021-2024              30                 30
+
+All results saved to: 02b_dynamic_comp_first_20260106_011202 
+
+Generated files per period:
+  - top*_companies_*.csv: Top companies by degree centrality
+  - top*_institutions_for_companies_*.csv: Top institutions connected to top companies
+  - subnetwork_edges_*.csv: Edge list of subnetwork
+  - river_plot_company_first_*.png: Network visualization
+  - analysis_summary.csv: Overall summary statistics
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Step 3/3: Static Network Analysis (MST)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Attaching package: ‘igraph’
+
+The following objects are masked from ‘package:stats’:
+
+    decompose, spectrum
+
+The following object is masked from ‘package:base’:
+
+    union
+
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:igraph’:
+
+    as_data_frame, groups, union
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+✓ Common functions loaded successfully
+================================================================================ 
+Step 03: Static MST Backbone Network (2009-2024)
+================================================================================ 
+
+✓ Created output directory: 03_static_mst_top60edges_20260106_011210 
+Loading network data...
+Total records with year: 102603 
+Year range: 2009 - 2024 
+Total records (2009-2024): 102603 
+Total edge list: 67771 
+Full network: nodes = 23363  edges = 67771 
+Largest connected component: nodes = 17839  edges = 64360 
+
+Extracting MST backbone...
+MST backbone: nodes = 17839  edges = 17838 
+
+Calculating organization statistics...
+
+✓ Selected Top 60 edges (by weight descending)
+  Weight range: [ 28 , 91 ]
+✓ Top edges saved
+Subgraph (top edges): nodes = 77  edges = 60 
+
+Calculating node positions for visualization...
+
+Creating MST backbone visualization...
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+✓ MST river plot saved: mst_backbone_top60edges.png 
+✓ Node table saved
+
+ ================================================================================ 
+✅ Static MST Network Construction Complete (Top 60 edges strategy)!
+================================================================================ 
+
+Summary statistics:
+                    period year_from year_to records_all nodes_full_all
+1 2009-2024 (Top-60-edges)      2009    2024      102603          23363
+  edges_full_all nodes_main_all edges_main_all nodes_mst_all edges_mst_all
+1          67771          17839          64360         17839         17838
+  nodes_mst_top edges_mst_top top_edges_selected
+1            77            60                 60
+
+All output files saved to: 03_static_mst_top60edges_20260106_011210 
+
+Generated files:
+  - mst_top60_edges.csv: Top 60 edges by weight
+  - mst_top60_nodes.csv: Node statistics
+  - mst_backbone_top60edges.png: MST visualization
+  - mst_summary_statistics.csv: Network summary
+
+==============================================================================
+✓ All analyses completed successfully!
+==============================================================================
+
+Output directories:
+
+View results in the outputs/ directory.

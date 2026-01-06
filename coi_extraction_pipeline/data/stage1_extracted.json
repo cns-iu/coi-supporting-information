@@ -1,0 +1,1994 @@
+[
+  {
+    "pmcid": "PMC9144712",
+    "coi_statement": "Conflicts of InterestWe confirmed that PHARCO had no role in the study\u2019s design, in the collection, analyses, or interpretation of data, in the writing of the manuscript, or in the decision to publish the results.",
+    "pubmed_authors": [
+      "Heba I. Ghamry",
+      "Asmaa A. Aboushouk",
+      "Mohamed Mohamed Soliman",
+      "Sarah M. Albogami",
+      "Hossam G. Tohamy",
+      "Osama S. El Okle",
+      "Saed A. Althobaiti",
+      "Shaymaa Rezk",
+      "Foad Farrag",
+      "Azza I. Helal",
+      "Hanan A. Ghoneim",
+      "Mustafa Shukry"
+    ],
+    "coi_authors": [],
+    "companies": [
+      {
+        "index": 1,
+        "name": "PHARCO",
+        "evidence": "PHARCO had no role",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_3",
+    "timing": {
+      "pubmed_fetch": "1.54s",
+      "author_mapping": "5.43s",
+      "company_extraction": "2.91s",
+      "total": "9.88s"
+    }
+  },
+  {
+    "pmcid": "PMC9143813",
+    "coi_statement": "Conflicts of InterestResearch Center Pharmaceutical Engineering GmbH had no role in the design of the study; in the collection, analyses, or interpretation of data; in the writing of the manuscript, or in the decision to publish the results. The author declares no conflict of interest.",
+    "pubmed_authors": [
+      "Eleonore Fr\u00f6hlich"
+    ],
+    "coi_authors": [],
+    "companies": [
+      {
+        "index": 1,
+        "name": "Research Center Pharmaceutical Engineering GmbH",
+        "evidence": "Research Center Pharmaceutical Engineering GmbH had no role",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_2",
+    "timing": {
+      "pubmed_fetch": "1.59s",
+      "author_mapping": "5.67s",
+      "company_extraction": "4.41s",
+      "total": "11.67s"
+    }
+  },
+  {
+    "pmcid": "PMC9149414",
+    "coi_statement": "Conflict of InterestAuthor HW was a temporary employee of the project team. The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+    "pubmed_authors": [
+      "Ruofan Zhang",
+      "Guowen Huang",
+      "Yuting Ren",
+      "Haifeng Wang",
+      "Yanxin Ye",
+      "Jiaqing Guo",
+      "Mengting Wang",
+      "Weiyun Zhu",
+      "Kaifan Yu"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "HW",
+        "pubmed_index": 4,
+        "pubmed_name": "Haifeng Wang",
+        "evidence": "initials match: HW corresponds to H.W. = Haifeng Wang"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_6",
+    "timing": {
+      "pubmed_fetch": "2.78s",
+      "author_mapping": "6.72s",
+      "company_extraction": "2.46s",
+      "total": "11.96s"
+    }
+  },
+  {
+    "pmcid": "PMC9140539",
+    "coi_statement": "Conflicts of InterestS.G. is a certified practitioner of the Ronnie Gardiner Method\u00ae. She was blind to the results of the evaluations of all participants and did not take part in the data analysis.",
+    "pubmed_authors": [
+      "Samira Gonzalez-Hoelling",
+      "Gloria Reig-Garcia",
+      "Carme Bertran-Noguer",
+      "Rosa Su\u00f1er-Soler"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "S.G.",
+        "pubmed_index": 1,
+        "pubmed_name": "Samira Gonzalez-Hoelling",
+        "evidence": "initials match: S.G. = Samira Gonzalez-Hoelling"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_1",
+    "timing": {
+      "pubmed_fetch": "4.00s",
+      "author_mapping": "4.98s",
+      "company_extraction": "3.97s",
+      "total": "12.95s"
+    }
+  },
+  {
+    "pmcid": "PMC9146878",
+    "coi_statement": "Conflicts of InterestThe authors declare the following competing financial interest: F.C.A., K.L.H.C., P.J.H., and T.H. are inventors on a patent application related to the cited research in [49]. The authors declare no other competing financial interest.",
+    "pubmed_authors": [
+      "Chisomo Zimphango",
+      "Farah C. Alimagham",
+      "Keri L. H. Carpenter",
+      "Peter J. Hutchinson",
+      "Tanya Hutter"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "F.C.A.",
+        "pubmed_index": 2,
+        "pubmed_name": "Farah C. Alimagham",
+        "evidence": "initials match: F.C.A. = Farah C. Alimagham"
+      },
+      {
+        "coi_name": "K.L.H.C.",
+        "pubmed_index": 3,
+        "pubmed_name": "Keri L. H. Carpenter",
+        "evidence": "initials match: K.L.H.C. = Keri L. H. Carpenter"
+      },
+      {
+        "coi_name": "P.J.H.",
+        "pubmed_index": 4,
+        "pubmed_name": "Peter J. Hutchinson",
+        "evidence": "initials match: P.J.H. = Peter J. Hutchinson"
+      },
+      {
+        "coi_name": "T.H.",
+        "pubmed_index": 5,
+        "pubmed_name": "Tanya Hutter",
+        "evidence": "initials match: T.H. = Tanya Hutter"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_4",
+    "timing": {
+      "pubmed_fetch": "1.58s",
+      "author_mapping": "13.18s",
+      "company_extraction": "2.28s",
+      "total": "17.03s"
+    }
+  },
+  {
+    "pmcid": "PMC9138867",
+    "coi_statement": "Conflicts of InterestE.S.-Y., M.R.P. and J.M. are inventors on intellectual property and patents related to the anti-cancer peptides PNC-27 and PNC-28.",
+    "pubmed_authors": [
+      "Ehsan Sarafraz-Yazdi",
+      "Stephen Mumin",
+      "Diana Cheung",
+      "Daniel Fridman",
+      "Brian Lin",
+      "Lawrence Wong",
+      "Ramon Rosal",
+      "Rebecca Rudolph",
+      "Matthew Frenkel",
+      "Anusha Thadi",
+      "William F. Morano",
+      "Wilbur B. Bowne",
+      "Matthew R. Pincus",
+      "Josef Michl"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "E.S.-Y.",
+        "pubmed_index": 1,
+        "pubmed_name": "Ehsan Sarafraz-Yazdi",
+        "evidence": "initials with hyphen match: E.S.-Y. = Ehsan Sarafraz-Yazdi"
+      },
+      {
+        "coi_name": "M.R.P.",
+        "pubmed_index": 13,
+        "pubmed_name": "Matthew R. Pincus",
+        "evidence": "initials match: M.R.P. = Matthew R. Pincus"
+      },
+      {
+        "coi_name": "J.M.",
+        "pubmed_index": 14,
+        "pubmed_name": "Josef Michl",
+        "evidence": "initials match: J.M. = Josef Michl"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_0",
+    "timing": {
+      "pubmed_fetch": "1.55s",
+      "author_mapping": "13.45s",
+      "company_extraction": "2.25s",
+      "total": "17.24s"
+    }
+  },
+  {
+    "pmcid": "PMC9150383",
+    "coi_statement": "Competing interestsS.Zan and Y.C.C have a patent application that includes some aspects of the review article. The other authors declare no conflict of interest.",
+    "pubmed_authors": [
+      "Umair Ahmed",
+      "Yao-Chuan Chang",
+      "Stefanos Zafeiropoulos",
+      "Zeinab Nassrallah",
+      "Larry Miller",
+      "Stavros Zanos"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "S.Zan",
+        "pubmed_index": 6,
+        "pubmed_name": "Stavros Zanos",
+        "evidence": "initials match (S.) and partial last name match (Zan \u2248 Zanos) => S.Zan = Stavros Zanos"
+      },
+      {
+        "coi_name": "Y.C.C",
+        "pubmed_index": 2,
+        "pubmed_name": "Yao-Chuan Chang",
+        "evidence": "initials match (Y.C.) and last name initial C corresponds to Chang => Y.C.C = Yao-Chuan Chang"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_7",
+    "timing": {
+      "pubmed_fetch": "2.87s",
+      "author_mapping": "12.61s",
+      "company_extraction": "1.91s",
+      "total": "17.40s"
+    }
+  },
+  {
+    "pmcid": "PMC9148347",
+    "coi_statement": "Competing interestsUlrich Knigge and Andreas Kjaer are inventors/holds IPR on a patent application: \u201cPET tracer for imaging of neuroendocrine tumors\u201d (WO 2013029616 A1). No other potential conflicts of interest relevant to this article exist.",
+    "pubmed_authors": [
+      "Esben Andreas Carlsen",
+      "Kristian Lindholm",
+      "Amalie Hindsholm",
+      "Mathias G\u00e6de",
+      "Claes N\u00f8hr Ladefoged",
+      "Mathias Loft",
+      "Camilla Bardram Johnbeck",
+      "Seppo Wang Langer",
+      "Peter Oturai",
+      "Ulrich Knigge",
+      "Andreas Kjaer",
+      "Flemming Littrup Andersen"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "Ulrich Knigge",
+        "pubmed_index": 10,
+        "pubmed_name": "Ulrich Knigge",
+        "evidence": "full name match: Ulrich Knigge = Ulrich Knigge"
+      },
+      {
+        "coi_name": "Andreas Kjaer",
+        "pubmed_index": 11,
+        "pubmed_name": "Andreas Kjaer",
+        "evidence": "full name match: Andreas Kjaer = Andreas Kjaer"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_5",
+    "timing": {
+      "pubmed_fetch": "5.41s",
+      "author_mapping": "8.09s",
+      "company_extraction": "4.22s",
+      "total": "17.72s"
+    }
+  },
+  {
+    "pmcid": "PMC9161146",
+    "coi_statement": "Conflict of InterestMWU and GY hold patents related to cellulose material.The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+    "pubmed_authors": [
+      "Muhammad Wajid Ullah",
+      "Mazhar Ul-Islam",
+      "Fazli Wahid",
+      "Guang Yang"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "MWU",
+        "pubmed_index": 1,
+        "pubmed_name": "Muhammad Wajid Ullah",
+        "evidence": "initials match: MWU = M.W. Ullah (Muhammad Wajid Ullah)"
+      },
+      {
+        "coi_name": "GY",
+        "pubmed_index": 4,
+        "pubmed_name": "Guang Yang",
+        "evidence": "initials match: GY = G.Y. (Guang Yang)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_3",
+    "timing": {
+      "pubmed_fetch": "0.26s",
+      "author_mapping": "10.65s",
+      "company_extraction": "4.78s",
+      "total": "15.69s"
+    }
+  },
+  {
+    "pmcid": "PMC9169714",
+    "coi_statement": "Competing interest statement: A. Singh, A. Stuart, K.B., and A.B.M. have submitted a patent application covering the uses of nanoparticles for treatment of lung diseases.",
+    "pubmed_authors": [
+      "Abhalaxmi Singh",
+      "Sreeparna Chakraborty",
+      "Sing Wan Wong",
+      "Nicole A. Hefner",
+      "Andrew Stuart",
+      "Abdul S. Qadir",
+      "Amitabha Mukhopadhyay",
+      "Kurt Bachmaier",
+      "Jae-Won Shin",
+      "Jalees Rehman",
+      "Asrar B. Malik"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "A. Singh",
+        "pubmed_index": 1,
+        "pubmed_name": "Abhalaxmi Singh",
+        "evidence": "initials match: A. Singh = Abhalaxmi Singh"
+      },
+      {
+        "coi_name": "A. Stuart",
+        "pubmed_index": 5,
+        "pubmed_name": "Andrew Stuart",
+        "evidence": "initials match: A. Stuart = Andrew Stuart"
+      },
+      {
+        "coi_name": "K.B.",
+        "pubmed_index": 8,
+        "pubmed_name": "Kurt Bachmaier",
+        "evidence": "initials match: K.B. = Kurt Bachmaier"
+      },
+      {
+        "coi_name": "A.B.M.",
+        "pubmed_index": 11,
+        "pubmed_name": "Asrar B. Malik",
+        "evidence": "initials match: A.B.M. = Asrar B. Malik"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_6",
+    "timing": {
+      "pubmed_fetch": "0.19s",
+      "author_mapping": "11.58s",
+      "company_extraction": "2.17s",
+      "total": "13.94s"
+    }
+  },
+  {
+    "pmcid": "PMC9160057",
+    "coi_statement": "Conflict of interestL.C., J.-B.R., A.N.B., and E.T. have filed an FR provisional patent (no. 2107138) based on the results reported in \u201cGaSb-based type-II interband cascade lasers grown on Si\u201d of this review article. The remaining authors declare no competing interests.",
+    "pubmed_authors": [
+      "Eric Tourni\u00e9",
+      "Laura Monge Bartolome",
+      "Marta Rio Calvo",
+      "Zeineb Loghmari",
+      "Daniel A. D\u00edaz-Thomas",
+      "Roland Teissier",
+      "Alexei N. Baranov",
+      "Laurent Cerutti",
+      "Jean-Baptiste Rodriguez"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "L.C.",
+        "pubmed_index": 8,
+        "pubmed_name": "Laurent Cerutti",
+        "evidence": "initials match: L.C. = Laurent Cerutti"
+      },
+      {
+        "coi_name": "J.-B.R.",
+        "pubmed_index": 9,
+        "pubmed_name": "Jean-Baptiste Rodriguez",
+        "evidence": "initials with hyphen match: J.-B.R. = Jean-Baptiste Rodriguez"
+      },
+      {
+        "coi_name": "A.N.B.",
+        "pubmed_index": 7,
+        "pubmed_name": "Alexei N. Baranov",
+        "evidence": "initials match: A.N.B. = Alexei N. Baranov"
+      },
+      {
+        "coi_name": "E.T.",
+        "pubmed_index": 1,
+        "pubmed_name": "Eric Tourni\u00e9",
+        "evidence": "initials match: E.T. = Eric Tourni\u00e9"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_2",
+    "timing": {
+      "pubmed_fetch": "0.21s",
+      "author_mapping": "17.98s",
+      "company_extraction": "3.57s",
+      "total": "21.77s"
+    }
+  },
+  {
+    "pmcid": "PMC9163439",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. The handling editor YL declared a past collaboration with the author EC.",
+    "pubmed_authors": [
+      "Edmund Y. M. Chung",
+      "Katie Trinh",
+      "Jennifer Li",
+      "Sebastian Hayden Hahn",
+      "Zoltan H. Endre",
+      "Natasha M. Rogers",
+      "Stephen I. Alexander"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "EC",
+        "pubmed_index": 1,
+        "pubmed_name": "Edmund Y. M. Chung",
+        "evidence": "initials match: EC corresponds to E. Chung (Edmund Y. M. Chung)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_4",
+    "timing": {
+      "pubmed_fetch": "1.29s",
+      "author_mapping": "15.71s",
+      "company_extraction": "2.35s",
+      "total": "19.35s"
+    }
+  },
+  {
+    "pmcid": "PMC9177948",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.The handling editor declared a past co-authorship with the authors.",
+    "pubmed_authors": [
+      "Alycia P. Fratzke",
+      "Erin J. van Schaik",
+      "James E. Samuel"
+    ],
+    "coi_authors": [],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_1",
+    "timing": {
+      "pubmed_fetch": "0.22s",
+      "author_mapping": "2.90s",
+      "company_extraction": "2.14s",
+      "total": "5.26s"
+    }
+  },
+  {
+    "pmcid": "PMC9178569",
+    "coi_statement": "Competing InterestsNo person from Boehringer Ingelheim, Germany, was involved in the study at any stage and publication of the manuscript.",
+    "pubmed_authors": [
+      "Fabian Kunz",
+      "Sait Sendag",
+      "Mehmet Yildiz",
+      "Klaus Failing",
+      "Axel Wehrend"
+    ],
+    "coi_authors": [],
+    "companies": [
+      {
+        "index": 1,
+        "name": "Boehringer Ingelheim, Germany",
+        "evidence": "No person from Boehringer Ingelheim, Germany, was involved",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_2",
+    "timing": {
+      "pubmed_fetch": "0.19s",
+      "author_mapping": "1.93s",
+      "company_extraction": "3.10s",
+      "total": "5.21s"
+    }
+  },
+  {
+    "pmcid": "PMC9179576",
+    "coi_statement": "Conflicts of InterestThe funder had no role in the study design, data collection, data analysis, data interpretation, or writing of the report.",
+    "pubmed_authors": [
+      "Lifeng Xu",
+      "Chun Yang",
+      "Feng Zhang",
+      "Xuan Cheng",
+      "Yi Wei",
+      "Shixiao Fan",
+      "Minghui Liu",
+      "Xiaopeng He",
+      "Jiali Deng",
+      "Tianshu Xie",
+      "Xiaomin Wang",
+      "Ming Liu",
+      "Bin Song"
+    ],
+    "coi_authors": [],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_4",
+    "timing": {
+      "pubmed_fetch": "0.20s",
+      "author_mapping": "1.12s",
+      "company_extraction": "2.14s",
+      "total": "3.45s"
+    }
+  },
+  {
+    "pmcid": "PMC9174943",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. The handling editor AM declared a past collaboration with the author RV.",
+    "pubmed_authors": [
+      "Ricardo Vejarano",
+      "Mariano Luj\u00e1n-Corro"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "RV",
+        "pubmed_index": 1,
+        "pubmed_name": "Ricardo Vejarano",
+        "evidence": "initials match: RV = Ricardo Vejarano"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_0",
+    "timing": {
+      "pubmed_fetch": "0.22s",
+      "author_mapping": "8.74s",
+      "company_extraction": "2.60s",
+      "total": "11.56s"
+    }
+  },
+  {
+    "pmcid": "PMC9178582",
+    "coi_statement": "Competing InterestsThe authors has no competing interest with Biomedchem Research Enterprise, Russia. Also, no person from Biomedchem Researh and Production Enterprise were involved at any stage of the study and publication.",
+    "pubmed_authors": [
+      "Ayrat Khabirov",
+      "Ruzil Avzalov",
+      "Gulnara Tsapalova",
+      "Alexandra Andreeva",
+      "Almaz Basharov"
+    ],
+    "coi_authors": [],
+    "companies": [
+      {
+        "index": 1,
+        "name": "Biomedchem Research Enterprise, Russia",
+        "evidence": "no competing interest with Biomedchem Research Enterprise, Russia",
+        "validation_warning": ""
+      },
+      {
+        "index": 2,
+        "name": "Biomedchem Researh and Production Enterprise",
+        "evidence": "no person from Biomedchem Researh and Production Enterprise",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_3",
+    "timing": {
+      "pubmed_fetch": "0.39s",
+      "author_mapping": "2.96s",
+      "company_extraction": "5.21s",
+      "total": "8.55s"
+    }
+  },
+  {
+    "pmcid": "PMC9168884",
+    "coi_statement": "Conflict of InterestNN, SS, SR, RCD, and AB have specific interest in detailed documentation, characterization and whole genome sequencing of the paper plant and scientific method of preservation of ancient scriptures of Buddhist script written on hand-made paper in monasteries. The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+    "pubmed_authors": [
+      "Muzamil Ahmad Rather",
+      "Anutee Dolley",
+      "Nabajit Hazarika",
+      "Vimha Ritse",
+      "Kuladip Sarma",
+      "Latonglila Jamir",
+      "Siddhartha Shankar Satapathy",
+      "Suvendra Kumar Ray",
+      "Ramesh Chandra Deka",
+      "Ajaya Kumar Biswal",
+      "Robin Doley",
+      "Manabendra Mandal",
+      "Nima D. Namsa"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "NN",
+        "pubmed_index": 13,
+        "pubmed_name": "Nima D. Namsa",
+        "evidence": "initials match: first name N and last name Namsa (N.) give NN"
+      },
+      {
+        "coi_name": "SS",
+        "pubmed_index": 7,
+        "pubmed_name": "Siddhartha Shankar Satapathy",
+        "evidence": "initials match: Siddhartha Shankar \u2192 S.S."
+      },
+      {
+        "coi_name": "SR",
+        "pubmed_index": 8,
+        "pubmed_name": "Suvendra Kumar Ray",
+        "evidence": "initial + last name match: Suvendra (S.) and Ray (R) \u2192 SR"
+      },
+      {
+        "coi_name": "RCD",
+        "pubmed_index": 9,
+        "pubmed_name": "Ramesh Chandra Deka",
+        "evidence": "full initials match: Ramesh Chandra Deka \u2192 R.C.D."
+      },
+      {
+        "coi_name": "AB",
+        "pubmed_index": 10,
+        "pubmed_name": "Ajaya Kumar Biswal",
+        "evidence": "initial + last name match: Ajaya (A.) and Biswal (B) \u2192 AB"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_5",
+    "timing": {
+      "pubmed_fetch": "0.18s",
+      "author_mapping": "31.78s",
+      "company_extraction": "3.12s",
+      "total": "35.09s"
+    }
+  },
+  {
+    "pmcid": "PMC9190144",
+    "coi_statement": "Competing interestsDr. Abdul Sadiq and Dr. Muhammad Ayaz are the editorial board members in this journal. All other authors declare that they have no competing interest.",
+    "pubmed_authors": [
+      "Mater H. Mahnashi",
+      "Yahya S. Alqahtani",
+      "Ali O. Alqarni",
+      "Bandar A. Alyami",
+      "Omaish S. Alqahtani",
+      "Muhammad Saeed Jan",
+      "Fida Hussain",
+      "Zia Ul Islam",
+      "Farhat Ullah",
+      "Muhammad Ayaz",
+      "Muhammad Abbas",
+      "Umer Rashid",
+      "Abdul Sadiq"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "Dr. Abdul Sadiq",
+        "pubmed_index": 13,
+        "pubmed_name": "Abdul Sadiq",
+        "evidence": "full name match: Dr. Abdul Sadiq = Abdul Sadiq (author #13)"
+      },
+      {
+        "coi_name": "Dr. Muhammad Ayaz",
+        "pubmed_index": 10,
+        "pubmed_name": "Muhammad Ayaz",
+        "evidence": "full name match: Dr. Muhammad Ayaz = Muhammad Ayaz (author #10)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_0",
+    "timing": {
+      "pubmed_fetch": "0.21s",
+      "author_mapping": "5.69s",
+      "company_extraction": "2.22s",
+      "total": "8.13s"
+    }
+  },
+  {
+    "pmcid": "PMC9152269",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.The handling editor SA declared a shared affiliation with the authors JP, GM, LC at the time of review.",
+    "pubmed_authors": [
+      "Bruno G. N. Andrade",
+      "Flavia A. Bressani",
+      "Rafael R. C. Cuadrat",
+      "Tain\u00e3 F. Cardoso",
+      "Jessica M. Malheiros",
+      "Priscila S. N. de Oliveira",
+      "Juliana Petrini",
+      "Gerson B. Mour\u00e3o",
+      "Luiz L. Coutinho",
+      "James M. Reecy",
+      "James E. Koltes",
+      "Adhemar Z. Neto",
+      "S\u00e9rgio R. de Medeiros",
+      "Alexandre Berndt",
+      "Julio C. P. Palhares",
+      "Haithem Afli",
+      "Luciana C. A. Regitano"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "JP",
+        "pubmed_index": 7,
+        "pubmed_name": "Juliana Petrini",
+        "evidence": "initials match: J. Petrini = JP"
+      },
+      {
+        "coi_name": "GM",
+        "pubmed_index": 8,
+        "pubmed_name": "Gerson B. Mour\u00e3o",
+        "evidence": "initials match: G. Mour\u00e3o = GM"
+      },
+      {
+        "coi_name": "LC",
+        "pubmed_index": 9,
+        "pubmed_name": "Luiz L. Coutinho",
+        "evidence": "initials match: L. Coutinho = LC"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_0",
+    "timing": {
+      "pubmed_fetch": "0.19s",
+      "author_mapping": "41.37s",
+      "company_extraction": "2.84s",
+      "total": "44.41s"
+    }
+  },
+  {
+    "pmcid": "PMC9187747",
+    "coi_statement": "Competing interestsThe authors declare no direct financial relationship between the companies NKT and NORBLIS and the academic institutes that developed the FTS and performed the plasma experiments, and that the companies did not directly fund this study/manuscript. The SC source was developed in the framework of the EU H2020 programme (FLAIR project, 732968). The development of the FTS instrument and reporting of the results were carried out by the authors at Radboud University, independent of the institute that manufactured the SC source.",
+    "pubmed_authors": [
+      "R. Krebbers",
+      "N. Liu",
+      "K. E. Jahromi",
+      "M. Nematollahi",
+      "O. Bang",
+      "G. Woyessa",
+      "C. R. Petersen",
+      "G. van Rooij",
+      "F. J. M. Harren",
+      "A. Khodabakhsh",
+      "S. M. Cristescu"
+    ],
+    "coi_authors": [],
+    "companies": [
+      {
+        "index": 1,
+        "name": "NKT",
+        "evidence": "companies NKT and NORBLIS",
+        "validation_warning": ""
+      },
+      {
+        "index": 2,
+        "name": "NORBLIS",
+        "evidence": "companies NKT and NORBLIS",
+        "validation_warning": ""
+      },
+      {
+        "index": 3,
+        "name": "EU H2020 programme",
+        "evidence": "EU H2020 programme (FLAIR project, 732968)",
+        "validation_warning": ""
+      },
+      {
+        "index": 4,
+        "name": "FLAIR project",
+        "evidence": "EU H2020 programme (FLAIR project, 732968)",
+        "validation_warning": ""
+      },
+      {
+        "index": 5,
+        "name": "Radboud University",
+        "evidence": "authors at Radboud University",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_7",
+    "timing": {
+      "pubmed_fetch": "0.20s",
+      "author_mapping": "4.18s",
+      "company_extraction": "11.49s",
+      "total": "15.87s"
+    }
+  },
+  {
+    "pmcid": "PMC9185948",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. The reviewer CM declared a shared affiliation with the author SR to the handling editor at the time of the review.",
+    "pubmed_authors": [
+      "Dawei Wei",
+      "Sayed Haidar Abbas Raza",
+      "Xingping Wang",
+      "Rajwali Khan",
+      "Zhaoxiong Lei",
+      "Guijie Zhang",
+      "Jiupan Zhang",
+      "Zhuoma Luoreng",
+      "Yun Ma",
+      "Muna O. Alamoudi",
+      "Bandar Hamad Aloufi",
+      "Ahmed Mohajja Alshammari",
+      "Ayman Hassan Abd El-Aziz",
+      "Majid Alhomrani",
+      "Abdulhakeem S. Alamri"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "SR",
+        "pubmed_index": 2,
+        "pubmed_name": "Sayed Haidar Abbas Raza",
+        "evidence": "initials match: SR corresponds to S. Raza (first initial S, last name Raza) of author Sayed Haidar Abbas Raza"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_6",
+    "timing": {
+      "pubmed_fetch": "0.21s",
+      "author_mapping": "17.02s",
+      "company_extraction": "2.77s",
+      "total": "20.00s"
+    }
+  },
+  {
+    "pmcid": "PMC9195137",
+    "coi_statement": "Conflict of InterestUntil 2020, RR received royalties for the development of an AMH ELISA kit and honoraria for technology services using the AMH ELISA.The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+    "pubmed_authors": [
+      "Nadia Y. Edelsztein",
+      "Clara Valeri",
+      "Mar\u00eda M. Lovaisa",
+      "Helena F. Schteingart",
+      "Rodolfo A. Rey"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "RR",
+        "pubmed_index": 5,
+        "pubmed_name": "Rodolfo A. Rey",
+        "evidence": "initials match: RR corresponds to first and last name initials of Rodolfo Rey"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_3",
+    "timing": {
+      "pubmed_fetch": "0.21s",
+      "author_mapping": "4.87s",
+      "company_extraction": "3.70s",
+      "total": "8.78s"
+    }
+  },
+  {
+    "pmcid": "PMC9197508",
+    "coi_statement": "Conflict of interest: WJS holds patents titled \u201cElution and identification of T cell epitopes from viable cells\u201d (US Patent 5,989,565); \u201cMethods for isolation and use of T cell epitopes eluted from viable cells in vaccines for treating cancer patients\u201d (US Patent 6,077,519); \u201cPeptide analogs capable of enhancing stimulation of a glioma-specific CTL response\u201d (US Patent 7,612,162); \u201cEphA2 peptide epitopes and uses therefor\u201d (US Patent 8,574,584); \u201cEphA2 T cell epitope agonists and uses therefor\u201d (US Patent 9,359,402); \u201cVaccines for the promotion of immune response against tumor-associated stromal antigens\u201d (US Patent 9,345,770); \u201cEngineered dendritic cells and uses for the treatment of cancer\u201d (US Patent 9,675,642); \u201cImmunogenic tumor associated stromal cell antigen peptides and methods for their use\u201d (US Patent 9,937,250).",
+    "pubmed_authors": [
+      "Jessica N. Filderman",
+      "Walter J. Storkus"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "WJS",
+        "pubmed_index": 2,
+        "pubmed_name": "Walter J. Storkus",
+        "evidence": "initials match: WJS = Walter J. Storkus"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_4",
+    "timing": {
+      "pubmed_fetch": "0.17s",
+      "author_mapping": "4.15s",
+      "company_extraction": "2.77s",
+      "total": "7.09s"
+    }
+  },
+  {
+    "pmcid": "PMC9157590",
+    "coi_statement": "Conflict of InterestAuthor ZX was employed by the company Beijing Gigaceuticals Tech. Co. Ltd.The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+    "pubmed_authors": [
+      "Yongpan An",
+      "Jie Zhu",
+      "Xin Wang",
+      "Xinpei Sun",
+      "Chunxiong Luo",
+      "Yukun Zhang",
+      "Yuwei Ye",
+      "Xiaowei Li",
+      "Abudumijiti Abulizi",
+      "Zhizhen Huang",
+      "Hang Zhang",
+      "Baoxue Yang",
+      "Zhengwei Xie"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "ZX",
+        "pubmed_index": 13,
+        "pubmed_name": "Zhengwei Xie",
+        "evidence": "initials match: Z (Zhengwei) + X (Xie) = ZX"
+      }
+    ],
+    "companies": [
+      {
+        "index": 1,
+        "name": "Beijing Gigaceuticals Tech. Co. Ltd.",
+        "evidence": "employed by the company Beijing Gigaceuticals Tech. Co. Ltd.",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [
+      {
+        "author_index": 13,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "Author ZX was employed by the company Beijing Gigaceuticals Tech. Co. Ltd.",
+          "ZX was employed by the company Beijing Gigaceuticals Tech. Co. Ltd."
+        ],
+        "type_id": 0,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      }
+    ],
+    "processing_status": "completed",
+    "worker_id": "worker_1",
+    "timing": {
+      "pubmed_fetch": "0.23s",
+      "author_mapping": "9.24s",
+      "company_extraction": "4.87s",
+      "relationship_extraction": "41.80s",
+      "total": "56.14s"
+    }
+  },
+  {
+    "pmcid": "PMC9199853",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. The reviewer LS declared a shared affiliation with the authors to the handling editor at time of review.",
+    "pubmed_authors": [
+      "Chaowei Sang",
+      "Qiao Bai",
+      "Xiaoping Feng",
+      "Chunyu Wu",
+      "Ye Liu",
+      "Zhenpeng Gao",
+      "Fangyu Long"
+    ],
+    "coi_authors": [],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_7",
+    "timing": {
+      "pubmed_fetch": "0.18s",
+      "author_mapping": "4.28s",
+      "company_extraction": "2.77s",
+      "total": "7.23s"
+    }
+  },
+  {
+    "pmcid": "PMC9193225",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.The reviewer SWK declared a shared parent affiliation with the author TC to the handling editor at the time of review.",
+    "pubmed_authors": [
+      "Ara Jo",
+      "Tae Gyu Choi",
+      "Jung Yeon Han",
+      "Mark H. Tabor",
+      "Narasaiah Kolliputi",
+      "Richard F. Lockey",
+      "Seong H. Cho"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "TC",
+        "pubmed_index": 2,
+        "pubmed_name": "Tae Gyu Choi",
+        "evidence": "initials match: T (first name) and C (last name) correspond to Tae Gyu Choi"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_1",
+    "timing": {
+      "pubmed_fetch": "0.20s",
+      "author_mapping": "13.42s",
+      "company_extraction": "5.04s",
+      "total": "18.66s"
+    }
+  },
+  {
+    "pmcid": "PMC9197518",
+    "coi_statement": "Conflict of interest: DMV and BM have a financial interest in ETC-159 (patent AU2014367283A1, \u201cMaleimide derivatives as modulators of WNT pathway\u201d; patent AU2014367284A1, \u201cWNT pathway modulators\u201d).",
+    "pubmed_authors": [
+      "Zheng Zhong",
+      "Nathan Harmston",
+      "Kris C. Wood",
+      "Babita Madan",
+      "David M. Virshup"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "DMV",
+        "pubmed_index": 5,
+        "pubmed_name": "David M. Virshup",
+        "evidence": "initials match: D\u202fM\u202fV corresponds to David M. Virshup (first name D, middle initial M, last name Virshup)"
+      },
+      {
+        "coi_name": "BM",
+        "pubmed_index": 4,
+        "pubmed_name": "Babita Madan",
+        "evidence": "initials match: B\u202fM corresponds to Babita Madan (first name B, last name Madan)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_5",
+    "timing": {
+      "pubmed_fetch": "0.22s",
+      "author_mapping": "9.49s",
+      "company_extraction": "5.07s",
+      "total": "14.78s"
+    }
+  },
+  {
+    "pmcid": "PMC9198725",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.The handling editor declared a past co-authorship with the authors LY and YH.",
+    "pubmed_authors": [
+      "Tianyi Zhu",
+      "Jing Han",
+      "Liu Yang",
+      "Zhengdong Cai",
+      "Wei Sun",
+      "Yingqi Hua",
+      "Jing Xu"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "LY",
+        "pubmed_index": 3,
+        "pubmed_name": "Liu Yang",
+        "evidence": "initials match: LY corresponds to Liu Yang (L.Y.)"
+      },
+      {
+        "coi_name": "YH",
+        "pubmed_index": 6,
+        "pubmed_name": "Yingqi Hua",
+        "evidence": "initials match: YH corresponds to Yingqi Hua (Y.H.)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_6",
+    "timing": {
+      "pubmed_fetch": "1.42s",
+      "author_mapping": "8.26s",
+      "company_extraction": "2.73s",
+      "total": "12.42s"
+    }
+  },
+  {
+    "pmcid": "PMC9201443",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.The reviewer HX declared a shared parent affiliation with the author FZ to the handling editor at the time of review.",
+    "pubmed_authors": [
+      "Zenan Du",
+      "Doudou Huang",
+      "Pengjie Shi",
+      "Zhiying Dong",
+      "Xiujuan Wang",
+      "Mengshuang Li",
+      "Wansheng Chen",
+      "Feng Zhang",
+      "Lianna Sun"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "FZ",
+        "pubmed_index": 8,
+        "pubmed_name": "Feng Zhang",
+        "evidence": "initials match: FZ = Feng Zhang"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_0",
+    "timing": {
+      "pubmed_fetch": "0.19s",
+      "author_mapping": "11.61s",
+      "company_extraction": "3.99s",
+      "total": "15.80s"
+    }
+  },
+  {
+    "pmcid": "PMC9201829",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.The handling editor declared a shared affiliation, though no other collaboration, with several of the authors GS, CS at the time of the review.",
+    "pubmed_authors": [
+      "Igor V.F. dos Santos",
+      "Rosivaldo S. Borges",
+      "Guilherme M. Silva",
+      "L\u00facio R. de Lima",
+      "Ruan S. Bastos",
+      "Ryan S. Ramos",
+      "Luciane B. Silva",
+      "Carlos H. T. P. da Silva",
+      "Cleydson B. R. dos Santos"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "GS",
+        "pubmed_index": 3,
+        "pubmed_name": "Guilherme M. Silva",
+        "evidence": "initials match: G (Guilherme) + S (Silva) = GS"
+      },
+      {
+        "coi_name": "CS",
+        "pubmed_index": 8,
+        "pubmed_name": "Carlos H. T. P. da Silva",
+        "evidence": "initials match: C (Carlos) + S (Silva) = CS"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_1",
+    "timing": {
+      "pubmed_fetch": "0.21s",
+      "author_mapping": "14.38s",
+      "company_extraction": "3.25s",
+      "total": "17.85s"
+    }
+  },
+  {
+    "pmcid": "PMC9173807",
+    "coi_statement": "Competing interest statement: M.D.-G. holds Patent Cooperation Treaty (PCT) Application No. PCT/IL2021/050789 \u201cBiomarkers for Early Detection and Clinical Decision Making of Age-Related Diseases Including Osteoarthritis\u201d and a US Provisional Application (Application No. 63/147,312) \u201cMethod and Pharmaceutical Compositions for Treating Joint Pathological Conditions.\u201d.",
+    "pubmed_authors": [
+      "Jinan Elayyan",
+      "Idan Carmon",
+      "Lital Zecharyahu",
+      "George Batshon",
+      "Yonathan H. Maatuf",
+      "Eli Reich",
+      "Maitena Dumont",
+      "Leonid Kandel",
+      "Michael Klutstein",
+      "Mona Dvir-Ginzberg"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "M.D.-G.",
+        "pubmed_index": 10,
+        "pubmed_name": "Mona Dvir-Ginzberg",
+        "evidence": "initials match: M (Mona) . D (Dvir) - G (Ginzberg) = M.D.-G."
+      }
+    ],
+    "companies": [
+      {
+        "index": 1,
+        "name": "Patent Cooperation Treaty (PCT)",
+        "evidence": "holds Patent Cooperation Treaty (PCT) Application No. PCT/IL2021/050789",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [
+      {
+        "author_index": 10,
+        "company_index": 1,
+        "relationship_type": "royalties_licenses",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "M.D.-G. holds Patent Cooperation Treaty (PCT) Application No. PCT/IL2021/050789 \u201cBiomarkers for Early Detection and Clinical Decision Making of Age-Related Diseases Including Osteoarthritis\u201d",
+          "M.D.-G. holds Patent Cooperation Treaty (PCT) Application No. PCT/IL2021/050789 \u201cBiomarkers for Early Detection and Clinical Decision Making of Age-Related Diseases Including Osteoarthritis\u201d and a US Provisional Application (Application No. 63/147,312) \u201cMethod and Pharmaceutical Compositions for Treating Joint Pathological Conditions.\u201d"
+        ],
+        "type_id": 5,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      }
+    ],
+    "processing_status": "completed",
+    "worker_id": "worker_7",
+    "timing": {
+      "pubmed_fetch": "1.11s",
+      "author_mapping": "9.13s",
+      "company_extraction": "7.90s",
+      "relationship_extraction": "56.07s",
+      "total": "74.21s"
+    }
+  },
+  {
+    "pmcid": "PMC9205049",
+    "coi_statement": "Competing interestsThe authors declare that they have no competing interests. The funding bodies took part in the design of the study and collection, analysis, and interpretation of data, and the writing of the manuscript.",
+    "pubmed_authors": [
+      "Zhijian Jiang",
+      "Songlin Liu",
+      "Lijun Cui",
+      "Jialu He",
+      "Yang Fang",
+      "Chanaka Premarathne",
+      "Linglan Li",
+      "Yunchao Wu",
+      "Xiaoping Huang",
+      "Manoj Kumar"
+    ],
+    "coi_authors": [],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_6",
+    "timing": {
+      "pubmed_fetch": "0.20s",
+      "author_mapping": "3.94s",
+      "company_extraction": "2.38s",
+      "total": "6.52s"
+    }
+  },
+  {
+    "pmcid": "PMC9195130",
+    "coi_statement": "Conflict of InterestZQ was employed by Liaoning Complete Biotechnology Co., Ltd. The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+    "pubmed_authors": [
+      "Ning Yang",
+      "Mohan Li",
+      "Yuetong Huang",
+      "Xiaona Liang",
+      "Zhizhong Quan",
+      "Haiying Liu",
+      "Jiantao Li",
+      "Xiqing Yue"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "ZQ",
+        "pubmed_index": 5,
+        "pubmed_name": "Zhizhong Quan",
+        "evidence": "initials match: ZQ corresponds to Zhizhong Quan (Z. Q.)"
+      }
+    ],
+    "companies": [
+      {
+        "index": 1,
+        "name": "Liaoning Complete Biotechnology Co., Ltd.",
+        "evidence": "was employed by Liaoning Complete Biotechnology Co., Ltd.",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [
+      {
+        "author_index": 5,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "ZQ was employed by Liaoning Complete Biotechnology Co., Ltd."
+        ],
+        "type_id": 0,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      }
+    ],
+    "processing_status": "completed",
+    "worker_id": "worker_2",
+    "timing": {
+      "pubmed_fetch": "0.29s",
+      "author_mapping": "3.05s",
+      "company_extraction": "3.01s",
+      "relationship_extraction": "39.04s",
+      "total": "45.40s"
+    }
+  },
+  {
+    "pmcid": "PMC9204338",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.The handling editor FS is currently organizing a Research Topic with the author DA.",
+    "pubmed_authors": [
+      "Laura Macca",
+      "Domenica Altavilla",
+      "Luca Di Bartolomeo",
+      "Natasha Irrera",
+      "Francesco Borgia",
+      "Federica Li Pomi",
+      "Federico Vaccaro",
+      "Violetta Squadrito",
+      "Francesco Squadrito",
+      "Mario Vaccaro"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "FS",
+        "pubmed_index": 9,
+        "pubmed_name": "Francesco Squadrito",
+        "evidence": "initials match: FS = Francesco Squadrito (F. Squadrito)"
+      },
+      {
+        "coi_name": "DA",
+        "pubmed_index": 2,
+        "pubmed_name": "Domenica Altavilla",
+        "evidence": "initials match: DA = Domenica Altavilla (D. Altavilla)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_5",
+    "timing": {
+      "pubmed_fetch": "0.22s",
+      "author_mapping": "12.12s",
+      "company_extraction": "3.46s",
+      "total": "15.80s"
+    }
+  },
+  {
+    "pmcid": "PMC9203776",
+    "coi_statement": "Conflict of interestJ.Z., K.Y.Y., Hans. C., M.C.C., and C.L. are listed as inventors on the patent of airway organoids (publication No: US-2021-0207081-A1). J.Z., M.C.C., C.L., and K.Y.Y. are inventors on a provisional patent (US application No: 63/238,485) describing the methods in this paper. The remaining authors declare no competing interests.",
+    "pubmed_authors": [
+      "Man Chun Chiu",
+      "Cun Li",
+      "Xiaojuan Liu",
+      "Yifei Yu",
+      "Jingjing Huang",
+      "Zhixin Wan",
+      "Ding Xiao",
+      "Hin Chu",
+      "Jian-Piao Cai",
+      "Biao Zhou",
+      "Ko-Yung Sit",
+      "Wing-Kuk Au",
+      "Kenneth Kak-Yuen Wong",
+      "Gang Li",
+      "Jasper Fuk-Woo Chan",
+      "Kelvin Kai-Wang To",
+      "Zhiwei Chen",
+      "Shibo Jiang",
+      "Hans Clevers",
+      "Kwok Yung Yuen",
+      "Jie Zhou"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "J.Z.",
+        "pubmed_index": 21,
+        "pubmed_name": "Jie Zhou",
+        "evidence": "initial J. + last name Z. matches J. Zhou = Jie Zhou"
+      },
+      {
+        "coi_name": "K.Y.Y.",
+        "pubmed_index": 20,
+        "pubmed_name": "Kwok Yung Yuen",
+        "evidence": "initials K.Y.Y. correspond to Kwok Yung Yuen (K.Y. Yuen)"
+      },
+      {
+        "coi_name": "Hans. C.",
+        "pubmed_index": 19,
+        "pubmed_name": "Hans Clevers",
+        "evidence": "last name C. with first name Hans matches Hans Clevers"
+      },
+      {
+        "coi_name": "M.C.C.",
+        "pubmed_index": 1,
+        "pubmed_name": "Man Chun Chiu",
+        "evidence": "initials M.C.C. (Man Chun Chiu) match author 1"
+      },
+      {
+        "coi_name": "C.L.",
+        "pubmed_index": 2,
+        "pubmed_name": "Cun Li",
+        "evidence": "initials C.L. match Cun Li"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_4",
+    "timing": {
+      "pubmed_fetch": "0.20s",
+      "author_mapping": "22.96s",
+      "company_extraction": "4.31s",
+      "total": "27.47s"
+    }
+  },
+  {
+    "pmcid": "PMC9206020",
+    "coi_statement": "Competing interestsMFL held a US patent for the TSRT analysis. The remaining authors declare that they have no competing interests or any conflict of interest in the authorship or publication of this study.",
+    "pubmed_authors": [
+      "Silvi Frenkel-Toledo",
+      "Mindy F. Levin",
+      "Sigal Berman",
+      "Dario G. Liebermann",
+      "Melanie C. Bani\u00f1a",
+      "John M. Solomon",
+      "Shay Ofir-Geva",
+      "Nachum Soroker"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "MFL",
+        "pubmed_index": 2,
+        "pubmed_name": "Mindy F. Levin",
+        "evidence": "initials match: MFL corresponds to Mindy F. Levin (M.F. Levin)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_0",
+    "timing": {
+      "pubmed_fetch": "0.23s",
+      "author_mapping": "6.78s",
+      "company_extraction": "2.88s",
+      "total": "9.88s"
+    }
+  },
+  {
+    "pmcid": "PMC9209806",
+    "coi_statement": "CONFLICT OF INTERESTThe author Matthias Karl reports a conflict of interest as the inventor of the boron\u2010doped diamond electrodes used here.",
+    "pubmed_authors": [
+      "Virgilia Kl\u00e4r",
+      "Victor Palarie",
+      "Andreas Burkovski",
+      "Matthias Karl",
+      "Tanja Grobecker\u2010Karl"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "Matthias Karl",
+        "pubmed_index": 4,
+        "pubmed_name": "Matthias Karl",
+        "evidence": "full name match: Matthias Karl = Matthias Karl (4th author)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_1",
+    "timing": {
+      "pubmed_fetch": "0.19s",
+      "author_mapping": "4.46s",
+      "company_extraction": "2.17s",
+      "total": "6.82s"
+    }
+  },
+  {
+    "pmcid": "PMC9205562",
+    "coi_statement": "Conflict of InterestThe authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.The handling editor HH declared a past collaboration with the authors YW, YS.",
+    "pubmed_authors": [
+      "Yanan Sun",
+      "Lishuang Li",
+      "Shuhua Ma",
+      "Gaiying He",
+      "Weifeng Yang",
+      "Yi Wang"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "YW",
+        "pubmed_index": 6,
+        "pubmed_name": "Yi Wang",
+        "evidence": "initials match: YW = Yi Wang (Y.W.)"
+      },
+      {
+        "coi_name": "YS",
+        "pubmed_index": 1,
+        "pubmed_name": "Yanan Sun",
+        "evidence": "initials match: YS = Yanan Sun (Y.S.)"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_7",
+    "timing": {
+      "pubmed_fetch": "0.20s",
+      "author_mapping": "13.06s",
+      "company_extraction": "3.15s",
+      "total": "16.40s"
+    }
+  },
+  {
+    "pmcid": "PMC9214274",
+    "coi_statement": "Competing interests: 2nd and 3rd authors were previous colleagues of mine during 2005-2007. I confirm I am able to review this article impartially.",
+    "pubmed_authors": [
+      "Keerthan Shashidhar",
+      "Kuttappa M N",
+      "U S Krishna Nayak",
+      "Neevan D'Souza",
+      "Mahabalesh Shetty",
+      "Sonika Achalli",
+      "Gautham Sivamurthy",
+      "Masanobu Abe",
+      "Masanobu Abe",
+      "Keerthan Shashidhar",
+      "Gautham Sivamurthy",
+      "Keerthan Shashidhar"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "2nd author",
+        "pubmed_index": 2,
+        "pubmed_name": "Kuttappa M N",
+        "evidence": "position reference: COI mentions \"2nd author\" which corresponds to the 2nd author in the PubMed list"
+      },
+      {
+        "coi_name": "3rd author",
+        "pubmed_index": 3,
+        "pubmed_name": "U S Krishna Nayak",
+        "evidence": "position reference: COI mentions \"3rd author\" which corresponds to the 3rd author in the PubMed list"
+      }
+    ],
+    "companies": [],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_3",
+    "timing": {
+      "pubmed_fetch": "0.19s",
+      "author_mapping": "9.81s",
+      "company_extraction": "2.47s",
+      "total": "12.47s"
+    }
+  },
+  {
+    "pmcid": "PMC9181520",
+    "coi_statement": "Conflicts of InterestA.L.G. is co-owner of patents on an in vitro test for DILI diagnosis and causality assessment. S.W. declares no conflict of interest. The funders had no role in the design of the study; in the collection, analyses or interpretation of data; in the writing of the manuscript or in the decision to publish the results. This communication reflects the author\u2019s view and neither IMI nor the European Union or EFPIA are responsible for any use that may be made of the information contained therein.",
+    "pubmed_authors": [
+      "Sabine Weber",
+      "Alexander L. Gerbes"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "A.L.G.",
+        "pubmed_index": 2,
+        "pubmed_name": "Alexander L. Gerbes",
+        "evidence": "initials match: A.L.G. = Alexander L. Gerbes (A.L. + G)"
+      },
+      {
+        "coi_name": "S.W.",
+        "pubmed_index": 1,
+        "pubmed_name": "Sabine Weber",
+        "evidence": "initials match: S.W. = Sabine Weber"
+      }
+    ],
+    "companies": [
+      {
+        "index": 1,
+        "name": "IMI",
+        "evidence": "neither IMI nor the European Union or EFPIA are responsible",
+        "validation_warning": ""
+      },
+      {
+        "index": 2,
+        "name": "European Union",
+        "evidence": "neither IMI nor the European Union or EFPIA are responsible",
+        "validation_warning": ""
+      },
+      {
+        "index": 3,
+        "name": "EFPIA",
+        "evidence": "neither IMI nor the European Union or EFPIA are responsible",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [],
+    "processing_status": "completed",
+    "worker_id": "worker_5",
+    "timing": {
+      "pubmed_fetch": "0.24s",
+      "author_mapping": "8.24s",
+      "company_extraction": "6.59s",
+      "relationship_extraction": "62.91s",
+      "total": "77.99s"
+    }
+  },
+  {
+    "pmcid": "PMC9203609",
+    "coi_statement": "Competing interestsThe authors have no relevant financial or non-financial interests to disclose. George Th, Tsangaris as a member of the Editorial Board of the EPMA Journal, has no relevant financial or non-financial interests to disclose.",
+    "pubmed_authors": [
+      "Vasiliki Kanaka",
+      "Stavros Proikakis",
+      "Petros Drakakis",
+      "Dimitrios Loutradis",
+      "George Th. Tsangaris"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "George Th, Tsangaris",
+        "pubmed_index": 5,
+        "pubmed_name": "George Th. Tsangaris",
+        "evidence": "full name and initials match: COI 'George Th, Tsangaris' corresponds to PubMed author 'George Th. Tsangaris'"
+      }
+    ],
+    "companies": [
+      {
+        "index": 1,
+        "name": "EPMA Journal",
+        "evidence": "Editorial Board of the EPMA Journal",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [
+      {
+        "author_index": 5,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "George Th, Tsangaris as a member of the Editorial Board of the EPMA Journal"
+        ],
+        "type_id": 0,
+        "consensus_score": 0.4,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0
+        ],
+        "total_confidence": 2.0
+      }
+    ],
+    "processing_status": "completed",
+    "worker_id": "worker_3",
+    "timing": {
+      "pubmed_fetch": "0.21s",
+      "author_mapping": "7.60s",
+      "company_extraction": "4.53s",
+      "relationship_extraction": "41.17s",
+      "total": "53.52s"
+    }
+  },
+  {
+    "pmcid": "PMC9202625",
+    "coi_statement": "Zhipeng Gao, Junyi Wu, Tingting Wu, Renyu Huang and Jianqiang Zhao are employed by the AI Research Center, Xiamen Meiya is employed by the Pico Information Co., Ltd.",
+    "pubmed_authors": [
+      "Zhipeng Gao",
+      "Junyi Wu",
+      "Tingting Wu",
+      "Renyu Huang",
+      "Anguo Zhang",
+      "Jianqiang Zhao"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "Zhipeng Gao",
+        "pubmed_index": 1,
+        "pubmed_name": "Zhipeng Gao",
+        "evidence": "full name match"
+      },
+      {
+        "coi_name": "Junyi Wu",
+        "pubmed_index": 2,
+        "pubmed_name": "Junyi Wu",
+        "evidence": "full name match"
+      },
+      {
+        "coi_name": "Tingting Wu",
+        "pubmed_index": 3,
+        "pubmed_name": "Tingting Wu",
+        "evidence": "full name match"
+      },
+      {
+        "coi_name": "Renyu Huang",
+        "pubmed_index": 4,
+        "pubmed_name": "Renyu Huang",
+        "evidence": "full name match"
+      },
+      {
+        "coi_name": "Jianqiang Zhao",
+        "pubmed_index": 6,
+        "pubmed_name": "Jianqiang Zhao",
+        "evidence": "full name match"
+      }
+    ],
+    "companies": [
+      {
+        "index": 1,
+        "name": "AI Research Center",
+        "evidence": "employed by the AI Research Center",
+        "validation_warning": ""
+      },
+      {
+        "index": 2,
+        "name": "Pico Information Co., Ltd.",
+        "evidence": "employed by the Pico Information Co., Ltd.",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [
+      {
+        "author_index": 1,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "Zhipeng Gao, Junyi Wu, Tingting Wu, Renyu Huang and Jianqiang Zhao are employed by the AI Research Center"
+        ],
+        "type_id": 0,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      },
+      {
+        "author_index": 2,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "Zhipeng Gao, Junyi Wu, Tingting Wu, Renyu Huang and Jianqiang Zhao are employed by the AI Research Center"
+        ],
+        "type_id": 0,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      },
+      {
+        "author_index": 3,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "Zhipeng Gao, Junyi Wu, Tingting Wu, Renyu Huang and Jianqiang Zhao are employed by the AI Research Center"
+        ],
+        "type_id": 0,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      },
+      {
+        "author_index": 4,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "Zhipeng Gao, Junyi Wu, Tingting Wu, Renyu Huang and Jianqiang Zhao are employed by the AI Research Center"
+        ],
+        "type_id": 0,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      },
+      {
+        "author_index": 6,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "Zhipeng Gao, Junyi Wu, Tingting Wu, Renyu Huang and Jianqiang Zhao are employed by the AI Research Center"
+        ],
+        "type_id": 0,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      },
+      {
+        "author_index": 5,
+        "company_index": 2,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "Xiamen Meiya is employed by the Pico Information Co., Ltd."
+        ],
+        "type_id": 0,
+        "consensus_score": 0.2,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0
+        ],
+        "total_confidence": 1.0
+      }
+    ],
+    "processing_status": "completed",
+    "worker_id": "worker_2",
+    "timing": {
+      "pubmed_fetch": "0.24s",
+      "author_mapping": "11.54s",
+      "company_extraction": "5.52s",
+      "relationship_extraction": "57.88s",
+      "total": "75.18s"
+    }
+  },
+  {
+    "pmcid": "PMC9213667",
+    "coi_statement": "Conflict of InterestAuthor X-BC was employed by Philips Healthcare.The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+    "pubmed_authors": [
+      "Yan Zhou",
+      "Di Geng",
+      "Guo-Yi Su",
+      "Xing-Biao Chen",
+      "Yan Si",
+      "Mei-Ping Shen",
+      "Xiao-Quan Xu",
+      "Fei-Yun Wu"
+    ],
+    "coi_authors": [
+      {
+        "coi_name": "X-BC",
+        "pubmed_index": 4,
+        "pubmed_name": "Xing-Biao Chen",
+        "evidence": "initials and hyphen match: X-BC corresponds to Xing-Biao Chen (X for Xing, B for Biao, C for Chen)"
+      }
+    ],
+    "companies": [
+      {
+        "index": 1,
+        "name": "Philips Healthcare",
+        "evidence": "was employed by Philips Healthcare",
+        "validation_warning": ""
+      }
+    ],
+    "relationships": [
+      {
+        "author_index": 4,
+        "company_index": 1,
+        "relationship_type": "employment_equity",
+        "evidence": [
+          [
+            0,
+            0
+          ]
+        ],
+        "evidence_text": [
+          "X-BC was employed by Philips Healthcare.",
+          "Author X-BC was employed by Philips Healthcare.",
+          "X-BC was employed by Philips Healthcare"
+        ],
+        "type_id": 0,
+        "consensus_score": 1.0,
+        "from_all_authors": false,
+        "evidence_confidence": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "total_confidence": 5.0
+      }
+    ],
+    "processing_status": "completed",
+    "worker_id": "worker_2",
+    "timing": {
+      "pubmed_fetch": "0.20s",
+      "author_mapping": "9.51s",
+      "company_extraction": "3.68s",
+      "relationship_extraction": "35.36s",
+      "total": "48.75s"
+    }
+  }
+]

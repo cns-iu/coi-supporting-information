@@ -1,0 +1,153 @@
+﻿"from","to","weight"
+"Alere","Alere",3
+"Allergan","Allergan",1
+"Amgen","Amgen",2
+"AntiCancer","AntiCancer",16
+"Alere","Assistance Publique – Hôpitaux de Paris",2
+"Amgen","Assistance Publique – Hôpitaux de Paris",2
+"Astellas Pharma","Astellas Pharma",3
+"AstraZeneca","AstraZeneca",8
+"Assistance Publique – Hôpitaux de Paris","Bayer",1
+"Bayer","Bayer",2
+"Assistance Publique – Hôpitaux de Paris","Bristol-Myers Squibb",1
+"Bristol-Myers Squibb","Bristol-Myers Squibb",17
+"Bayer","Department of Neurology, University Clinics Cologne, Cologne, Germany",1
+"Boehringer Ingelheim","Department of Neurology, University Clinics Cologne, Cologne, Germany",1
+"Eli Lilly","Eli Lilly",19
+"Assistance Publique – Hôpitaux de Paris","GlaxoSmithKline",2
+"Brigham and Women's Hospital","GlaxoSmithKline",2
+"Department of Neurology, University Clinics Cologne, Cologne, Germany","GlaxoSmithKline",1
+"GlaxoSmithKline","GlaxoSmithKline",27
+"GlaxoSmithKline","Harvard University",2
+"Allergan","Heidelberg University",2
+"AstraZeneca","Heidelberg University",1
+"Boehringer Ingelheim","Heidelberg University",1
+"Alere","Inserm",2
+"Amgen","Inserm",5
+"Bayer","Inserm",1
+"Bristol-Myers Squibb","Inserm",1
+"GlaxoSmithKline","Inserm",3
+"Janssen","Janssen",4
+"Amgen","KU Leuven",1
+"AstraZeneca","KU Leuven",1
+"Bristol-Myers Squibb","KU Leuven",2
+"Janssen","KU Leuven",1
+"Assistance Publique – Hôpitaux de Paris","Novartis",4
+"GlaxoSmithKline","Novartis",10
+"Heidelberg University","Novartis",7
+"Inserm","Novartis",4
+"KU Leuven","Novartis",1
+"Novartis","Novartis",12
+"AntiCancer","Pfizer",1
+"KU Leuven","Pfizer",1
+"Pfizer","Pfizer",14
+"Assistance Publique – Hôpitaux de Paris","Roche",4
+"Heidelberg University","Roche",2
+"Inserm","Roche",3
+"Roche","Roche",11
+"Harvard University","Sanofi",1
+"Heidelberg University","Sanofi",2
+"Inserm","Sanofi",1
+"KU Leuven","Sanofi",1
+"Sanofi","Sanofi",13
+"Assistance Publique – Hôpitaux de Paris","Takeda",1
+"Brigham and Women's Hospital","Takeda",1
+"Circadian","Takeda",1
+"Harvard University","Takeda",1
+"Inserm","Takeda",2
+"Monash University","Takeda",1
+"Takeda","Takeda",4
+"Allergan","University Hospital Heidelberg",2
+"AstraZeneca","University Hospital Heidelberg",1
+"Boehringer Ingelheim","University Hospital Heidelberg",1
+"Novartis","University Hospital Heidelberg",4
+"Roche","University Hospital Heidelberg",1
+"Sanofi","University Hospital Heidelberg",2
+"Allergan","University Hospital Schleswig-Holstein",1
+"Astellas Pharma","University Hospital Schleswig-Holstein",2
+"AstraZeneca","University Hospital Schleswig-Holstein",1
+"Boehringer Ingelheim","University Hospital Schleswig-Holstein",1
+"Bristol-Myers Squibb","University Hospital Schleswig-Holstein",1
+"Eli Lilly","University Hospital Schleswig-Holstein",1
+"Novartis","University Hospital Schleswig-Holstein",1
+"Pfizer","University Hospital Schleswig-Holstein",3
+"Sanofi","University Hospital Schleswig-Holstein",1
+"Amgen","University Hospital of Zurich",1
+"AstraZeneca","University Hospital of Zurich",1
+"Bayer","University Hospital of Zurich",1
+"Boehringer Ingelheim","University Hospital of Zurich",1
+"Bristol-Myers Squibb","University Hospital of Zurich",1
+"GlaxoSmithKline","University Hospital of Zurich",1
+"Janssen","University Hospital of Zurich",1
+"Allergan","University of California, San Diego",2
+"AntiCancer","University of California, San Diego",8
+"Novartis","University of California, San Diego",2
+"Allergan","University of Lübeck",1
+"Astellas Pharma","University of Lübeck",2
+"AstraZeneca","University of Lübeck",1
+"Boehringer Ingelheim","University of Lübeck",1
+"Bristol-Myers Squibb","University of Lübeck",1
+"Eli Lilly","University of Lübeck",1
+"Novartis","University of Lübeck",1
+"Pfizer","University of Lübeck",3
+"Sanofi","University of Lübeck",1
+"Alere","Université Paris Cité",2
+"Amgen","Université Paris Cité",2
+"Bayer","Université Paris Cité",1
+"Bristol-Myers Squibb","Université Paris Cité",1
+"GlaxoSmithKline","Université Paris Cité",1
+"Novartis","Université Paris Cité",3
+"Roche","Université Paris Cité",2
+"Takeda","Université Paris Cité",1
+"Assistance Publique – Hôpitaux de Paris","Genzyme",1
+"Heidelberg University","Genzyme",1
+"Inserm","Genzyme",2
+"Sanofi","Genzyme",1
+"University Hospital Heidelberg","Genzyme",1
+"University Hospital Schleswig-Holstein","Genzyme",1
+"University of Lübeck","Genzyme",1
+"Université Paris Cité","Genzyme",1
+"Heidelberg University","Merck_unknown",1
+"KU Leuven","Merck_unknown",4
+"University Hospital Heidelberg","Merck_unknown",1
+"University Hospital Schleswig-Holstein","Merck_unknown",1
+"University of California, San Diego","Merck_unknown",1
+"University of Lübeck","Merck_unknown",1
+"Assistance Publique – Hôpitaux de Paris","MSD",1
+"Heidelberg University","MSD",2
+"Inserm","MSD",4
+"KU Leuven","MSD",1
+"University Hospital Heidelberg","MSD",2
+"University Hospital Schleswig-Holstein","MSD",1
+"University of Lübeck","MSD",1
+"Université Paris Cité","MSD",1
+"Assistance Publique – Hôpitaux de Paris","Shire",1
+"Inserm","Shire",2
+"KU Leuven","Shire",2
+"University of California, San Diego","Shire",1
+"Université Paris Cité","Shire",1
+"Boehringer Ingelheim","Boehringer Ingelheim Pharma",10
+"Boehringer Ingelheim","Boehringer Ingelheim RCV",7
+"Brigham and Women's Hospital","Optalert",2
+"Circadian","Optalert",2
+"Harvard University","Optalert",2
+"Monash University","Optalert",3
+"Brigham and Women's Hospital","Signify",2
+"Circadian","Signify",2
+"Harvard University","Signify",2
+"Monash University","Signify",3
+"Brigham and Women's Hospital","Vanda Pharmaceuticals",2
+"Circadian","Vanda Pharmaceuticals",2
+"Harvard University","Vanda Pharmaceuticals",2
+"Monash University","Vanda Pharmaceuticals",2
+"Heidelberg University","Heidelberg Engineering",1
+"University Hospital Heidelberg","Heidelberg Engineering",1
+"University of California, San Diego","Heidelberg Engineering",4
+"Heidelberg University","AbbVie",1
+"KU Leuven","AbbVie",3
+"University Hospital Heidelberg","AbbVie",1
+"University Hospital Schleswig-Holstein","AbbVie",1
+"University of Lübeck","AbbVie",1
+"Janssen","Janssen Research & Development",8
+"Novartis","Novartis Vaccines and Diagnostics",24
+"Novartis","Novartis Vaccines",29

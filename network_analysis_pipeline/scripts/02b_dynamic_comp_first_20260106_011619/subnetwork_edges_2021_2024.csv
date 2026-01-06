@@ -1,0 +1,791 @@
+﻿"from","to","weight"
+"AbbVie","AbbVie",38
+"Abbott","Abbott",22
+"Amgen","Amgen",2
+"AbbVie","Amsterdam University Medical Centers",6
+"Abbott","Amsterdam University Medical Centers",3
+"Amgen","Amsterdam University Medical Centers",3
+"AbbVie","Assistance Publique – Hôpitaux de Paris",7
+"Abbott","Assistance Publique – Hôpitaux de Paris",1
+"Amgen","Assistance Publique – Hôpitaux de Paris",7
+"Amsterdam University Medical Centers","Astellas Pharma",1
+"Assistance Publique – Hôpitaux de Paris","Astellas Pharma",5
+"Astellas Pharma","Astellas Pharma",1
+"Amsterdam University Medical Centers","AstraZeneca",13
+"Assistance Publique – Hôpitaux de Paris","AstraZeneca",5
+"AstraZeneca","AstraZeneca",293
+"Amsterdam University Medical Centers","Bayer",5
+"Assistance Publique – Hôpitaux de Paris","Bayer",7
+"AstraZeneca","Bayer",11
+"Bayer","Bayer",56
+"Amsterdam University Medical Centers","Biogen",3
+"Assistance Publique – Hôpitaux de Paris","Biogen",1
+"Biogen","Biogen",3
+"Amgen","Boehringer Ingelheim",2
+"Amgen","Boehringer Ingelheim",1
+"Amsterdam University Medical Centers","Boehringer Ingelheim",7
+"Assistance Publique – Hôpitaux de Paris","Boehringer Ingelheim",5
+"AstraZeneca","Boehringer Ingelheim",1
+"AstraZeneca","Boehringer Ingelheim",1
+"Boehringer Ingelheim","Boehringer Ingelheim",14
+"Amsterdam University Medical Centers","Boston Scientific",3
+"Assistance Publique – Hôpitaux de Paris","Boston Scientific",4
+"Boston Scientific","Boston Scientific",4
+"Amsterdam University Medical Centers","Bristol-Myers Squibb",4
+"Assistance Publique – Hôpitaux de Paris","Bristol-Myers Squibb",9
+"Bristol-Myers Squibb","Bristol-Myers Squibb",26
+"AbbVie","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",29
+"Abbott","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",1
+"Astellas Pharma","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",2
+"AstraZeneca","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",3
+"Bayer","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",2
+"Biogen","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",16
+"Boehringer Ingelheim","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",6
+"Boston Scientific","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",2
+"Bristol-Myers Squibb","Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",2
+"AbbVie","Charité - Universitätsmedizin Berlin",15
+"Abbott","Charité - Universitätsmedizin Berlin",7
+"Amgen","Charité - Universitätsmedizin Berlin",16
+"Astellas Pharma","Charité - Universitätsmedizin Berlin",3
+"AstraZeneca","Charité - Universitätsmedizin Berlin",14
+"Bayer","Charité - Universitätsmedizin Berlin",15
+"Biogen","Charité - Universitätsmedizin Berlin",3
+"Boehringer Ingelheim","Charité - Universitätsmedizin Berlin",9
+"Boston Scientific","Charité - Universitätsmedizin Berlin",4
+"Bristol-Myers Squibb","Charité - Universitätsmedizin Berlin",10
+"Amsterdam University Medical Centers","Daiichi Sankyo",1
+"Assistance Publique – Hôpitaux de Paris","Daiichi Sankyo",4
+"AstraZeneca","Daiichi Sankyo",2
+"Bayer","Daiichi Sankyo",1
+"Charité - Universitätsmedizin Berlin","Daiichi Sankyo",2
+"Daiichi Sankyo","Daiichi Sankyo",55
+"AbbVie","Dana-Farber Cancer Institute",2
+"Amgen","Dana-Farber Cancer Institute",3
+"Astellas Pharma","Dana-Farber Cancer Institute",5
+"AstraZeneca","Dana-Farber Cancer Institute",19
+"Bayer","Dana-Farber Cancer Institute",9
+"Boehringer Ingelheim","Dana-Farber Cancer Institute",6
+"Boston Scientific","Dana-Farber Cancer Institute",2
+"Bristol-Myers Squibb","Dana-Farber Cancer Institute",23
+"Daiichi Sankyo","Dana-Farber Cancer Institute",1
+"Amgen","Eastern Cooperative Oncology Group",3
+"Astellas Pharma","Eastern Cooperative Oncology Group",15
+"AstraZeneca","Eastern Cooperative Oncology Group",16
+"Bayer","Eastern Cooperative Oncology Group",17
+"Bristol-Myers Squibb","Eastern Cooperative Oncology Group",15
+"Daiichi Sankyo","Eastern Cooperative Oncology Group",3
+"Amsterdam University Medical Centers","Eisai",1
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Eisai",1
+"Charité - Universitätsmedizin Berlin","Eisai",1
+"Dana-Farber Cancer Institute","Eisai",2
+"Eisai","Eisai",10
+"Amsterdam University Medical Centers","Eli Lilly",4
+"Assistance Publique – Hôpitaux de Paris","Eli Lilly",2
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Eli Lilly",11
+"Charité - Universitätsmedizin Berlin","Eli Lilly",9
+"Dana-Farber Cancer Institute","Eli Lilly",12
+"Eastern Cooperative Oncology Group","Eli Lilly",2
+"Eli Lilly","Eli Lilly",58
+"AbbVie","Freie Universität Berlin",10
+"Abbott","Freie Universität Berlin",2
+"Amgen","Freie Universität Berlin",7
+"Astellas Pharma","Freie Universität Berlin",2
+"AstraZeneca","Freie Universität Berlin",4
+"Bayer","Freie Universität Berlin",4
+"Boehringer Ingelheim","Freie Universität Berlin",6
+"Boston Scientific","Freie Universität Berlin",2
+"Bristol-Myers Squibb","Freie Universität Berlin",5
+"Daiichi Sankyo","Freie Universität Berlin",1
+"Eli Lilly","Freie Universität Berlin",4
+"Amsterdam University Medical Centers","Genentech",2
+"Assistance Publique – Hôpitaux de Paris","Genentech",1
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Genentech",3
+"Charité - Universitätsmedizin Berlin","Genentech",8
+"Dana-Farber Cancer Institute","Genentech",4
+"Freie Universität Berlin","Genentech",5
+"Genentech","Genentech",15
+"Assistance Publique – Hôpitaux de Paris","Gilead Sciences",3
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Gilead Sciences",7
+"Charité - Universitätsmedizin Berlin","Gilead Sciences",3
+"Dana-Farber Cancer Institute","Gilead Sciences",2
+"Freie Universität Berlin","Gilead Sciences",1
+"Gilead Sciences","Gilead Sciences",16
+"Amsterdam University Medical Centers","GlaxoSmithKline",7
+"Assistance Publique – Hôpitaux de Paris","GlaxoSmithKline",11
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","GlaxoSmithKline",4
+"Charité - Universitätsmedizin Berlin","GlaxoSmithKline",9
+"Dana-Farber Cancer Institute","GlaxoSmithKline",5
+"Freie Universität Berlin","GlaxoSmithKline",4
+"GlaxoSmithKline","GlaxoSmithKline",57
+"AbbVie","Harvard University",9
+"Abbott","Harvard University",2
+"Amgen","Harvard University",9
+"Astellas Pharma","Harvard University",9
+"AstraZeneca","Harvard University",23
+"Bayer","Harvard University",14
+"Biogen","Harvard University",6
+"Boehringer Ingelheim","Harvard University",12
+"Boston Scientific","Harvard University",4
+"Bristol-Myers Squibb","Harvard University",20
+"Daiichi Sankyo","Harvard University",4
+"Eisai","Harvard University",4
+"Eli Lilly","Harvard University",15
+"Genentech","Harvard University",6
+"Gilead Sciences","Harvard University",2
+"GlaxoSmithKline","Harvard University",7
+"Abbott","Heidelberg University",1
+"Amgen","Heidelberg University",6
+"Astellas Pharma","Heidelberg University",7
+"AstraZeneca","Heidelberg University",10
+"Bayer","Heidelberg University",10
+"Biogen","Heidelberg University",4
+"Boehringer Ingelheim","Heidelberg University",5
+"Bristol-Myers Squibb","Heidelberg University",12
+"Eisai","Heidelberg University",4
+"Eli Lilly","Heidelberg University",3
+"Gilead Sciences","Heidelberg University",2
+"GlaxoSmithKline","Heidelberg University",11
+"AbbVie","Humanitas University",19
+"Amgen","Humanitas University",12
+"AstraZeneca","Humanitas University",5
+"Bayer","Humanitas University",1
+"Biogen","Humanitas University",9
+"Boehringer Ingelheim","Humanitas University",8
+"Boston Scientific","Humanitas University",2
+"Bristol-Myers Squibb","Humanitas University",9
+"Daiichi Sankyo","Humanitas University",1
+"Eisai","Humanitas University",2
+"Eli Lilly","Humanitas University",11
+"Genentech","Humanitas University",2
+"Gilead Sciences","Humanitas University",12
+"GlaxoSmithKline","Humanitas University",1
+"AbbVie","Humboldt-Universität zu Berlin",10
+"Abbott","Humboldt-Universität zu Berlin",2
+"Amgen","Humboldt-Universität zu Berlin",8
+"Astellas Pharma","Humboldt-Universität zu Berlin",2
+"AstraZeneca","Humboldt-Universität zu Berlin",4
+"Bayer","Humboldt-Universität zu Berlin",4
+"Boehringer Ingelheim","Humboldt-Universität zu Berlin",6
+"Boston Scientific","Humboldt-Universität zu Berlin",2
+"Bristol-Myers Squibb","Humboldt-Universität zu Berlin",5
+"Daiichi Sankyo","Humboldt-Universität zu Berlin",1
+"Eli Lilly","Humboldt-Universität zu Berlin",4
+"Genentech","Humboldt-Universität zu Berlin",5
+"Gilead Sciences","Humboldt-Universität zu Berlin",1
+"GlaxoSmithKline","Humboldt-Universität zu Berlin",4
+"AbbVie","IRCCS Humanitas Research Hospital",20
+"Abbott","IRCCS Humanitas Research Hospital",1
+"Amgen","IRCCS Humanitas Research Hospital",11
+"Astellas Pharma","IRCCS Humanitas Research Hospital",1
+"AstraZeneca","IRCCS Humanitas Research Hospital",5
+"Bayer","IRCCS Humanitas Research Hospital",1
+"Biogen","IRCCS Humanitas Research Hospital",8
+"Boehringer Ingelheim","IRCCS Humanitas Research Hospital",7
+"Boston Scientific","IRCCS Humanitas Research Hospital",2
+"Bristol-Myers Squibb","IRCCS Humanitas Research Hospital",9
+"Daiichi Sankyo","IRCCS Humanitas Research Hospital",1
+"Eisai","IRCCS Humanitas Research Hospital",2
+"Eli Lilly","IRCCS Humanitas Research Hospital",11
+"Genentech","IRCCS Humanitas Research Hospital",2
+"Gilead Sciences","IRCCS Humanitas Research Hospital",11
+"GlaxoSmithKline","IRCCS Humanitas Research Hospital",1
+"AbbVie","Inserm",15
+"Abbott","Inserm",4
+"Amgen","Inserm",16
+"Astellas Pharma","Inserm",4
+"AstraZeneca","Inserm",15
+"Bayer","Inserm",10
+"Biogen","Inserm",7
+"Boehringer Ingelheim","Inserm",24
+"Boston Scientific","Inserm",1
+"Bristol-Myers Squibb","Inserm",15
+"Daiichi Sankyo","Inserm",5
+"Eli Lilly","Inserm",10
+"Genentech","Inserm",5
+"Gilead Sciences","Inserm",5
+"GlaxoSmithKline","Inserm",12
+"AbbVie","Instituto de Salud Carlos III",8
+"Abbott","Instituto de Salud Carlos III",2
+"Amgen","Instituto de Salud Carlos III",1
+"Astellas Pharma","Instituto de Salud Carlos III",1
+"AstraZeneca","Instituto de Salud Carlos III",8
+"Bayer","Instituto de Salud Carlos III",5
+"Biogen","Instituto de Salud Carlos III",3
+"Boehringer Ingelheim","Instituto de Salud Carlos III",8
+"Boston Scientific","Instituto de Salud Carlos III",1
+"Bristol-Myers Squibb","Instituto de Salud Carlos III",1
+"Daiichi Sankyo","Instituto de Salud Carlos III",1
+"Eisai","Instituto de Salud Carlos III",1
+"Eli Lilly","Instituto de Salud Carlos III",9
+"Gilead Sciences","Instituto de Salud Carlos III",3
+"GlaxoSmithKline","Instituto de Salud Carlos III",6
+"Amsterdam University Medical Centers","Ipsen",1
+"Assistance Publique – Hôpitaux de Paris","Ipsen",10
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Ipsen",5
+"Dana-Farber Cancer Institute","Ipsen",3
+"Eastern Cooperative Oncology Group","Ipsen",10
+"Harvard University","Ipsen",3
+"Heidelberg University","Ipsen",3
+"Humanitas University","Ipsen",1
+"IRCCS Humanitas Research Hospital","Ipsen",1
+"Inserm","Ipsen",3
+"Instituto de Salud Carlos III","Ipsen",5
+"Ipsen","Ipsen",19
+"AbbVie","Istituti di Ricovero e Cura a Carattere Scientifico",29
+"Abbott","Istituti di Ricovero e Cura a Carattere Scientifico",1
+"Amgen","Istituti di Ricovero e Cura a Carattere Scientifico",18
+"Astellas Pharma","Istituti di Ricovero e Cura a Carattere Scientifico",3
+"AstraZeneca","Istituti di Ricovero e Cura a Carattere Scientifico",17
+"Bayer","Istituti di Ricovero e Cura a Carattere Scientifico",6
+"Biogen","Istituti di Ricovero e Cura a Carattere Scientifico",6
+"Boehringer Ingelheim","Istituti di Ricovero e Cura a Carattere Scientifico",6
+"Boston Scientific","Istituti di Ricovero e Cura a Carattere Scientifico",2
+"Bristol-Myers Squibb","Istituti di Ricovero e Cura a Carattere Scientifico",7
+"Daiichi Sankyo","Istituti di Ricovero e Cura a Carattere Scientifico",11
+"Eisai","Istituti di Ricovero e Cura a Carattere Scientifico",11
+"Eli Lilly","Istituti di Ricovero e Cura a Carattere Scientifico",18
+"Genentech","Istituti di Ricovero e Cura a Carattere Scientifico",5
+"Gilead Sciences","Istituti di Ricovero e Cura a Carattere Scientifico",9
+"GlaxoSmithKline","Istituti di Ricovero e Cura a Carattere Scientifico",5
+"Ipsen","Istituti di Ricovero e Cura a Carattere Scientifico",3
+"Amgen","Janssen",1
+"Amgen","Janssen",1
+"Amsterdam University Medical Centers","Janssen",5
+"Assistance Publique – Hôpitaux de Paris","Janssen",11
+"Boehringer Ingelheim","Janssen",1
+"Boehringer Ingelheim","Janssen",2
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Janssen",22
+"Charité - Universitätsmedizin Berlin","Janssen",11
+"Dana-Farber Cancer Institute","Janssen",10
+"Eastern Cooperative Oncology Group","Janssen",18
+"Freie Universität Berlin","Janssen",6
+"Harvard University","Janssen",12
+"Heidelberg University","Janssen",3
+"Humanitas University","Janssen",16
+"Humboldt-Universität zu Berlin","Janssen",6
+"IRCCS Humanitas Research Hospital","Janssen",14
+"Inserm","Janssen",14
+"Instituto de Salud Carlos III","Janssen",8
+"Istituti di Ricovero e Cura a Carattere Scientifico","Janssen",21
+"Janssen","Janssen",15
+"AbbVie","Johns Hopkins University",4
+"Amgen","Johns Hopkins University",11
+"Astellas Pharma","Johns Hopkins University",4
+"AstraZeneca","Johns Hopkins University",14
+"Bayer","Johns Hopkins University",5
+"Biogen","Johns Hopkins University",1
+"Boehringer Ingelheim","Johns Hopkins University",2
+"Boston Scientific","Johns Hopkins University",1
+"Bristol-Myers Squibb","Johns Hopkins University",20
+"Daiichi Sankyo","Johns Hopkins University",2
+"Eli Lilly","Johns Hopkins University",7
+"Genentech","Johns Hopkins University",5
+"GlaxoSmithKline","Johns Hopkins University",5
+"Janssen","Johns Hopkins University",12
+"AbbVie","KU Leuven",20
+"Abbott","KU Leuven",9
+"Amgen","KU Leuven",4
+"Astellas Pharma","KU Leuven",1
+"AstraZeneca","KU Leuven",17
+"Bayer","KU Leuven",8
+"Biogen","KU Leuven",9
+"Boehringer Ingelheim","KU Leuven",10
+"Bristol-Myers Squibb","KU Leuven",10
+"Daiichi Sankyo","KU Leuven",3
+"Eisai","KU Leuven",2
+"Eli Lilly","KU Leuven",11
+"Genentech","KU Leuven",2
+"Gilead Sciences","KU Leuven",8
+"GlaxoSmithKline","KU Leuven",8
+"Ipsen","KU Leuven",4
+"Janssen","KU Leuven",24
+"AbbVie","Kyoto Prefectural University of Medicine",1
+"Abbott","Kyoto Prefectural University of Medicine",15
+"Astellas Pharma","Kyoto Prefectural University of Medicine",32
+"AstraZeneca","Kyoto Prefectural University of Medicine",29
+"Daiichi Sankyo","Kyoto Prefectural University of Medicine",42
+"Eli Lilly","Kyoto Prefectural University of Medicine",35
+"Janssen","Kyoto Prefectural University of Medicine",1
+"Assistance Publique – Hôpitaux de Paris","Kyowa Kirin",7
+"Charité - Universitätsmedizin Berlin","Kyowa Kirin",7
+"Freie Universität Berlin","Kyowa Kirin",2
+"Humanitas University","Kyowa Kirin",1
+"Humboldt-Universität zu Berlin","Kyowa Kirin",2
+"Inserm","Kyowa Kirin",4
+"Instituto de Salud Carlos III","Kyowa Kirin",1
+"Istituti di Ricovero e Cura a Carattere Scientifico","Kyowa Kirin",2
+"KU Leuven","Kyowa Kirin",6
+"Kyoto Prefectural University of Medicine","Kyowa Kirin",24
+"Kyowa Kirin","Kyowa Kirin",5
+"Amsterdam University Medical Centers","MSD",10
+"Assistance Publique – Hôpitaux de Paris","MSD",10
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","MSD",24
+"Charité - Universitätsmedizin Berlin","MSD",5
+"Dana-Farber Cancer Institute","MSD",3
+"Eastern Cooperative Oncology Group","MSD",19
+"Freie Universität Berlin","MSD",3
+"Harvard University","MSD",5
+"Heidelberg University","MSD",9
+"Humanitas University","MSD",18
+"Humboldt-Universität zu Berlin","MSD",3
+"IRCCS Humanitas Research Hospital","MSD",19
+"Inserm","MSD",12
+"Instituto de Salud Carlos III","MSD",10
+"Istituti di Ricovero e Cura a Carattere Scientifico","MSD",23
+"Johns Hopkins University","MSD",1
+"KU Leuven","MSD",22
+"Kyoto Prefectural University of Medicine","MSD",27
+"MSD","MSD",1
+"AbbVie","Medical University of Vienna",21
+"Abbott","Medical University of Vienna",1
+"Amgen","Medical University of Vienna",3
+"Astellas Pharma","Medical University of Vienna",4
+"AstraZeneca","Medical University of Vienna",10
+"Bayer","Medical University of Vienna",16
+"Biogen","Medical University of Vienna",3
+"Boehringer Ingelheim","Medical University of Vienna",11
+"Bristol-Myers Squibb","Medical University of Vienna",14
+"Daiichi Sankyo","Medical University of Vienna",4
+"Eisai","Medical University of Vienna",1
+"Eli Lilly","Medical University of Vienna",15
+"Genentech","Medical University of Vienna",1
+"Gilead Sciences","Medical University of Vienna",12
+"GlaxoSmithKline","Medical University of Vienna",4
+"Ipsen","Medical University of Vienna",4
+"Janssen","Medical University of Vienna",10
+"Kyowa Kirin","Medical University of Vienna",1
+"MSD","Medical University of Vienna",14
+"Amsterdam University Medical Centers","Medtronic",4
+"Assistance Publique – Hôpitaux de Paris","Medtronic",3
+"Charité - Universitätsmedizin Berlin","Medtronic",8
+"Freie Universität Berlin","Medtronic",2
+"Harvard University","Medtronic",2
+"Heidelberg University","Medtronic",5
+"Humanitas University","Medtronic",4
+"Humboldt-Universität zu Berlin","Medtronic",2
+"IRCCS Humanitas Research Hospital","Medtronic",3
+"Inserm","Medtronic",2
+"Istituti di Ricovero e Cura a Carattere Scientifico","Medtronic",3
+"KU Leuven","Medtronic",4
+"Kyoto Prefectural University of Medicine","Medtronic",12
+"Medical University of Vienna","Medtronic",1
+"Medtronic","Medtronic",4
+"AbbVie","Memorial Sloan Kettering Cancer Center",3
+"Amgen","Memorial Sloan Kettering Cancer Center",8
+"Astellas Pharma","Memorial Sloan Kettering Cancer Center",1
+"AstraZeneca","Memorial Sloan Kettering Cancer Center",24
+"Bayer","Memorial Sloan Kettering Cancer Center",7
+"Boehringer Ingelheim","Memorial Sloan Kettering Cancer Center",5
+"Bristol-Myers Squibb","Memorial Sloan Kettering Cancer Center",7
+"Daiichi Sankyo","Memorial Sloan Kettering Cancer Center",10
+"Eisai","Memorial Sloan Kettering Cancer Center",8
+"Eli Lilly","Memorial Sloan Kettering Cancer Center",16
+"Genentech","Memorial Sloan Kettering Cancer Center",9
+"Gilead Sciences","Memorial Sloan Kettering Cancer Center",2
+"GlaxoSmithKline","Memorial Sloan Kettering Cancer Center",6
+"Ipsen","Memorial Sloan Kettering Cancer Center",4
+"Janssen","Memorial Sloan Kettering Cancer Center",7
+"Amgen","Novartis",2
+"Amgen","Novartis",1
+"Amsterdam University Medical Centers","Novartis",6
+"Assistance Publique – Hôpitaux de Paris","Novartis",16
+"AstraZeneca","Novartis",1
+"AstraZeneca","Novartis",1
+"Boehringer Ingelheim","Novartis",3
+"Boehringer Ingelheim","Novartis",3
+"Bristol-Myers Squibb","Novartis",1
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Novartis",3
+"Charité - Universitätsmedizin Berlin","Novartis",49
+"Dana-Farber Cancer Institute","Novartis",20
+"Eastern Cooperative Oncology Group","Novartis",7
+"Freie Universität Berlin","Novartis",23
+"Harvard University","Novartis",30
+"Heidelberg University","Novartis",16
+"Humanitas University","Novartis",12
+"Humboldt-Universität zu Berlin","Novartis",23
+"IRCCS Humanitas Research Hospital","Novartis",11
+"Inserm","Novartis",27
+"Instituto de Salud Carlos III","Novartis",12
+"Istituti di Ricovero e Cura a Carattere Scientifico","Novartis",26
+"Janssen","Novartis",2
+"Janssen","Novartis",1
+"Johns Hopkins University","Novartis",11
+"KU Leuven","Novartis",11
+"Medical University of Vienna","Novartis",31
+"Memorial Sloan Kettering Cancer Center","Novartis",22
+"Novartis","Novartis",55
+"Amsterdam University Medical Centers","Novo Nordisk",3
+"Assistance Publique – Hôpitaux de Paris","Novo Nordisk",3
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Novo Nordisk",2
+"Harvard University","Novo Nordisk",3
+"Humanitas University","Novo Nordisk",2
+"IRCCS Humanitas Research Hospital","Novo Nordisk",2
+"Inserm","Novo Nordisk",5
+"Instituto de Salud Carlos III","Novo Nordisk",9
+"Istituti di Ricovero e Cura a Carattere Scientifico","Novo Nordisk",5
+"Johns Hopkins University","Novo Nordisk",3
+"KU Leuven","Novo Nordisk",3
+"Medical University of Vienna","Novo Nordisk",2
+"Novo Nordisk","Novo Nordisk",58
+"Amsterdam University Medical Centers","Pfizer",3
+"Assistance Publique – Hôpitaux de Paris","Pfizer",10
+"Biogen","Pfizer",1
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Pfizer",26
+"Charité - Universitätsmedizin Berlin","Pfizer",18
+"Dana-Farber Cancer Institute","Pfizer",9
+"Eastern Cooperative Oncology Group","Pfizer",9
+"Freie Universität Berlin","Pfizer",11
+"GlaxoSmithKline","Pfizer",1
+"Harvard University","Pfizer",19
+"Heidelberg University","Pfizer",17
+"Humanitas University","Pfizer",19
+"Humboldt-Universität zu Berlin","Pfizer",12
+"IRCCS Humanitas Research Hospital","Pfizer",22
+"Inserm","Pfizer",18
+"Instituto de Salud Carlos III","Pfizer",12
+"Istituti di Ricovero e Cura a Carattere Scientifico","Pfizer",29
+"Johns Hopkins University","Pfizer",9
+"KU Leuven","Pfizer",20
+"Medical University of Vienna","Pfizer",14
+"Memorial Sloan Kettering Cancer Center","Pfizer",11
+"Pfizer","Pfizer",69
+"Amsterdam University Medical Centers","Roche",9
+"Assistance Publique – Hôpitaux de Paris","Roche",8
+"AstraZeneca","Roche",1
+"Boehringer Ingelheim","Roche",1
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Roche",9
+"Charité - Universitätsmedizin Berlin","Roche",17
+"Dana-Farber Cancer Institute","Roche",10
+"Eastern Cooperative Oncology Group","Roche",9
+"Eisai","Roche",1
+"Freie Universität Berlin","Roche",9
+"Genentech","Roche",2
+"Genentech","Roche",15
+"Harvard University","Roche",18
+"Heidelberg University","Roche",15
+"Humanitas University","Roche",10
+"Humboldt-Universität zu Berlin","Roche",9
+"IRCCS Humanitas Research Hospital","Roche",10
+"Inserm","Roche",16
+"Instituto de Salud Carlos III","Roche",2
+"Istituti di Ricovero e Cura a Carattere Scientifico","Roche",15
+"Janssen","Roche",1
+"Johns Hopkins University","Roche",1
+"KU Leuven","Roche",11
+"Medical University of Vienna","Roche",18
+"Memorial Sloan Kettering Cancer Center","Roche",5
+"Novartis","Roche",1
+"Roche","Roche",127
+"AbbVie","Sanofi",1
+"Amsterdam University Medical Centers","Sanofi",4
+"Assistance Publique – Hôpitaux de Paris","Sanofi",16
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Sanofi",1
+"Charité - Universitätsmedizin Berlin","Sanofi",21
+"Dana-Farber Cancer Institute","Sanofi",2
+"Eastern Cooperative Oncology Group","Sanofi",4
+"Freie Universität Berlin","Sanofi",10
+"Harvard University","Sanofi",10
+"Heidelberg University","Sanofi",13
+"Humanitas University","Sanofi",3
+"Humboldt-Universität zu Berlin","Sanofi",10
+"IRCCS Humanitas Research Hospital","Sanofi",3
+"Inserm","Sanofi",25
+"Instituto de Salud Carlos III","Sanofi",8
+"Istituti di Ricovero e Cura a Carattere Scientifico","Sanofi",14
+"Janssen","Sanofi",1
+"Johns Hopkins University","Sanofi",6
+"KU Leuven","Sanofi",4
+"Kyoto Prefectural University of Medicine","Sanofi",41
+"Medical University of Vienna","Sanofi",12
+"Memorial Sloan Kettering Cancer Center","Sanofi",4
+"Novartis","Sanofi",1
+"Novo Nordisk","Sanofi",1
+"Sanofi","Sanofi",36
+"Amsterdam University Medical Centers","Servier",8
+"Assistance Publique – Hôpitaux de Paris","Servier",4
+"Charité - Universitätsmedizin Berlin","Servier",3
+"Dana-Farber Cancer Institute","Servier",4
+"Eisai","Servier",1
+"Freie Universität Berlin","Servier",1
+"Harvard University","Servier",5
+"Heidelberg University","Servier",2
+"Humanitas University","Servier",1
+"Humboldt-Universität zu Berlin","Servier",1
+"IRCCS Humanitas Research Hospital","Servier",1
+"Inserm","Servier",10
+"Instituto de Salud Carlos III","Servier",2
+"Istituti di Ricovero e Cura a Carattere Scientifico","Servier",2
+"KU Leuven","Servier",1
+"Medical University of Vienna","Servier",2
+"Servier","Servier",16
+"Amsterdam University Medical Centers","Takeda",3
+"Assistance Publique – Hôpitaux de Paris","Takeda",9
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Takeda",23
+"Charité - Universitätsmedizin Berlin","Takeda",13
+"Dana-Farber Cancer Institute","Takeda",5
+"Freie Universität Berlin","Takeda",9
+"Harvard University","Takeda",13
+"Heidelberg University","Takeda",3
+"Humanitas University","Takeda",19
+"Humboldt-Universität zu Berlin","Takeda",9
+"IRCCS Humanitas Research Hospital","Takeda",16
+"Inserm","Takeda",15
+"Instituto de Salud Carlos III","Takeda",4
+"Istituti di Ricovero e Cura a Carattere Scientifico","Takeda",20
+"Johns Hopkins University","Takeda",4
+"KU Leuven","Takeda",33
+"Kyoto Prefectural University of Medicine","Takeda",47
+"Medical University of Vienna","Takeda",11
+"Memorial Sloan Kettering Cancer Center","Takeda",5
+"Novartis","Takeda",1
+"Sanofi","Takeda",1
+"Takeda","Takeda",43
+"AbbVie","The University of Texas MD Anderson Cancer Center",7
+"Amgen","The University of Texas MD Anderson Cancer Center",8
+"Astellas Pharma","The University of Texas MD Anderson Cancer Center",6
+"AstraZeneca","The University of Texas MD Anderson Cancer Center",28
+"Bayer","The University of Texas MD Anderson Cancer Center",11
+"Boehringer Ingelheim","The University of Texas MD Anderson Cancer Center",9
+"Bristol-Myers Squibb","The University of Texas MD Anderson Cancer Center",31
+"Daiichi Sankyo","The University of Texas MD Anderson Cancer Center",7
+"Eisai","The University of Texas MD Anderson Cancer Center",5
+"Eli Lilly","The University of Texas MD Anderson Cancer Center",16
+"Genentech","The University of Texas MD Anderson Cancer Center",13
+"Gilead Sciences","The University of Texas MD Anderson Cancer Center",7
+"GlaxoSmithKline","The University of Texas MD Anderson Cancer Center",17
+"Ipsen","The University of Texas MD Anderson Cancer Center",6
+"Janssen","The University of Texas MD Anderson Cancer Center",12
+"MSD","The University of Texas MD Anderson Cancer Center",6
+"Novartis","The University of Texas MD Anderson Cancer Center",17
+"Pfizer","The University of Texas MD Anderson Cancer Center",27
+"Roche","The University of Texas MD Anderson Cancer Center",11
+"Sanofi","The University of Texas MD Anderson Cancer Center",6
+"Servier","The University of Texas MD Anderson Cancer Center",1
+"Takeda","The University of Texas MD Anderson Cancer Center",23
+"AbbVie","Universidad Autónoma de Madrid",16
+"Amgen","Universidad Autónoma de Madrid",7
+"Astellas Pharma","Universidad Autónoma de Madrid",6
+"AstraZeneca","Universidad Autónoma de Madrid",9
+"Bayer","Universidad Autónoma de Madrid",7
+"Biogen","Universidad Autónoma de Madrid",11
+"Boehringer Ingelheim","Universidad Autónoma de Madrid",4
+"Eli Lilly","Universidad Autónoma de Madrid",11
+"Gilead Sciences","Universidad Autónoma de Madrid",3
+"GlaxoSmithKline","Universidad Autónoma de Madrid",6
+"Janssen","Universidad Autónoma de Madrid",15
+"Kyowa Kirin","Universidad Autónoma de Madrid",7
+"MSD","Universidad Autónoma de Madrid",15
+"Novartis","Universidad Autónoma de Madrid",1
+"Novo Nordisk","Universidad Autónoma de Madrid",7
+"Pfizer","Universidad Autónoma de Madrid",15
+"Roche","Universidad Autónoma de Madrid",7
+"Sanofi","Universidad Autónoma de Madrid",6
+"Takeda","Universidad Autónoma de Madrid",18
+"AbbVie","University Medical Center Groningen",18
+"Abbott","University Medical Center Groningen",14
+"Amgen","University Medical Center Groningen",3
+"Astellas Pharma","University Medical Center Groningen",3
+"AstraZeneca","University Medical Center Groningen",21
+"Bayer","University Medical Center Groningen",7
+"Boehringer Ingelheim","University Medical Center Groningen",9
+"Bristol-Myers Squibb","University Medical Center Groningen",14
+"Daiichi Sankyo","University Medical Center Groningen",2
+"Eli Lilly","University Medical Center Groningen",1
+"Genentech","University Medical Center Groningen",3
+"GlaxoSmithKline","University Medical Center Groningen",3
+"Ipsen","University Medical Center Groningen",1
+"Janssen","University Medical Center Groningen",10
+"Kyowa Kirin","University Medical Center Groningen",1
+"MSD","University Medical Center Groningen",7
+"Medtronic","University Medical Center Groningen",1
+"Novartis","University Medical Center Groningen",25
+"Novo Nordisk","University Medical Center Groningen",13
+"Pfizer","University Medical Center Groningen",12
+"Roche","University Medical Center Groningen",22
+"Sanofi","University Medical Center Groningen",1
+"Servier","University Medical Center Groningen",3
+"Takeda","University Medical Center Groningen",11
+"AbbVie","University of Groningen",19
+"Abbott","University of Groningen",11
+"Amgen","University of Groningen",3
+"Astellas Pharma","University of Groningen",4
+"AstraZeneca","University of Groningen",19
+"Bayer","University of Groningen",7
+"Boehringer Ingelheim","University of Groningen",8
+"Bristol-Myers Squibb","University of Groningen",13
+"Daiichi Sankyo","University of Groningen",2
+"Eli Lilly","University of Groningen",1
+"Genentech","University of Groningen",3
+"Gilead Sciences","University of Groningen",1
+"GlaxoSmithKline","University of Groningen",3
+"Ipsen","University of Groningen",1
+"Janssen","University of Groningen",11
+"Kyowa Kirin","University of Groningen",1
+"MSD","University of Groningen",6
+"Novartis","University of Groningen",23
+"Novo Nordisk","University of Groningen",11
+"Pfizer","University of Groningen",11
+"Roche","University of Groningen",21
+"Sanofi","University of Groningen",1
+"Servier","University of Groningen",3
+"Takeda","University of Groningen",10
+"AbbVie","University of Oxford",7
+"Abbott","University of Oxford",1
+"Amgen","University of Oxford",4
+"Astellas Pharma","University of Oxford",2
+"AstraZeneca","University of Oxford",12
+"Bayer","University of Oxford",2
+"Biogen","University of Oxford",2
+"Boehringer Ingelheim","University of Oxford",30
+"Bristol-Myers Squibb","University of Oxford",2
+"Eisai","University of Oxford",1
+"Eli Lilly","University of Oxford",25
+"Genentech","University of Oxford",10
+"GlaxoSmithKline","University of Oxford",14
+"Janssen","University of Oxford",14
+"Kyowa Kirin","University of Oxford",1
+"MSD","University of Oxford",2
+"Medtronic","University of Oxford",2
+"Novartis","University of Oxford",12
+"Novo Nordisk","University of Oxford",7
+"Pfizer","University of Oxford",8
+"Roche","University of Oxford",14
+"Sanofi","University of Oxford",5
+"Servier","University of Oxford",2
+"Takeda","University of Oxford",3
+"AbbVie","University of Toronto",13
+"Abbott","University of Toronto",2
+"Amgen","University of Toronto",15
+"Astellas Pharma","University of Toronto",5
+"AstraZeneca","University of Toronto",15
+"Bayer","University of Toronto",11
+"Biogen","University of Toronto",3
+"Boehringer Ingelheim","University of Toronto",8
+"Boston Scientific","University of Toronto",2
+"Bristol-Myers Squibb","University of Toronto",13
+"Daiichi Sankyo","University of Toronto",3
+"Eisai","University of Toronto",1
+"Eli Lilly","University of Toronto",11
+"Genentech","University of Toronto",1
+"Gilead Sciences","University of Toronto",6
+"GlaxoSmithKline","University of Toronto",8
+"Janssen","University of Toronto",18
+"Kyowa Kirin","University of Toronto",1
+"MSD","University of Toronto",2
+"Medtronic","University of Toronto",2
+"Novartis","University of Toronto",19
+"Novo Nordisk","University of Toronto",4
+"Pfizer","University of Toronto",21
+"Roche","University of Toronto",17
+"Sanofi","University of Toronto",9
+"Servier","University of Toronto",1
+"Takeda","University of Toronto",5
+"AbbVie","Vall d'Hebron Hospital Universitari",1
+"Amgen","Vall d'Hebron Hospital Universitari",13
+"Astellas Pharma","Vall d'Hebron Hospital Universitari",6
+"AstraZeneca","Vall d'Hebron Hospital Universitari",15
+"Bayer","Vall d'Hebron Hospital Universitari",13
+"Boehringer Ingelheim","Vall d'Hebron Hospital Universitari",12
+"Bristol-Myers Squibb","Vall d'Hebron Hospital Universitari",11
+"Daiichi Sankyo","Vall d'Hebron Hospital Universitari",2
+"Eisai","Vall d'Hebron Hospital Universitari",4
+"Eli Lilly","Vall d'Hebron Hospital Universitari",9
+"Genentech","Vall d'Hebron Hospital Universitari",7
+"Gilead Sciences","Vall d'Hebron Hospital Universitari",1
+"GlaxoSmithKline","Vall d'Hebron Hospital Universitari",5
+"Ipsen","Vall d'Hebron Hospital Universitari",9
+"Janssen","Vall d'Hebron Hospital Universitari",11
+"MSD","Vall d'Hebron Hospital Universitari",12
+"Novartis","Vall d'Hebron Hospital Universitari",15
+"Novo Nordisk","Vall d'Hebron Hospital Universitari",6
+"Pfizer","Vall d'Hebron Hospital Universitari",18
+"Roche","Vall d'Hebron Hospital Universitari",15
+"Sanofi","Vall d'Hebron Hospital Universitari",17
+"Servier","Vall d'Hebron Hospital Universitari",6
+"Takeda","Vall d'Hebron Hospital Universitari",1
+"Amgen","Vall d'Hebron Institute of Oncology",11
+"Astellas Pharma","Vall d'Hebron Institute of Oncology",5
+"AstraZeneca","Vall d'Hebron Institute of Oncology",16
+"Bayer","Vall d'Hebron Institute of Oncology",12
+"Boehringer Ingelheim","Vall d'Hebron Institute of Oncology",10
+"Bristol-Myers Squibb","Vall d'Hebron Institute of Oncology",11
+"Daiichi Sankyo","Vall d'Hebron Institute of Oncology",4
+"Eisai","Vall d'Hebron Institute of Oncology",5
+"Eli Lilly","Vall d'Hebron Institute of Oncology",10
+"Genentech","Vall d'Hebron Institute of Oncology",8
+"Gilead Sciences","Vall d'Hebron Institute of Oncology",2
+"GlaxoSmithKline","Vall d'Hebron Institute of Oncology",7
+"Ipsen","Vall d'Hebron Institute of Oncology",4
+"Janssen","Vall d'Hebron Institute of Oncology",5
+"Kyowa Kirin","Vall d'Hebron Institute of Oncology",1
+"MSD","Vall d'Hebron Institute of Oncology",14
+"Novartis","Vall d'Hebron Institute of Oncology",11
+"Pfizer","Vall d'Hebron Institute of Oncology",15
+"Roche","Vall d'Hebron Institute of Oncology",18
+"Sanofi","Vall d'Hebron Institute of Oncology",14
+"Servier","Vall d'Hebron Institute of Oncology",8
+"AbbVie","Vita-Salute San Raffaele University",25
+"Abbott","Vita-Salute San Raffaele University",3
+"Amgen","Vita-Salute San Raffaele University",7
+"AstraZeneca","Vita-Salute San Raffaele University",11
+"Boston Scientific","Vita-Salute San Raffaele University",3
+"Eisai","Vita-Salute San Raffaele University",1
+"Eli Lilly","Vita-Salute San Raffaele University",1
+"Genentech","Vita-Salute San Raffaele University",11
+"Gilead Sciences","Vita-Salute San Raffaele University",3
+"GlaxoSmithKline","Vita-Salute San Raffaele University",1
+"Janssen","Vita-Salute San Raffaele University",18
+"MSD","Vita-Salute San Raffaele University",10
+"Novartis","Vita-Salute San Raffaele University",2
+"Novo Nordisk","Vita-Salute San Raffaele University",11
+"Pfizer","Vita-Salute San Raffaele University",24
+"Roche","Vita-Salute San Raffaele University",3
+"Sanofi","Vita-Salute San Raffaele University",2
+"Takeda","Vita-Salute San Raffaele University",5
+"Amsterdam University Medical Centers","Merck_unknown",7
+"Assistance Publique – Hôpitaux de Paris","Merck_unknown",4
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Merck_unknown",1
+"Dana-Farber Cancer Institute","Merck_unknown",14
+"Eastern Cooperative Oncology Group","Merck_unknown",4
+"Harvard University","Merck_unknown",19
+"Humanitas University","Merck_unknown",1
+"Inserm","Merck_unknown",3
+"Instituto de Salud Carlos III","Merck_unknown",1
+"Istituti di Ricovero e Cura a Carattere Scientifico","Merck_unknown",3
+"Johns Hopkins University","Merck_unknown",11
+"KU Leuven","Merck_unknown",3
+"Medical University of Vienna","Merck_unknown",4
+"Memorial Sloan Kettering Cancer Center","Merck_unknown",12
+"Novartis","Merck_unknown",2
+"The University of Texas MD Anderson Cancer Center","Merck_unknown",29
+"University Medical Center Groningen","Merck_unknown",2
+"University of Groningen","Merck_unknown",3
+"University of Oxford","Merck_unknown",4
+"University of Toronto","Merck_unknown",15
+"Vall d'Hebron Hospital Universitari","Merck_unknown",4
+"Vall d'Hebron Institute of Oncology","Merck_unknown",5
+"Vita-Salute San Raffaele University","Merck_unknown",2
+"Amsterdam University Medical Centers","Celgene",9
+"Assistance Publique – Hôpitaux de Paris","Celgene",2
+"Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas","Celgene",4
+"Charité - Universitätsmedizin Berlin","Celgene",9
+"Dana-Farber Cancer Institute","Celgene",6
+"Freie Universität Berlin","Celgene",5
+"Harvard University","Celgene",5
+"Heidelberg University","Celgene",1
+"Humanitas University","Celgene",9
+"Humboldt-Universität zu Berlin","Celgene",5
+"IRCCS Humanitas Research Hospital","Celgene",8
+"Inserm","Celgene",7
+"Instituto de Salud Carlos III","Celgene",2
+"Istituti di Ricovero e Cura a Carattere Scientifico","Celgene",9
+"Johns Hopkins University","Celgene",2
+"KU Leuven","Celgene",9
+"Medical University of Vienna","Celgene",8
+"Memorial Sloan Kettering Cancer Center","Celgene",1
+"The University of Texas MD Anderson Cancer Center","Celgene",4
+"Universidad Autónoma de Madrid","Celgene",3
+"University of Oxford","Celgene",3
+"University of Toronto","Celgene",3
+"Vall d'Hebron Hospital Universitari","Celgene",4
+"Vall d'Hebron Institute of Oncology","Celgene",6

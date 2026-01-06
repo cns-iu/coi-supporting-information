@@ -81,7 +81,7 @@ pip install openai requests tqdm sentence-transformers rapidfuzz cleanco numpy p
 
 ```
 pipeline/
-├── .env                          # API keys and configuration
+├── .env.EXAMPLE (rename to .env)                          # API keys and configuration
 ├── run_complete_pipeline.py      # Run all 3 stages
 ├── stage1_extraction.py          # Stage 1: Extract COI data
 ├── stage2_enrichment.py          # Stage 2: Enrich with APIs
@@ -179,19 +179,4 @@ python3 test_pipeline.py
 - All intermediate outputs saved in `data/` folder
 - Backup files created with `.bak` extension when cleaning scripts
 
-## Troubleshooting
 
-**DuckDuckGo returns 0 results:**
-- This is normal due to rate limiting
-- Other APIs (ROR, Wikidata, Crossref) wouldd provide good coverage
-
-**Stage 3 tokenizer error:**
-- Run with `TOKENIZERS_PARALLELISM=false`
-- Already configured to use single worker
-
-**Missing API key error:**
-- Check `.env` file has `OPENAI_API_KEY` set
-- Verify file is in pipeline root directory
-
-## Last Updated
-November 24, 2025

@@ -6,7 +6,7 @@ requests>=2.31.0
 tqdm>=4.65.0
 
 # Stage 2 enrichment
-duckduckgo-search>=3.0.0
+ddgs
 
 # Stage 3 canonicalization
 sentence-transformers>=2.2.0

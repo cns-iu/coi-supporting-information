@@ -1,0 +1,225 @@
+﻿"from","to","weight"
+"Allergan","Allergan",1
+"Amgen","Amgen",2
+"Amgen","Assistance Publique – Hôpitaux de Paris",2
+"Agensys, Inc, Santa Monica, California, United States of America.","Astellas Pharma",15
+"Astellas Pharma","Astellas Pharma",3
+"AstraZeneca","AstraZeneca",8
+"Assistance Publique – Hôpitaux de Paris","Bayer",1
+"Bayer","Bayer",2
+"Biogen","Biogen",21
+"Assistance Publique – Hôpitaux de Paris","Bristol-Myers Squibb",1
+"Bristol-Myers Squibb","Bristol-Myers Squibb",17
+"Amgen","Centre de recherche en Epidémiologie et Santé des Populations",2
+"Allergan","Department of Ophthalmology, University of Muenster Medical Center, Muenster, Germany",3
+"Bayer","Department of Ophthalmology, University of Muenster Medical Center, Muenster, Germany",3
+"Amgen","Délégation Paris 7",1
+"Bayer","Délégation Paris 7",1
+"Bristol-Myers Squibb","Délégation Paris 7",1
+"Eli Lilly","Eli Lilly",19
+"Astellas Pharma","Fukuoka University",2
+"Boehringer Ingelheim","Fukuoka University",2
+"Genentech","Genentech",1
+"Amgen","Gentofte Hospital",1
+"AstraZeneca","Gentofte Hospital",3
+"Bristol-Myers Squibb","Gentofte Hospital",3
+"Eli Lilly","Gentofte Hospital",2
+"Assistance Publique – Hôpitaux de Paris","GlaxoSmithKline",2
+"Centre de recherche en Epidémiologie et Santé des Populations","GlaxoSmithKline",1
+"Délégation Paris 7","GlaxoSmithKline",1
+"GlaxoSmithKline","GlaxoSmithKline",27
+"Allergan","Heidelberg University",2
+"AstraZeneca","Heidelberg University",1
+"Biogen","Heidelberg University",1
+"Boehringer Ingelheim","Heidelberg University",1
+"Genentech","Heidelberg University",1
+"Amgen","Inserm",5
+"Bayer","Inserm",1
+"Bristol-Myers Squibb","Inserm",1
+"GlaxoSmithKline","Inserm",3
+"Janssen","Janssen",4
+"Abbott","KU Leuven",1
+"Amgen","KU Leuven",1
+"AstraZeneca","KU Leuven",1
+"Biogen","KU Leuven",1
+"Bristol-Myers Squibb","KU Leuven",2
+"Genentech","KU Leuven",1
+"Janssen","KU Leuven",1
+"Assistance Publique – Hôpitaux de Paris","Novartis",4
+"Centre de recherche en Epidémiologie et Santé des Populations","Novartis",1
+"Department of Ophthalmology, University of Muenster Medical Center, Muenster, Germany","Novartis",3
+"Délégation Paris 7","Novartis",2
+"Fukuoka University","Novartis",2
+"Gentofte Hospital","Novartis",1
+"GlaxoSmithKline","Novartis",10
+"Heidelberg University","Novartis",7
+"Inserm","Novartis",4
+"KU Leuven","Novartis",1
+"Novartis","Novartis",12
+"Gentofte Hospital","Novo Nordisk",2
+"KU Leuven","Novo Nordisk",1
+"Novo Nordisk","Novo Nordisk",13
+"Astellas Pharma","Okayama University",5
+"Boehringer Ingelheim","Okayama University",8
+"Novartis","Okayama University",4
+"Novo Nordisk","Okayama University",3
+"Department of Ophthalmology, University of Muenster Medical Center, Muenster, Germany","Pfizer",1
+"KU Leuven","Pfizer",1
+"Okayama University","Pfizer",2
+"Pfizer","Pfizer",14
+"GlaxoSmithKline","Research Triangle Park Foundation",13
+"Assistance Publique – Hôpitaux de Paris","Roche",4
+"Centre de recherche en Epidémiologie et Santé des Populations","Roche",1
+"Délégation Paris 7","Roche",1
+"Heidelberg University","Roche",2
+"Inserm","Roche",3
+"Roche","Roche",11
+"Heidelberg University","Sanofi",2
+"Inserm","Sanofi",1
+"KU Leuven","Sanofi",1
+"Sanofi","Sanofi",13
+"AstraZeneca","Siemens",2
+"Boehringer Ingelheim","Siemens",2
+"Siemens","Siemens",2
+"Assistance Publique – Hôpitaux de Paris","Takeda",1
+"Centre de recherche en Epidémiologie et Santé des Populations","Takeda",1
+"Fukuoka University","Takeda",2
+"Inserm","Takeda",2
+"Okayama University","Takeda",3
+"Takeda","Takeda",4
+"Heidelberg University","Teva Pharmaceuticals",1
+"Assistance Publique – Hôpitaux de Paris","Thermo Fisher Scientific",1
+"Délégation Paris 7","Thermo Fisher Scientific",1
+"Inserm","Thermo Fisher Scientific",1
+"Thermo Fisher Scientific","Thermo Fisher Scientific",1
+"Allergan","University Hospital Heidelberg",2
+"AstraZeneca","University Hospital Heidelberg",1
+"Biogen","University Hospital Heidelberg",1
+"Boehringer Ingelheim","University Hospital Heidelberg",1
+"Genentech","University Hospital Heidelberg",1
+"Novartis","University Hospital Heidelberg",4
+"Roche","University Hospital Heidelberg",1
+"Sanofi","University Hospital Heidelberg",2
+"Teva Pharmaceuticals","University Hospital Heidelberg",1
+"Allergan","University Hospital Schleswig-Holstein",1
+"Astellas Pharma","University Hospital Schleswig-Holstein",2
+"AstraZeneca","University Hospital Schleswig-Holstein",1
+"Biogen","University Hospital Schleswig-Holstein",1
+"Boehringer Ingelheim","University Hospital Schleswig-Holstein",1
+"Bristol-Myers Squibb","University Hospital Schleswig-Holstein",1
+"Eli Lilly","University Hospital Schleswig-Holstein",1
+"Novartis","University Hospital Schleswig-Holstein",1
+"Pfizer","University Hospital Schleswig-Holstein",3
+"Sanofi","University Hospital Schleswig-Holstein",1
+"Teva Pharmaceuticals","University Hospital Schleswig-Holstein",1
+"Abbott","University Hospital of Zurich",1
+"Amgen","University Hospital of Zurich",1
+"AstraZeneca","University Hospital of Zurich",1
+"Bayer","University Hospital of Zurich",1
+"Boehringer Ingelheim","University Hospital of Zurich",1
+"Bristol-Myers Squibb","University Hospital of Zurich",1
+"GlaxoSmithKline","University Hospital of Zurich",1
+"Janssen","University Hospital of Zurich",1
+"Novo Nordisk","University Hospital of Zurich",1
+"AstraZeneca","University of Cologne",1
+"Bayer","University of Cologne",1
+"Boehringer Ingelheim","University of Cologne",1
+"Eli Lilly","University of Cologne",1
+"Roche","University of Cologne",1
+"Sanofi","University of Cologne",1
+"Amgen","University of Copenhagen",1
+"AstraZeneca","University of Copenhagen",3
+"Bristol-Myers Squibb","University of Copenhagen",3
+"Eli Lilly","University of Copenhagen",2
+"Novartis","University of Copenhagen",1
+"Novo Nordisk","University of Copenhagen",2
+"Allergan","University of Lübeck",1
+"Astellas Pharma","University of Lübeck",2
+"AstraZeneca","University of Lübeck",1
+"Biogen","University of Lübeck",1
+"Boehringer Ingelheim","University of Lübeck",1
+"Bristol-Myers Squibb","University of Lübeck",1
+"Eli Lilly","University of Lübeck",1
+"Novartis","University of Lübeck",1
+"Pfizer","University of Lübeck",3
+"Sanofi","University of Lübeck",1
+"Teva Pharmaceuticals","University of Lübeck",1
+"Abbott","University of Miami",2
+"Bristol-Myers Squibb","University of Miami",3
+"Janssen","University of Miami",2
+"Pfizer","University of Miami",3
+"Sanofi","University of Miami",3
+"Takeda","University of Miami",1
+"Abbott","University of Pittsburgh",1
+"Amgen","University of Pittsburgh",1
+"Biogen","University of Pittsburgh",1
+"Bristol-Myers Squibb","University of Pittsburgh",1
+"Eli Lilly","University of Pittsburgh",1
+"Genentech","University of Pittsburgh",1
+"Janssen","University of Pittsburgh",1
+"Novartis","University of Pittsburgh",1
+"Pfizer","University of Pittsburgh",2
+"Amgen","Université Paris Cité",2
+"Bayer","Université Paris Cité",1
+"Bristol-Myers Squibb","Université Paris Cité",1
+"GlaxoSmithKline","Université Paris Cité",1
+"Novartis","Université Paris Cité",3
+"Roche","Université Paris Cité",2
+"Takeda","Université Paris Cité",1
+"Thermo Fisher Scientific","Université Paris Cité",1
+"Assistance Publique – Hôpitaux de Paris","Genzyme",1
+"Centre de recherche en Epidémiologie et Santé des Populations","Genzyme",1
+"Heidelberg University","Genzyme",1
+"Inserm","Genzyme",2
+"Sanofi","Genzyme",1
+"University Hospital Heidelberg","Genzyme",1
+"University Hospital Schleswig-Holstein","Genzyme",1
+"University of Copenhagen","Genzyme",1
+"University of Lübeck","Genzyme",1
+"Université Paris Cité","Genzyme",1
+"Heidelberg University","Merck_unknown",1
+"KU Leuven","Merck_unknown",4
+"Siemens","Merck_unknown",2
+"University Hospital Heidelberg","Merck_unknown",1
+"University Hospital Schleswig-Holstein","Merck_unknown",1
+"University of Lübeck","Merck_unknown",1
+"University of Miami","Merck_unknown",3
+"University of Pittsburgh","Merck_unknown",1
+"Fukuoka University","Daiichi Sankyo",2
+"Okayama University","Daiichi Sankyo",3
+"University Hospital Schleswig-Holstein","Daiichi Sankyo",1
+"University of Cologne","Daiichi Sankyo",1
+"University of Lübeck","Daiichi Sankyo",1
+"Assistance Publique – Hôpitaux de Paris","MSD",1
+"Centre de recherche en Epidémiologie et Santé des Populations","MSD",1
+"Délégation Paris 7","MSD",1
+"Fukuoka University","MSD",2
+"Gentofte Hospital","MSD",2
+"Heidelberg University","MSD",2
+"Inserm","MSD",4
+"KU Leuven","MSD",1
+"Okayama University","MSD",4
+"University Hospital Heidelberg","MSD",2
+"University Hospital Schleswig-Holstein","MSD",1
+"University of Cologne","MSD",1
+"University of Copenhagen","MSD",2
+"University of Lübeck","MSD",1
+"Université Paris Cité","MSD",1
+"Assistance Publique – Hôpitaux de Paris","Shire",1
+"Centre de recherche en Epidémiologie et Santé des Populations","Shire",1
+"Inserm","Shire",2
+"KU Leuven","Shire",2
+"University of Cologne","Shire",1
+"University of Miami","Shire",1
+"University of Pittsburgh","Shire",1
+"Université Paris Cité","Shire",1
+"Gentofte Hospital","Gilead Sciences",1
+"Heidelberg University","Gilead Sciences",1
+"University of Copenhagen","Gilead Sciences",1
+"Heidelberg University","AbbVie",1
+"KU Leuven","AbbVie",3
+"Okayama University","AbbVie",3
+"University Hospital Heidelberg","AbbVie",1
+"University Hospital Schleswig-Holstein","AbbVie",1
+"University of Lübeck","AbbVie",1
+"University of Miami","AbbVie",1
