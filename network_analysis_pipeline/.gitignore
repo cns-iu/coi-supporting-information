@@ -1,33 +1,25 @@
-# Output directories (timestamped)
-outputs/*/
+# Output directories
+output_*/
+TopAA_*/
+TopCompany_*/
 
-# R temporary files
-.Rhistory
-.RData
-.Rproj.user
+# Uncompressed data files
+data/*.csv
+!data/*.csv.gz
 
 # Python cache
 __pycache__/
 *.pyc
 *.pyo
 
-# System files
+# R workspace
+.RData
+.Rhistory
+
+# OS files
 .DS_Store
 Thumbs.db
-*.swp
-*.swo
-*~
 
-# Backup files
-*.backup
-*.bak
-*.old
-
-# Large data files (keep original CSVs)
-# Uncomment if you want to ignore data files
-# data/*.csv
-
-# Editor files
+# IDE
 .vscode/
 .idea/
-*.sublime-*
