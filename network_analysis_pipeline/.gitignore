@@ -1,0 +1,25 @@
+# Output directories
+output_*/
+TopAA_*/
+TopCompany_*/
+
+# Uncompressed data files
+data/*.csv
+!data/*.csv.gz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# R workspace
+.RData
+.Rhistory
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
