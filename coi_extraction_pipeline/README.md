@@ -80,23 +80,22 @@ pip install openai requests tqdm sentence-transformers rapidfuzz cleanco numpy p
 ## Project Structure
 
 ```
-pipeline/
-├── .env.EXAMPLE (rename to .env)                          # API keys and configuration
+coi_extraction_pipeline/
+├── .env.example (rename to .env)                          # API keys and configuration
 ├── run_complete_pipeline.py      # Run all 3 stages
 ├── stage1_extraction.py          # Stage 1: Extract COI data
 ├── stage2_enrichment.py          # Stage 2: Enrich with APIs
 ├── stage3_canonicalization.py    # Stage 3: Canonicalize names
 ├── llm_judge_v2.py              # LLM canonicalization logic
 ├── normalize.py                  # Name normalization utilities
+├── show_results.py              # Display pipeline results summary
 ├── test_pipeline.py             # Test all components
-├── data/
-│   ├── schema_llm.sql           # Stage 3 database schema
-│   ├── coi_statements.json      # Input data
-│   ├── stage1_extracted.json    # Stage 1 output
-│   ├── stage2_enriched.db       # Stage 2 output
-│   └── stage3_canonical.db      # Stage 3 output
-└── config/
-    └── api_keys.json            # Google KG API config (optional)
+└── data/
+    ├── schema_llm.sql           # Stage 3 database schema
+    ├── coi_statements.json      # Sample input data
+    ├── stage1_extracted.json    # Sample Stage 1 output
+    ├── stage2_enriched.db       # Stage 2 output (generated)
+    └── stage3_canonical.db      # Stage 3 output (generated)
 ```
 
 ## Usage Examples

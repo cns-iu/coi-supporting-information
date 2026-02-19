@@ -11,14 +11,6 @@ This repository contains a multi-stage author matching pipeline that integrates 
   - **Stage 2**: Jaccard similarity-based matching (threshold ≥ 0.4)
   - **Stage 3**: Rule-based matching with different rules (threshold ≥ 0.8)
 
-- **Comprehensive matching rules**:
-  - Exact match
-  - Last name + first initial
-  - Reversed order
-  - Subset relationship
-  - Levenshtein edit distance
-  - Token sorting
-  - Partial matching
 
 ## Requirements
 
@@ -29,30 +21,28 @@ pip install pandas tqdm python-Levenshtein
 ## Directory Structure
 
 ```
-github_ready/
+author_match_pipeline/
 ├── data/                  # Input data files
-│   ├── sample_coi_data.csv
-│   └── sample_aa_data.csv
+│   ├── coi_data.csv
+│   └── aa_data.csv
 ├── scripts/               # Python scripts
-│   ├── author_matching_pipeline.py
-│   └── prepare_sample_data.py
+│   └── author_matching_pipeline.py
 ├── output/                # Output results
 │   ├── author_match.csv
 │   └── author_unmatch.csv
 ├── README.md
-├── requirements.txt
-└── LICENSE
+└── requirements.txt
 ```
 
 ## Input Data
 
-### 1. COI Data (`data/sample_coi_data.csv`)
+### 1. COI Data (`data/coi_data.csv`)
 
 Required columns:
 - `pmcid`: PubMed Central ID
 - `pubmed_name`: Author name from COI statement
 
-### 2. Author-Affiliation Data (`data/sample_aa_data.csv`)
+### 2. Author-Affiliation Data (`data/aa_data.csv`)
 
 Required columns:
 - `pmcid`: PubMed Central ID
@@ -61,23 +51,14 @@ Required columns:
 
 ## Usage
 
-### 1. Prepare Sample Data (Optional)
-
-If you need to regenerate sample data from full datasets:
-
-```bash
-cd scripts
-python prepare_sample_data.py
-```
-
-### 2. Run Author Matching
+### 1. Run Author Matching
 
 ```bash
 cd scripts
 python author_matching_pipeline.py
 ```
 
-### 3. View Results
+### 2. View Results
 
 Results will be saved to the `output/` directory:
 - `output/author_match.csv`: Successfully matched records with matching scores
