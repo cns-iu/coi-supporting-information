@@ -3,7 +3,7 @@
 Simplified COI Extraction System
 - Extract authors from PubMed
 - Map COI author names to PubMed authors using LLM
-- Extract company names from COI using LLM (no verification)
+- Extract company names from COI using LLM; names not found in the statement are flagged (validation_warning), not removed
 - Extract relationships using indices for easy LLM response
 """
 
@@ -95,7 +95,7 @@ class COIRelationship:
     evidence: List[tuple]  # [(start_char, end_char), ...]
     evidence_text: List[str]  # Decoded text snippets
     type_id: int  # Relationship type ID (0-8)
-    consensus_score: float = 1.0  # How many LLM runs agreed (e.g., 3/3 = 1.0, 2/3 = 0.67)
+    consensus_score: float = 1.0  # Share of LLM runs that agreed (e.g., 5/5 = 1.0, 3/5 = 0.6)
     from_all_authors: bool = False  # True if created from "all authors" (-1) expansion
     evidence_confidence: List[float] = field(default_factory=list)  # Confidence score for each evidence (0.0-1.0)
     total_confidence: float = 0.0  # Sum of all evidence_confidence scores (non-normalized)
@@ -344,7 +344,7 @@ class LLMClient:
 # COI EXTRACTOR
 
 class SimpleCOIExtractor:
-    """Simple COI extraction without verification"""
+    """Simple COI extraction: authors, companies and relationships"""
     
     def __init__(self, worker_id: str = "main"):
         self.worker_id = worker_id

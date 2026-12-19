@@ -17,7 +17,7 @@ python3 run_complete_pipeline.py
 # Or run individual stages
 python3 stage1_extraction.py --input data/coi_statements.json --output data/stage1_extracted.json
 python3 stage2_enrichment.py --input-json data/stage1_extracted.json --output-db data/stage2_enriched.db
-python3 stage3_canonicalization.py
+python3 stage3_canonicalization.py --enrichment-db data/stage2_enriched.db
 ```
 
 ## Pipeline Stages
@@ -39,7 +39,7 @@ Enriches company mentions with data from multiple public APIs.
 - **Input:** Stage 1 JSON output
 - **Output:** SQLite database with enriched company data
 - **APIs Used:** ROR, Wikidata, Crossref, GLEIF, DuckDuckGo, Google Knowledge Graph (optional)
-- **Parallel Processing:** 10 workers by default
+- **Parallel Processing:** 40 workers by default (`--workers`)
 
 ### Stage 3: Canonicalization
 **Script:** `stage3_canonicalization.py`
@@ -56,20 +56,15 @@ Resolves company name variations to canonical forms using LLM and enrichment dat
 ### Environment Variables (.env file)
 
 ```bash
-# OpenAI-compatible API (using Jetstream)
+# OpenAI-compatible API (using Jetstream); the endpoint must serve gpt-oss-120b
 OPENAI_API_KEY=your-api-key-here
 OPENAI_BASE_URL=https://llm.jetstream-cloud.org/api/
-OPENAI_MODEL=gpt-oss-120b
 
 # Google Knowledge Graph (optional)
 GOOGLE_KG_API_KEY=
-
-# Processing settings
-WORKERS=16
-MAX_WORKERS=40
-BATCH_SIZE=100
-TIMEOUT=300
 ```
+
+Copy `.env.example` to `.env` and fill in these values. The model (gpt-oss-120b) is fixed in the code, and the number of parallel workers is set with `--workers` on the command line.
 
 ### Required Python Packages
 
@@ -120,7 +115,7 @@ python3 stage2_enrichment.py \
     --workers 10
 
 # Stage 3: Canonicalize names
-TOKENIZERS_PARALLELISM=false python3 stage3_canonicalization.py
+TOKENIZERS_PARALLELISM=false python3 stage3_canonicalization.py --enrichment-db data/stage2_enriched.db
 ```
 
 ### Test Pipeline
@@ -148,9 +143,10 @@ python3 test_pipeline.py
 ```
 
 ### Stage 2 Output (SQLite Database)
-- **companies** table: Unique company mentions
-- **mentions** table: All company mentions from papers
-- **enrichment** table: API enrichment data (ROR, Wikidata, etc.)
+- **unique_companies** table: Unique company names, with mention counts
+- **company_mentions** table: All company mentions, per paper
+- **company_api_results** table: Candidates returned by each API (ROR, Wikidata, Crossref, GLEIF, ...)
+- **company_enrichment_summary** table: Best match of each API for each company
 
 ### Stage 3 Output (SQLite Database)
 - **canonical_companies** table: Canonical company records

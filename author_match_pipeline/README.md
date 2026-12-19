@@ -22,12 +22,12 @@ pip install pandas tqdm python-Levenshtein
 
 ```
 author_match_pipeline/
-├── data/                  # Input data files
+├── data/                  # Input data files (not included, see Input Data)
 │   ├── coi_data.csv
 │   └── aa_data.csv
 ├── scripts/               # Python scripts
 │   └── author_matching_pipeline.py
-├── output/                # Output results
+├── output/                # Output results (written by the script)
 │   ├── author_match.csv
 │   └── author_unmatch.csv
 ├── README.md
@@ -35,6 +35,8 @@ author_match_pipeline/
 ```
 
 ## Input Data
+
+This directory contains the code only. The two input files are not included: place them in `data/` under the names below before running the script.
 
 ### 1. COI Data (`data/coi_data.csv`)
 

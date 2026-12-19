@@ -225,7 +225,6 @@ if __name__ == '__main__':
         "Bayer Aktiengesellschaft",
         "Novartis AG",
         "Société Générale S.A.",
-        "株式会社武田薬品工業",  # Takeda Pharmaceutical Company Limited (Japanese)
     ]
     
     print("Normalization Test Cases:")

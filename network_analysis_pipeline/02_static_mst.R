@@ -289,7 +289,7 @@ top_edges_out <- top_edges %>%
 edge_out_name <- "static_MST_top60_edges_2009_2024.csv"
 write_csv_utf8_bom(top_edges_out, edge_out_name)
 cat("✓ Top 60 edge table saved:", file.path(output_dir, edge_out_name), "\n")
-cat("  （AA_institution/COI_company direction fixed）\n")
+cat("  (AA_institution/COI_company direction fixed)\n")
 
 # =========================
 # 7. Extract involved nodes and build subgraph
@@ -437,6 +437,7 @@ p_river <- ggplot() +
   ) +
   scale_fill_manual(
     name = "Node type",
+    breaks = c("COI_only", "Shared", "AA_only"),  # legend in the left-to-right order of the figure (2026-12-18)
     values = c(
       "COI_only" = "#1f77b4",
       "Shared"   = "#2ca02c",

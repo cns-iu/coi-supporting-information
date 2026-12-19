@@ -1,3 +1,6 @@
+#!/usr/bin/env Rscript
+# Fig. 9: per period, top 30 AA-institutions by degree, then the top 30 COI-companies by weight to them; river plots.
+
 
 suppressPackageStartupMessages({
   library(igraph)
@@ -14,7 +17,7 @@ TOP_K_INST <- 30
 TOP_K_COMP <- 30
 
 # Rank mode for selecting AA nodes:
-#   "DEGREE" (your requirement) or "STRENGTH" (weighted degree)
+#   "DEGREE" or "STRENGTH" (weighted degree)
 AA_RANK_MODE <- "DEGREE"
 
 # Time periods
@@ -240,6 +243,7 @@ create_river_plot <- function(node_positions, edge_df, period_name, top_k_label)
     ) +
     scale_fill_manual(
       name = "Node type",
+    breaks = c("COI_only", "Shared", "AA_only"),  # legend in the left-to-right order of the figure (2026-12-18)
       values = c(
         "COI_only" = "#1f77b4",
         "Shared"   = "#2ca02c",
@@ -361,12 +365,17 @@ process_period <- function(df_joined, period_name, years, outdir) {
     return(NULL)
   }
 
-  # 7) Degree + Strength on main component
-  node_degree <- degree(g_main, mode = "all", loops = FALSE)
-  node_degree[is.na(node_degree)] <- 0
-
-  node_strength <- strength(g_main, weights = E(g_main)$weight)
-  node_strength[is.na(node_strength)] <- 0
+  # 7) Degree + strength on the AA-institution side only. A shared entity is one node in the graph, so its total degree
+  #    also counts the institutions it is linked to as a COI-company; ranking by total degree would put companies such as
+  #    Novartis (2021-2024: 22 papers as an affiliation, 858 as a disclosed company) at the top of the institutions.
+  #    degree = distinct partners linked as an AA-institution (self-links excluded); strength = their weight.
+  side_edges <- edge_list %>% filter(AA_institution %in% nodes_main, COI_company %in% nodes_main)
+  deg_tbl <- side_edges %>% filter(AA_institution != COI_company) %>% count(AA_institution, name = "d")
+  str_tbl <- side_edges %>% group_by(AA_institution) %>% summarise(s = sum(weight), .groups = "drop")
+  node_degree <- setNames(rep(0, length(nodes_main)), nodes_main)
+  node_degree[deg_tbl$AA_institution] <- deg_tbl$d
+  node_strength <- setNames(rep(0, length(nodes_main)), nodes_main)
+  node_strength[str_tbl$AA_institution] <- str_tbl$s
 
   # 8) Org stats (for total_count tie-break)
   organization_stats <- calculate_org_stats(df_unique)

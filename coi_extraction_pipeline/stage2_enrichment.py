@@ -4,9 +4,9 @@ Extract all unique company mentions from COI consensus output and enrich with AP
 Creates a comprehensive database with PMCID-Company relationships.
 
 Usage:
-    python pre_enrich_from_consensus.py \\
-        --input-json data/samples/01-coi_output_consensus_5_times.json \\
-        --output-db databases/working/pre_enrichment_consensus.db \\
+    python stage2_enrichment.py \\
+        --input-json data/stage1_extracted.json \\
+        --output-db data/stage2_enriched.db \\
         --workers 40
 """
 
@@ -89,7 +89,7 @@ class CompanyEnricher:
         self.api_key = api_key
         self.session = requests.Session()
         self.session.headers.update({
-            'User-Agent': 'COI-Enrichment/1.0 (mailto:cw19@iu.edu)'
+            'User-Agent': 'COI-Enrichment/1.0 (mailto:your_email@example.com)'
         })
     
     def calculate_similarity(self, name1: str, name2: str) -> float:
@@ -150,7 +150,7 @@ class CompanyEnricher:
         try:
             def make_request():
                 url = "https://api.crossref.org/funders"
-                params = {'query': company_name, 'rows': 10, 'mailto': 'cw19@iu.edu'}
+                params = {'query': company_name, 'rows': 10, 'mailto': 'your_email@example.com'}
                 return self.session.get(url, params=params, timeout=15)
             
             response = self.retry_with_backoff(make_request)

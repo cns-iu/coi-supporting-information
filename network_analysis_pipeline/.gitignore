@@ -7,6 +7,11 @@ TopCompany_*/
 data/*.csv
 !data/*.csv.gz
 
+# Inputs and intermediate files of the network construction (not included)
+data/build_inputs/
+data/shared_entities/*
+!data/shared_entities/shared_entities.csv
+
 # Python cache
 __pycache__/
 *.pyc

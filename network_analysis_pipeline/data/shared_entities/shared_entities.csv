@@ -1,0 +1,1168 @@
+﻿shared_entity,institution_nodes,n_institution_nodes,institution_papers,company_nodes,n_company_nodes,company_papers,ror_ids,papers_both_sides
+AstraZeneca,AstraZeneca (Sweden) | AstraZeneca (United Kingdom) | AstraZeneca (Japan) | AstraZeneca (United States) | AstraZeneca (Germany) | AstraZeneca (France),6,102,AstraZeneca,1,1161,https://ror.org/016qv5070 | https://ror.org/043cec594 | https://ror.org/047k23798 | https://ror.org/04r9x1a08 | https://ror.org/04wwrrg31 | https://ror.org/054q96n74,1263
+Novartis,Novartis (Italy) | Novartis (Switzerland) | Novartis (United States) | Novartis (United Kingdom) | Novartis (Austria) | Novartis (Germany) | Novartis (India) | Novartis (France) | Novartis (Japan),9,39,Novartis,1,1171,https://ror.org/0013shd50 | https://ror.org/00dhvr506 | https://ror.org/00geypp27 | https://ror.org/01k1ftz35 | https://ror.org/028fhxy95 | https://ror.org/02f9zrr09 | https://ror.org/039s6n838 | https://ror.org/04rcxhq50 | https://ror.org/04t24x986,1210
+Pfizer,Pfizer (United States) | Pfizer (United Kingdom) | Pfizer (Germany) | Pfizer (Switzerland),4,38,Pfizer,1,1053,https://ror.org/00m8w3m39 | https://ror.org/00z8x2k69 | https://ror.org/01xdqrp08 | https://ror.org/04x4v8p40,1091
+Roche,F. Hoffmann-La Roche AG | Roche (France) | Roche (United Kingdom) | Roche (China) | Roche (Italy) | Roche (Denmark) | Roche (Netherlands),7,57,Roche,1,756,https://ror.org/00by1q217 | https://ror.org/011qkaj49 | https://ror.org/01gcg9888 | https://ror.org/01mqmer16 | https://ror.org/01x544h30 | https://ror.org/024tgbv41 | https://ror.org/02hv5e369 | https://ror.org/04seaqh41,813
+Boehringer Ingelheim,Boehringer Ingelheim (Germany) | Boehringer Ingelheim (Austria) | Boehringer Ingelheim (United States) | Boehringer Ingelheim (France) | Boehringer Ingelheim (Belgium) | Boehringer Ingelheim (Japan),6,39,Boehringer Ingelheim,1,721,https://ror.org/00q32j219 | https://ror.org/026vtvm28 | https://ror.org/02r1d7x68 | https://ror.org/0324red69 | https://ror.org/03gdpyq31 | https://ror.org/05kffp613,760
+Sanofi,Sanofi (France) | Sanofi (Germany) | Sanofi (United States) | Sanofi (Italy) | Sanofi (Canada),5,28,Sanofi,1,723,https://ror.org/01aptcd74 | https://ror.org/027vj4x92 | https://ror.org/02mnmm768 | https://ror.org/02n6c9837 | https://ror.org/03ytdtb31,751
+Janssen,Janssen (Belgium) | Janssen (United Kingdom) | Janssen (United States) | Janssen (Netherlands),4,16,Janssen,1,735,https://ror.org/02nw6hx08 | https://ror.org/04cxegr21 | https://ror.org/04yzcpd71 | https://ror.org/05af73403,751
+Bristol-Myers Squibb,Bristol-Myers Squibb (United States) | Bristol-Myers Squibb (United Kingdom),2,12,Bristol-Myers Squibb,1,730,https://ror.org/00gtmwv55 | https://ror.org/03emf1n04,742
+MSD,"Merck & Co., Inc., Rahway, NJ, USA (United States) | MSD (Netherlands) | MSD (Singapore) | MSD (Germany) | MSD (Spain) | MSD (South Korea)",6,31,Merck Sharp & Dohme (MSD),1,711,https://ror.org/009nc9s30 | https://ror.org/01mhwgh68 | https://ror.org/01zkemb37 | https://ror.org/02891sr49 | https://ror.org/04thqez65 | https://ror.org/04vnck882 | https://ror.org/05y28vr04,742
+Eli Lilly,Eli Lilly (United States) | Eli Lilly (Japan) | Eli Lilly (United Kingdom),3,29,Eli Lilly,1,693,https://ror.org/00psab413 | https://ror.org/01qat3289 | https://ror.org/01sv7f575,722
+Bayer,Bayer (Germany) | Bayer (Belgium) | Bayer (France) | Bayer (United States) | Bayer (Japan) | Bayer (Switzerland),6,36,Bayer,1,665,https://ror.org/00n6v1c97 | https://ror.org/01qwdc951 | https://ror.org/034ffbg36 | https://ror.org/04hmn8g73 | https://ror.org/05arv2073 | https://ror.org/05cm0es58,701
+Takeda,Takeda (Switzerland) | Takeda (Japan) | Takeda (United States) | Takeda (United Kingdom),4,23,Takeda,1,664,https://ror.org/002ysmy84 | https://ror.org/03bygaq51 | https://ror.org/04hjbmv12 | https://ror.org/05c0v3585,687
+GlaxoSmithKline,GlaxoSmithKline (United Kingdom) | GlaxoSmithKline (United States) | GlaxoSmithKline (Spain) | GlaxoSmithKline (Italy) | GlaxoSmithKline (Belgium) | GlaxoSmithKline (Switzerland),6,44,GlaxoSmithKline,1,583,https://ror.org/00n3pea85 | https://ror.org/01xsqw823 | https://ror.org/025vn3989 | https://ror.org/03fe56089 | https://ror.org/03sqbp894 | https://ror.org/049nnjd96,627
+AbbVie,AbbVie (Germany) | AbbVie (United States),2,12,AbbVie,1,603,https://ror.org/02g5p4n58 | https://ror.org/03538jp08,615
+Amgen,Amgen (United States) | Amgen (Germany),2,6,Amgen,1,575,https://ror.org/02ezy5072 | https://ror.org/03g03ge92,581
+Astellas Pharma,Astellas Pharma (Japan),1,3,Astellas Pharma,1,399,https://ror.org/01cjash87 | https://ror.org/05pw69n24,402
+Novo Nordisk,Novo Nordisk (Denmark) | Novo Nordisk (United States),2,32,Novo Nordisk,1,357,https://ror.org/011y67d23 | https://ror.org/0435rc536,389
+Daiichi Sankyo,Daiichi-Sankyo (Japan) | Daiichi Sankyo (United States) | Daiichi Sankyo (Germany),3,28,Daiichi Sankyo,1,322,https://ror.org/01qhj1g70 | https://ror.org/027y26122 | https://ror.org/055werx92,350
+Genentech,Genentech,1,43,Genentech,1,280,https://ror.org/04gndp242,323
+Gilead Sciences,Gilead Sciences (United States),1,10,Gilead Sciences,1,310,https://ror.org/056546b03,320
+Medtronic,Medtronic (United States),1,1,Medtronic,1,287,https://ror.org/00grd1h17,288
+Abbott,Abbott (Germany) | Abbott (Japan) | Abbott (United States) | Abbott (United Kingdom) | Abbott (Switzerland) | Abbott (China) | Abbott (Spain),7,8,Abbott,1,267,https://ror.org/0052svj16 | https://ror.org/01w8r0j67 | https://ror.org/02j488654 | https://ror.org/02x2gk324 | https://ror.org/03rn2e120 | https://ror.org/03wnay029 | https://ror.org/04v748538,275
+Eisai,Eisai (South Korea) | Eisai (United States) | Eisai (United Kingdom),3,4,Eisai,1,248,https://ror.org/02z4faz68 | https://ror.org/0469x1750 | https://ror.org/054j7wb83,252
+Celgene,Celgene (United States),1,1,Celgene,1,242,https://ror.org/0527yg379,243
+Biogen,Biogen (United States),1,11,Biogen,1,222,https://ror.org/02jqkb192,233
+Kyowa Kirin,Kyowa Kirin (Japan),1,3,Kyowa Kirin,1,201,https://ror.org/000wej815 | https://ror.org/024264v67,204
+Ipsen,Ipsen (France) | Ipsen (United Kingdom),2,5,Ipsen,1,197,https://ror.org/00d801g55 | https://ror.org/00gmnqd91 | https://ror.org/03bzkqg41,202
+Regeneron,Regeneron (United States),1,15,Regeneron,1,183,https://ror.org/02f51rf24,198
+Johnson & Johnson,Johnson & Johnson (United States) | Johnson & Johnson (Italy),2,5,Johnson & Johnson,1,191,https://ror.org/03qd7mz70 | https://ror.org/03zb78d54,196
+Servier,Servier (France),1,1,Servier,1,188,https://ror.org/034e7c066 | https://ror.org/05wk4ae67,189
+Ferring Pharmaceuticals,Ferring Pharmaceuticals (Denmark) | Ferring Pharmaceuticals (Germany) | Ferring Pharmaceuticals (Switzerland),3,3,Ferring Pharmaceuticals,1,185,https://ror.org/02ytn5d60 | https://ror.org/031zfq432 | https://ror.org/03m7mhz19 | https://ror.org/05hjk6729,188
+Vifor Pharma,Vifor Pharma (United States) | Vifor Pharma (Switzerland) | Vifor Pharma (United Kingdom),3,3,Vifor Pharma,1,169,https://ror.org/0185z7g17 | https://ror.org/01hfdsp13 | https://ror.org/05rajhp84,172
+Boston Scientific,Boston Scientific (United States),1,4,Boston Scientific,1,161,https://ror.org/0385es521,165
+"Chugai Pharmaceutical Co., Ltd.","Chugai Pharmaceutical Co., Ltd. (Japan)",1,3,"Chugai Pharmaceutical Co., Ltd.",1,157,https://ror.org/01v743b94,160
+Ono Pharmaceutical,Ono Pharmaceutical (Japan),1,1,Ono Pharmaceutical,1,153,https://ror.org/010xeam31 | https://ror.org/022jefx64,154
+Mitsubishi Tanabe Pharma Corporation,Tanabe Pharma Corporation (Japan),1,5,Mitsubishi Tanabe Pharma Corporation,1,140,https://ror.org/038ehsm73,145
+Incyte,Incyte (United States),1,5,Incyte,1,131,https://ror.org/00cvzzg84,136
+Allergan,Allergan (United States),1,2,Allergan,1,132,https://ror.org/03pfqk412,134
+Teva Pharmaceuticals,Teva Pharmaceuticals (Israel) | Teva Pharmaceuticals (United States),2,2,Teva Pharmaceuticals,1,124,https://ror.org/01wfv3m53 | https://ror.org/03etg4523,126
+Sandoz Group AG,Sandoz Group AG (Switzerland),1,1,Sandoz,1,118,https://ror.org/02rse7p59,119
+Chiesi,Chiesi (Italy),1,4,Chiesi,1,110,https://ror.org/037dejx04 | https://ror.org/0511bn634,114
+Merck Serono,Merck Serono S.p.A. (Italy),1,3,Merck Serono,1,110,https://ror.org/01vp49361 | https://ror.org/01z6wpz16,113
+Danone Nutricia Research,Nutricia Research (Netherlands) | Danone Nutricia Research (Netherlands),2,47,Danone Nutricia Research,1,61,https://ror.org/04hxnp039 | https://ror.org/04yx5fa32,108
+Siemens Healthcare,Siemens Healthineers (Germany) | Siemens Healthcare (United States),2,15,Siemens Healthcare,1,92,https://ror.org/0449c4c15 | https://ror.org/054962n91,107
+Baxter,Baxter (Austria),1,1,Baxter,1,104,https://ror.org/013xmn143 | https://ror.org/02d6ew870,105
+Nestlé,Nestlé (Switzerland) | Nestlé (United States) | Nestlé (Germany) | Nestlé (Brazil) | Nestlé (France),5,21,Nestlé,1,83,https://ror.org/00nc2d154 | https://ror.org/01v5xwf23 | https://ror.org/0368qtc02 | https://ror.org/0498w0n61 | https://ror.org/05m1qxf57,104
+Menarini Group,Menarini Group (Italy),1,1,Menarini Group,1,102,https://ror.org/02h1wg091 | https://ror.org/05gja4j15,103
+Pierre Fabre,Pierre Fabre (France),1,3,Pierre Fabre,1,100,https://ror.org/041710805 | https://ror.org/04hdhz511,103
+Seagen,Seagen (Canada),1,1,Seagen,1,100,https://ror.org/01txmfh60 | https://ror.org/05422p832,101
+Thermo Fisher Scientific,Thermo Fisher Scientific (Germany) | Thermo Fisher Scientific (United States) | Thermo Fisher Scientific (Israel) | Thermo Fisher Scientific (China),4,13,Thermo Fisher Scientific,1,85,https://ror.org/03x1ewr52 | https://ror.org/04428zn91 | https://ror.org/05jtcqr88 | https://ror.org/05mmvmh32,98
+Dr Falk Pharma,Dr Falk Pharma (Germany),1,2,Dr Falk Pharma,1,96,https://ror.org/05sh9vm75,98
+GE Healthcare,GE HealthCare (Japan) | GE Healthcare,2,2,GE Healthcare,1,96, | https://ror.org/01bwa4v12 | https://ror.org/03a5x5p06,98
+Sumitomo Dainippon Pharma,Sumitomo Dainippon Pharma (Japan),1,5,Sumitomo Pharma,1,87,https://ror.org/04sapgw72,92
+UCB Pharma,UCB Pharma (United Kingdom) | UCB Pharma (Belgium),2,9,UCB Pharma,1,81,https://ror.org/01n029866 | https://ror.org/028qka468 | https://ror.org/03428qp74,90
+Danone,Danone (France) | Danone (Netherlands),2,15,Danone,1,72,https://ror.org/00aj77a24 | https://ror.org/01c5aqt35 | https://ror.org/04kvtp152,87
+Leo Pharma,Leo Pharma (Denmark),1,5,Leo Pharma,1,78,https://ror.org/057w77e54 | https://ror.org/05tzrdd39,83
+Galapagos,Galapagos (Netherlands),1,2,Galapagos,1,80,https://ror.org/023bt3h76 | https://ror.org/04e7m9p55,82
+Siemens,Siemens (Germany) | Siemens (France) | Siemens (United States) | Siemens (China) | Siemens (Romania) | Siemens (Hungary),6,12,Siemens,1,67,https://ror.org/00sexkk33 | https://ror.org/00v6g9845 | https://ror.org/01rk7mv85 | https://ror.org/04axb7e79 | https://ror.org/04q9w3z30 | https://ror.org/059mq0909,79
+Illumina,Illumina (United States),1,7,Illumina,1,70,https://ror.org/05k34t975,77
+Fresenius,Fresenius (Germany),1,3,Fresenius,1,67,https://ror.org/01v376g59,70
+Exelixis,Exelixis (United States),1,1,Exelixis,1,67,https://ror.org/01e3jga91,68
+Vertex Pharmaceuticals,Vertex Pharmaceuticals (United States),1,4,Vertex Pharmaceuticals,1,64,https://ror.org/00anb1726,68
+Philips,Philips (Germany) | Philips (Netherlands) | Philips (China),3,17,Philips,1,50,https://ror.org/001tk4253 | https://ror.org/02p2bgp27 | https://ror.org/03kw6wr76 | https://ror.org/05san5604,67
+Ionis Pharmaceuticals,Ionis Pharmaceuticals (United States),1,8,Ionis Pharmaceuticals,1,56,https://ror.org/00t8bew53,64
+Alnylam Pharmaceuticals,Alnylam Pharmaceuticals (United States),1,3,Alnylam Pharmaceuticals,1,61,https://ror.org/00thr3w71,64
+Lundbeck,Lundbeck (Denmark),1,3,Lundbeck,1,58,https://ror.org/04a2yjk98 | https://ror.org/0564cd633,61
+Travere Therapeutics,Travere Therapeutics (United States),1,4,Travere Therapeutics,1,56,https://ror.org/05x5gq702,60
+Fresenius Medical Care,Fresenius Medical Care (Germany) | Fresenius Medical Care (United States),2,4,Fresenius Medical Care,1,55,https://ror.org/02avws951 | https://ror.org/04sk0bj73,59
+Nordic Bioscience,Nordic Bioscience (Denmark),1,28,Nordic Bioscience,1,31,https://ror.org/03nr54n68,59
+Janssen Research & Development,Janssen Research & Development (United States),1,14,Janssen Research & Development,1,44,https://ror.org/05wae1a98,58
+Shionogi,Shionogi (Japan),1,5,Shionogi,1,53,https://ror.org/01v3bqg10 | https://ror.org/02ww26h70,58
+Pharmacosmos,Pharmacosmos (Denmark),1,1,Pharmacosmos,1,54,https://ror.org/007n4g377 | https://ror.org/04g1gk322,55
+BioMarin,BioMarin (Netherlands) | BioMarin (United States),2,5,BioMarin,1,50,https://ror.org/007y18z84 | https://ror.org/03fmvqd28,55
+Amicus Therapeutics,Amicus Therapeutics (United States),1,2,Amicus Therapeutics,1,52,https://ror.org/0328xw886,54
+Orion Corporation,Orion Corporation (Finland) | Orion Corporation (United Kingdom),2,5,Orion Corporation,1,48,https://ror.org/01ny43313 | https://ror.org/0296s4x19,53
+Kowa,Kowa (Japan),1,3,Kowa,1,50,https://ror.org/009z2z347 | https://ror.org/03zbwg482,53
+Horizon Therapeutics,Horizon Therapeutics (United States),1,4,Horizon Therapeutics,1,47,https://ror.org/00kyj9h67,51
+Kissei Pharmaceutical,Kissei Pharmaceutical (Japan),1,1,Kissei Pharmaceutical,1,50,https://ror.org/028gkfr23,51
+Foundation Medicine,Foundation Medicine (United States),1,8,Foundation Medicine,1,41,https://ror.org/02ackr434,49
+BeiGene,BeiGene (China),1,2,BeiGene,1,47,https://ror.org/012v2c923,49
+Guardant,Guardant (United States),1,2,Guardant,1,47,https://ror.org/013z4s422,49
+Intercept Pharmaceuticals,Intercept Pharmaceuticals (United States),1,5,Intercept Pharmaceuticals,1,43,https://ror.org/01sx6jc36,48
+Tsumura,Tsumura (Japan),1,11,Tsumura,1,37,https://ror.org/02r19bt50,48
+Jazz Pharmaceuticals,Jazz Pharmaceuticals (United States),1,1,Jazz Pharmaceuticals,1,44,https://ror.org/019rsbe67,45
+Natera,Natera (United States),1,7,Natera,1,38,https://ror.org/02anzyy56,45
+PharmaMar,PharmaMar (Spain),1,1,PharmaMar,1,44,https://ror.org/02h694m69,45
+Merck,"Merck KGaA, Darmstadt (Germany) | Merck, S.L.U. (Spain)",2,7,Merck KGaA,1,38,https://ror.org/03my72535 | https://ror.org/04b2dty93,45
+Hill's Pet Nutrition,Hill's Pet Nutrition (United States),1,21,Hill's Pet Nutrition,1,23,https://ror.org/05ygyfy76,44
+Alfasigma,Alfasigma (Italy),1,2,Alfasigma,1,41,https://ror.org/02n5pfm79,43
+Puma Biotechnology,Puma Biotechnology (United States),1,2,Puma Biotechnology,1,41,https://ror.org/053kr4v45,43
+Moderna Therapeutics,Moderna Therapeutics (United States),1,3,Moderna Therapeutics,1,40,https://ror.org/01xm4wg91,43
+Swedish Orphan Biovitrum,Swedish Orphan Biovitrum (Sweden),1,1,Swedish Orphan Biovitrum,1,41,https://ror.org/01e5m5282 | https://ror.org/04asvbz37,42
+Blueprint Medicines,Blueprint Medicines (United States),1,1,Blueprint Medicines,1,41,https://ror.org/0142eak56,42
+DSM,DSM (Netherlands) | DSM (Switzerland) | DSM (United States),3,16,DSM,1,25,https://ror.org/00k01kt20 | https://ror.org/01fgq8278 | https://ror.org/03j3jr069,41
+L'Oréal,L'Oréal (France) | L'Oreal (United States),2,12,L'Oréal,1,29,https://ror.org/00nb3j622 | https://ror.org/054n84d53,41
+Cytokinetics,Cytokinetics (United States),1,2,Cytokinetics,1,38,https://ror.org/03tx9ss94,40
+Norgine,Norgine (United Kingdom) | Norgine (Germany),2,2,Norgine,1,36,https://ror.org/00acq4045 | https://ror.org/046zgtw08,38
+Grifols,Grifols (United States),1,2,Grifols,1,35,https://ror.org/05fvbww60,37
+Procter & Gamble,Procter & Gamble (United States) | Procter & Gamble (United Kingdom) | Procter & Gamble (Germany),3,7,Procter & Gamble,1,30,https://ror.org/02a8cv967 | https://ror.org/02t2pyr24 | https://ror.org/04dkns738,37
+Argenx,Argenx (Belgium),1,4,Argenx,1,33,https://ror.org/04spfxf63,37
+Mirati Therapeutics,Mirati Therapeutics (United States),1,1,Mirati Therapeutics,1,36,https://ror.org/01by01460,37
+Taisho Pharmaceutical,Taisho Pharmaceutical (Japan),1,2,Taisho Pharmaceutical,1,34,https://ror.org/033nw2736,36
+Intuitive Surgical,Intuitive Surgical (Switzerland) | Intuitive Surgical (United States),2,3,Intuitive Surgical,1,33,https://ror.org/022r80268 | https://ror.org/05g2n4m79,36
+Mead Johnson,Mead Johnson (United States),1,5,Mead Johnson,1,30,https://ror.org/05p4pn188,35
+Nanostring Technologies,Nanostring Technologies (United States),1,5,Nanostring Technologies,1,29,https://ror.org/00xzdzk88,34
+Fujifilm,Fujifilm (Japan),1,2,Fujifilm,1,32,https://ror.org/017fwsj06 | https://ror.org/0493bmq37,34
+BASF,BASF (Germany) | BASF (China) | BASF (United States),3,13,BASF,1,21,https://ror.org/002yzpx87 | https://ror.org/01jk97k74 | https://ror.org/01q8f6705,34
+B. Braun,B. Braun (Germany) | B. Braun (Netherlands),2,1,B. Braun,1,33,https://ror.org/039x3s865 | https://ror.org/03nx7mw09 | https://ror.org/04nxj7050,34
+IDEXX Laboratories,IDEXX Laboratories (United States) | IDEXX Laboratories (Germany),2,11,IDEXX Laboratories,1,22,https://ror.org/04172zb59 | https://ror.org/054vdfx15,33
+Lallemand,Lallemand (France) | Lallemand (Canada),2,16,Lallemand,1,16,https://ror.org/014cdjz51 | https://ror.org/02hyrh851 | https://ror.org/0493caa98,32
+Agilent Technologies,Agilent Technologies (United States) | Agilent Technologies (Japan) | Agilent Technologies (Australia),3,8,Agilent Technologies,1,23,https://ror.org/01xtpxr95 | https://ror.org/02tryst02 | https://ror.org/04t3phk92,31
+Abbott Nutrition,Abbott Nutrition (United States),1,4,Abbott Nutrition,1,26,https://ror.org/00p99t114,30
+Abiomed,Abiomed (United States) | Abiomed (Germany),2,2,Abiomed,1,28,https://ror.org/027y4yw29 | https://ror.org/05exmmw78,30
+Roche Pharma AG,Roche Pharma AG (Germany),1,1,Roche Pharma AG,1,29,https://ror.org/00sh68184,30
+Zealand Pharma,Zealand Pharma (Denmark),1,3,Zealand Pharma,1,26,https://ror.org/00tf97v72,29
+FrieslandCampina,FrieslandCampina (Netherlands),1,10,FrieslandCampina,1,19,https://ror.org/025mtxh67,29
+Esteve,Esteve (Spain),1,1,Esteve,1,27,https://ror.org/04yns5a36,28
+Grail,Grail (United States),1,1,Grail,1,27,https://ror.org/03jwhs418,28
+Mimetas,Mimetas (Netherlands),1,14,Mimetas,1,14,https://ror.org/00jz33f47,28
+Metabolon,Metabolon (United States),1,14,Metabolon,1,14,https://ror.org/033qhvk72,28
+Myriad Genetics,Myriad Genetics,1,1,Myriad Genetics,1,27,https://ror.org/05rpz9q70,28
+Chinook Therapeutics,Chinook Therapeutics (United States),1,1,Chinook Therapeutics,1,27,https://ror.org/00xbahf74,28
+BioGaia,BioGaia (Sweden),1,6,BioGaia,1,22,https://ror.org/007qqm030,28
+10X Genomics,10X Genomics (United States),1,2,10X Genomics,1,25,https://ror.org/01sxvbm95,27
+Becton Dickinson,Becton Dickinson (United States),1,1,Becton Dickinson,1,26,https://ror.org/048vrgr14,27
+Hexal,Hexal (Germany),1,1,Hexal,1,26,https://ror.org/00abnnq69,27
+bioMérieux,bioMérieux (France) | bioMérieux (United States),2,4,bioMérieux,1,23,https://ror.org/02gwxj243 | https://ror.org/03hf69k85,27
+Bruker,Bruker (China) | Bruker (Germany) | Bruker (United States) | Bruker (Switzerland),4,13,Bruker,1,14,https://ror.org/01qt4dq02 | https://ror.org/04excst21 | https://ror.org/04hqnrz12 | https://ror.org/04r739x86,27
+Nippon Kayaku,Nippon Kayaku (Japan),1,1,Nippon Kayaku,1,25,https://ror.org/05cbf4214,26
+Agios Pharmaceuticals,Agios Pharmaceuticals (United States),1,1,Agios Pharmaceuticals,1,25,https://ror.org/002x06r10,26
+Sofar,Sofar (Italy),1,4,Sofar,1,22,https://ror.org/04f3x2j17,26
+El.En. Group,El.En. Group (Italy),1,13,El.En. Group,1,13,https://ror.org/00aztzy37,26
+Mosaiques Diagnostics and Therapeutics,Mosaiques Diagnostics and Therapeutics (Germany),1,25,Mosaiques Diagnostics and Therapeutics,1,1,https://ror.org/020gf7g55,26
+Allakos,Allakos (United States),1,1,Allakos,1,25,https://ror.org/01a0heb61,26
+Cook Medical,Cook Medical (United States),1,2,Cook Medical,1,23,https://ror.org/03x705365,25
+Zoetis,Zoetis (United States) | Zoetis (United Kingdom),2,6,Zoetis,1,19,https://ror.org/03k2dnh74 | https://ror.org/05s6aww72,25
+IQVIA,IQVIA (United States),1,2,IQVIA,1,23,https://ror.org/01mk44223,25
+Second Genome,Second Genome (United States),1,6,Second Genome,1,19,https://ror.org/03mnpq162,25
+W. L. Gore & Associates,W. L. Gore & Associates (Germany),1,1,W. L. Gore & Associates,1,23,https://ror.org/03jb89v85 | https://ror.org/0428qnk54,24
+Alltech,Alltech (United States) | Alltech (Ireland),2,10,Alltech,1,14,https://ror.org/01gh6ja41 | https://ror.org/03jnm8t41,24
+Evonik,Evonik (Germany),1,18,Evonik,1,6,https://ror.org/01qmw3j63 | https://ror.org/04hz7m473,24
+Karyopharm Therapeutics,Karyopharm Therapeutics (United States),1,1,Karyopharm Therapeutics,1,23,https://ror.org/04ty78924,24
+Innate Pharma,Innate Pharma (France),1,1,Innate Pharma,1,23,https://ror.org/055wa9133,24
+Teijin,Teijin (Japan),1,1,Teijin,1,23,https://ror.org/038kxkq33,24
+Immunocore,Immunocore (United Kingdom),1,1,Immunocore,1,23,https://ror.org/00czwhy51 | https://ror.org/014xzez86,24
+PTC Therapeutics,PTC Therapeutics (United States),1,1,PTC Therapeutics,1,22,https://ror.org/03jz67a83,23
+Medice,Medice (Germany),1,1,Medice,1,22,https://ror.org/03a20x849,23
+"Morinaga Milk Industry Co., Ltd.","Morinaga Milk Industry Co., Ltd. (Japan)",1,11,Morinaga Milk Industry,1,12,https://ror.org/04hy75g65,23
+Kemin,Kemin (Belgium),1,9,Kemin,1,13,https://ror.org/01jh73d13,22
+Zeria Pharmaceutical,Zeria Pharmaceutical (Japan),1,1,Zeria Pharmaceutical,1,21,https://ror.org/02j4jqr44,22
+AVEO Oncology,AVEO Oncology (United States),1,2,AVEO Oncology,1,20,https://ror.org/000mrza07,22
+Merz,Merz (United States) | Merz (Germany),2,2,Merz,1,20,https://ror.org/00pw9bg10 | https://ror.org/025f1e779,22
+Yakult Honsha,Yakult Honsha (Japan),1,1,Yakult Honsha,1,21,https://ror.org/03wmnrc91,22
+Chr. Hansen,Chr. Hansen (Denmark),1,5,Chr. Hansen,1,17,https://ror.org/01mv6bt66,22
+LabCorp,LabCorp (United States),1,9,LabCorp,1,13,https://ror.org/03zsdhz84,22
+Beiersdorf,Beiersdorf (Germany),1,7,Beiersdorf,1,14,https://ror.org/04aqg9s78,21
+Sarepta Therapeutics,Sarepta Therapeutics (United States),1,2,Sarepta Therapeutics,1,19,https://ror.org/054f2wp19,21
+Euroimmun Medizinische Labordiagnostika,Euroimmun Medizinische Labordiagnostika (Germany),1,5,Euroimmun Medizinische Labordiagnostika,1,16,https://ror.org/01qe7ag50,21
+Bial,Bial (Portugal),1,1,Bial,1,20,https://ror.org/02htdjb57,21
+Santen,Santen (Japan),1,1,Santen,1,20,https://ror.org/032msy923 | https://ror.org/038kcjb09,21
+AB Vista,AB Vista (United Kingdom),1,11,AB Vista,1,10,https://ror.org/02qr7kk14 | https://ror.org/046y50921,21
+Gubra,Gubra (Denmark),1,11,Gubra,1,10,https://ror.org/0244cxh34,21
+Calico Life Sciences,Calico Life Sciences,1,3,Calico Life Sciences,1,17,https://ror.org/00mrxhs61,20
+NGM Biopharmaceuticals,NGM Biopharmaceuticals (United States),1,1,NGM Biopharmaceuticals,1,19,https://ror.org/01x8fkj71,20
+ProDigest,ProDigest (Belgium),1,6,ProDigest,1,14,https://ror.org/03g3gc902,20
+Adaptive Biotechnologies,Adaptive Biotechnologies (United States),1,2,Adaptive Biotechnologies,1,18,https://ror.org/01gbt6a54,20
+"Surrozen, Inc.","Surrozen, Inc. (United States)",1,1,Surrozen,1,19,https://ror.org/00avw3k84,20
+Miltenyi Biotec,Miltenyi Biotec (Germany),1,7,Miltenyi Biotec,1,13,https://ror.org/00qhe6a56,20
+Nestec,Nestec (Switzerland),1,1,Nestec,1,19,https://ror.org/014x0er85,20
+Reata Pharmaceuticals,Reata Pharmaceuticals (United States),1,1,Reata Pharmaceuticals,1,19,https://ror.org/02jqp5961,20
+BioNTech,BioNTech (Germany),1,1,BioNTech,1,19,https://ror.org/04fbd2g40 | https://ror.org/052htmq47,20
+Biomin,Biomin (Austria),1,10,Biomin,1,10,https://ror.org/002qcp546,20
+Gedeon Richter,Gedeon Richter (Hungary),1,2,Gedeon Richter,1,17,https://ror.org/0033rtn64 | https://ror.org/02f53da92,19
+ChemoCentryx,ChemoCentryx (United States),1,3,ChemoCentryx,1,16,https://ror.org/04gp12571,19
+General Electric,General Electric (Canada) | General Electric (United Kingdom) | General Electric (France) | General Electric (New Zealand),4,5,General Electric,1,14,https://ror.org/00begqh73 | https://ror.org/00rey4c89 | https://ror.org/013msgt25 | https://ror.org/03yt24h27 | https://ror.org/04q26jh72,19
+Kallyope,Kallyope (United States),1,2,Kallyope,1,17,https://ror.org/01qvcpq30,19
+ALK-Abelló,ALK-Abelló (Denmark),1,1,ALK-Abelló,1,18,https://ror.org/02yxsn987 | https://ror.org/03gyzpb04,19
+Samsung,Samsung (South Korea) | Samsung (Japan),2,3,Samsung,1,16,https://ror.org/01bfbvm65 | https://ror.org/01x29j481 | https://ror.org/04w3jy968,19
+Caris Life Sciences,Caris Life Sciences (United States),1,2,Caris Life Sciences,1,17,https://ror.org/04wh5hg83,19
+Relypsa,Relypsa (United States),1,2,Relypsa,1,17,https://ror.org/05japc090,19
+Halozyme Therapeutics,Halozyme Therapeutics (United States),1,2,Halozyme Therapeutics,1,16,https://ror.org/001x5ea44,18
+TiGenix,TiGenix (Spain),1,1,TiGenix,1,17,https://ror.org/0202k4b21,18
+Ajinomoto,Ajinomoto (Japan),1,7,Ajinomoto,1,11,https://ror.org/031yrna52 | https://ror.org/044mkdq33,18
+Genomic Health,Genomic Health (United States),1,1,Genomic Health,1,17,https://ror.org/05njgh475,18
+Cargill,Cargill (Netherlands) | Cargill (United States) | Cargill (Belgium),3,8,Cargill,1,10,https://ror.org/01pcq0j68 | https://ror.org/040aqz944 | https://ror.org/04e116f14,18
+PepsiCo,PepsiCo (United Kingdom),1,2,PepsiCo,1,16,https://ror.org/02yf7vb16,18
+Omeros Corporation,Omeros Corporation (United States),1,1,Omeros Corporation,1,17,https://ror.org/01r5k6556,18
+DBV Technologies,DBV Technologies (France),1,3,DBV Technologies,1,15,https://ror.org/03cgmq069,18
+Aboca,Aboca (Italy),1,5,Aboca,1,12,https://ror.org/03f5nqa05,17
+Medibeacon,Medibeacon (United States),1,1,Medibeacon,1,16,https://ror.org/0096ngc39,17
+FibroGen,FibroGen (United States),1,1,FibroGen,1,16,https://ror.org/03sxe1905,17
+Novozymes,Novozymes (Denmark) | Novozymes (United States),2,8,Novozymes,1,9,https://ror.org/03ejz0s07 | https://ror.org/03qkhyr66,17
+deCODE Genetics,deCODE Genetics (Iceland),1,9,deCODE Genetics,1,8,https://ror.org/04dzdm737,17
+Ushio,Ushio (Japan),1,2,Ushio,1,15,https://ror.org/02z8nwe60 | https://ror.org/03y8p5m75,17
+Invitae,Invitae (United States),1,1,Invitae,1,15,https://ror.org/05mt7ye26,16
+Hitachi,Hitachi (United States) | Hitachi (Japan),2,4,Hitachi,1,12,https://ror.org/02exqgm79 | https://ror.org/03pwpr214,16
+GW Pharmaceuticals,GW Pharmaceuticals (United Kingdom),1,1,GW Pharmaceuticals,1,15,https://ror.org/01gtctx88,16
+Leidos Biomedical Research Inc.,Leidos Biomedical Research Inc. (United States),1,8,Leidos Biomedical Research Inc.,1,8,https://ror.org/00bardy64,16
+Gossamer Bio,Gossamer Bio (United States),1,1,Gossamer Bio,1,15,https://ror.org/01qp02p38,16
+Arla Foods,Arla Foods (Denmark),1,8,Arla Foods,1,8,https://ror.org/01hgxez56,16
+iThera Medical,iThera Medical (Germany),1,1,iThera Medical,1,15,https://ror.org/04f3qs775,16
+Unilever,Unilever (United Kingdom),1,4,Unilever,1,12,https://ror.org/00n3fv874 | https://ror.org/05n8ah907,16
+"Toray Industries, Inc.","Toray Industries, Inc. (Japan) | Toray (China)",2,2,"Toray Industries, Inc.",1,14,https://ror.org/029xh1r47 | https://ror.org/041zqvj62,16
+Google,Google (United States),1,5,Google,1,11,https://ror.org/00njsd438,16
+Sequenom,Sequenom (United States),1,1,Sequenom,1,15,https://ror.org/03rb80v65,16
+Genmab,Genmab (Netherlands),1,1,Genmab,1,15,https://ror.org/01ajp8153 | https://ror.org/05258cy55,16
+Nevro,Nevro (United States),1,1,Nevro,1,15,https://ror.org/02xcxe208,16
+Cosmo Pharmaceuticals,Cosmo Pharmaceuticals (Italy) | Cosmo Pharmaceuticals (Ireland),2,1,Cosmo Pharmaceuticals,1,15,https://ror.org/01exnk557 | https://ror.org/05ashvr51,16
+Centogene,Centogene (Germany),1,3,Centogene,1,13,https://ror.org/03ccx3r49,16
+PiLeJe,PiLeJe (France),1,3,Pileje,1,13,https://ror.org/00b0k3k66,16
+Antaros Medical,Antaros Medical (Sweden),1,6,Antaros Medical,1,10,https://ror.org/029v5hv47,16
+BGI Group,BGI Group (China),1,11,BGI,1,5,https://ror.org/045pn2j94,16
+CytoSorbents,CytoSorbents (Germany),1,1,CytoSorbents,1,14,https://ror.org/029hqf550 | https://ror.org/04zmpx795,15
+Giuliani,Giuliani (Italy),1,3,Giuliani,1,12,https://ror.org/03f9ys929,15
+23andMe,23andMe (United States),1,2,23andMe,1,13,https://ror.org/00q62jx03,15
+Inner Mongolia Yili Industrial Group,Inner Mongolia Yili Industrial Group (China),1,8,Inner Mongolia Yili Industrial Group,1,7,https://ror.org/04adbw927,15
+MyoKardia,MyoKardia (United States),1,1,MyoKardia,1,14,https://ror.org/03efe6r86,15
+Emulate,Emulate (United States),1,1,Emulate,1,14,https://ror.org/011n0hq04,15
+Enterome,Enterome (France),1,2,Enterome,1,13,https://ror.org/0139s2465,15
+Kao Corporation,Kao Corporation (Japan),1,5,Kao Corporation,1,10,https://ror.org/016t1kc57 | https://ror.org/01qkmhj58,15
+Adaptimmune,Adaptimmune (United Kingdom),1,1,Adaptimmune,1,14,https://ror.org/038b7sx49,15
+Topcon,Topcon (Japan),1,1,Topcon,1,14,https://ror.org/02qrpm067 | https://ror.org/03fevzd03,15
+Guerbet,Guerbet (France),1,1,Guerbet,1,14,https://ror.org/0233jz243 | https://ror.org/0504sxa76,15
+IBM,IBM (United States),1,3,IBM,1,11,https://ror.org/05hh8d621,14
+Alere,Alere (Germany),1,3,Alere,1,11,https://ror.org/01zt0tq34 | https://ror.org/046ry7m83,14
+Italfarmaco,Italfarmaco (Italy),1,1,Italfarmaco,1,13,https://ror.org/05xsppr58,14
+Debiopharm,Debiopharm (Switzerland),1,1,Debiopharm,1,13,https://ror.org/00nxzrk14,14
+Bioibérica,Bioibérica (Spain),1,4,Bioibérica,1,10,https://ror.org/057p4eb38,14
+Waters,Waters (China) | Waters (United Kingdom),2,5,Waters,1,9,https://ror.org/013c4m264 | https://ror.org/01h8xv021 | https://ror.org/048wd7x80,14
+Adisseo France SAS,Adisseo France SAS (France),1,5,Adisseo France SAS,1,9,https://ror.org/010sf3c58,14
+Regulus Therapeutics,Regulus Therapeutics (United States),1,1,Regulus,1,13,https://ror.org/03ey7ve44,14
+Coffee Consulate,Coffee Consulate (Germany),1,7,Coffee Consulate,1,7,https://ror.org/03tbhpd90,14
+"Fuji Yakuhin Co., Ltd.","Fuji Yakuhin Co., Ltd. (Japan)",1,1,Fuji Yakuhin,1,13,https://ror.org/0031t6k06,14
+Kaneka,Kaneka (United States) | Kaneka (Japan),2,2,Kaneka,1,12,https://ror.org/00bm3g510 | https://ror.org/038ckz871,14
+Lesaffre,Lesaffre (France),1,5,Lesaffre,1,9,https://ror.org/00r23cm16,14
+BerGenBio,BerGenBio (Norway),1,4,BerGenBio,1,10,https://ror.org/05tacv029,14
+BioMar,BioMar (United Kingdom) | BioMar (Norway),2,7,BioMar,1,7,https://ror.org/01e1f1387 | https://ror.org/037afsz69,14
+Esperion Therapeutics,Esperion Therapeutics (United States),1,1,Esperion Therapeutics,1,13,https://ror.org/019f2k932,14
+Caliber Imaging and Diagnostics,Caliber Imaging and Diagnostics (United States),1,5,Caliber Imaging and Diagnostics,1,9,https://ror.org/003gfpb19,14
+CSL,CSL (Switzerland) | CSL (Australia),2,5,CSL,1,9,https://ror.org/01400tq86 | https://ror.org/01jxhxv92 | https://ror.org/044tc0x05,14
+Baylor Genetics,Baylor Genetics,1,5,Baylor Genetics,1,8,https://ror.org/05bxjx840,13
+Shimadzu,Shimadzu (United Kingdom) | Shimadzu (Japan) | Shimadzu (China),3,4,Shimadzu,1,9,https://ror.org/03k8der79 | https://ror.org/03tt6x206 | https://ror.org/051k6dd41,13
+Inventiva,Inventiva (France),1,1,Inventiva,1,12,https://ror.org/03bf4tw22,13
+Alimentiv Inc.,Alimentiv Inc. (Canada),1,1,Alimentiv,1,12,https://ror.org/006rbxt37,13
+Freenome,Freenome (United States),1,1,Freenome,1,12,https://ror.org/03w5jxa69,13
+IBSA Farmaceutici,IBSA Farmaceutici (Italy),1,6,IBSA Farmaceutici,1,7,https://ror.org/02cf8gj49,13
+Lo.Li. Pharma S.r.l.,Lo.Li. Pharma S.r.l. (Italy),1,5,LO.LI. Pharma,1,8,https://ror.org/058hnt048,13
+Relay Therapeutics,Relay Therapeutics (United States),1,1,Relay Therapeutics,1,12,https://ror.org/02bkgy413,13
+Sema4,Sema4 (United States),1,6,Sema4,1,7,https://ror.org/01nprxv78,13
+Transgene,Transgene (France),1,3,Transgene,1,10,https://ror.org/02d4qpq05,13
+Vaxart,Vaxart (United States),1,3,Vaxart,1,9,https://ror.org/03qecha53,12
+Dr Willmar Schwabe,Dr Willmar Schwabe (Germany),1,4,Dr Willmar Schwabe,1,8,https://ror.org/043rrkc78,12
+Trouw Nutrition,Trouw Nutrition (Brazil),1,1,Trouw Nutrition,1,11,https://ror.org/04e0ysh28,12
+Corcept Therapeutics,Corcept Therapeutics (United States),1,1,Corcept Therapeutics,1,11,https://ror.org/03ey3qt70,12
+BTI Biotechnology Institute,BTI Biotechnology Institute,1,6,BTI Biotechnology Institute,1,6,https://ror.org/01me5n293,12
+APC Europe,APC Europe (Spain),1,5,APC Europe,1,7,https://ror.org/02by6tw17,12
+Laboklin,Laboklin (Germany),1,6,Laboklin,1,6,https://ror.org/002td9r73,12
+Certara,Certara (United States),1,1,Certara,1,11,https://ror.org/02kxjqp24,12
+Prelude Therapeutics Incorporated,Prelude Therapeutics Incorporated (United States),1,1,Prelude Therapeutics,1,11,https://ror.org/04v7ftc96,12
+Sparos,Sparos (Portugal),1,6,Sparos,1,6,https://ror.org/01ask7p77,12
+DuPont,DuPont (Finland),1,5,DuPont,1,7,https://ror.org/02nqcmv36 | https://ror.org/03g3m1w62,12
+Spark Therapeutics,Spark Therapeutics (United States),1,1,Spark Therapeutics,1,11,https://ror.org/00s93j442,12
+Daewoong Pharmaceutical,Daewoong Pharmaceutical (South Korea),1,3,Daewoong Pharmaceutical,1,9,https://ror.org/05j0gfp71,12
+Seqirus,Seqirus (Australia),1,1,Seqirus,1,11,https://ror.org/03k879d12 | https://ror.org/03qptmm33,12
+Generic Assays,Generic Assays (Germany),1,3,GA Generic Assays,1,9,https://ror.org/02prx6004,12
+Invicro,Invicro (United Kingdom) | Invicro (United States),2,2,Invicro,1,9,https://ror.org/00gssft54 | https://ror.org/039cbfe54,11
+Kureha,Kureha (Japan),1,5,Kureha,1,6,https://ror.org/03a23ph14,11
+Evercyte,Evercyte (Austria),1,4,Evercyte,1,7,https://ror.org/035qbs093,11
+Elanco,Elanco (United States),1,5,Elanco,1,6,https://ror.org/02jg74102,11
+Rheacell,Rheacell (Germany),1,6,Rheacell,1,5,https://ror.org/0363m9h89,11
+Cipla,Cipla (India),1,2,Cipla,1,9,https://ror.org/02w6dqa48 | https://ror.org/03tkqz180,11
+Nvidia,Nvidia (United States),1,3,Nvidia,1,8,https://ror.org/03jdj4y14,11
+Kadmon Corporation,Kadmon Corporation (United States),1,1,Kadmon Corporation,1,10,https://ror.org/0391bdf37,11
+Altos Labs,Altos Labs,1,7,Altos Labs,1,4,https://ror.org/05467hx49,11
+Tolmar,Tolmar (United States),1,1,Tolmar,1,10,https://ror.org/05dpb2x88,11
+Septodont,Septodont (France),1,2,Septodont,1,9,https://ror.org/03qb4sg13,11
+Veracyte,Veracyte (United States),1,1,Veracyte,1,10,https://ror.org/02t11pf93,11
+Arvinas,Arvinas (United States),1,2,Arvinas,1,9,https://ror.org/045jkfr03,11
+Apis Flora,Apis Flora (Brazil),1,5,Apis Flora,1,5,https://ror.org/00xwpb736,10
+PharmaNutra SpA,PharmaNutra SpA (Italy),1,5,Pharmanutra,1,5,https://ror.org/053mtz659,10
+PerkinElmer,PerkinElmer (United States),1,2,PerkinElmer,1,8,https://ror.org/05s8x7560,10
+AntiCancer,AntiCancer (United States),1,5,AntiCancer,1,5,https://ror.org/02pp1v282,10
+Fujirebio,Fujirebio (Belgium),1,1,Fujirebio,1,9,https://ror.org/003dqcp70 | https://ror.org/03eykgw84,10
+Histoindex,Histoindex (Singapore),1,3,Histoindex,1,7,https://ror.org/04hwc4q95,10
+Vividion Therapeutics,Vividion Therapeutics (United States),1,1,Vividion Therapeutics,1,9,https://ror.org/02kgjkj09,10
+Verily Life Sciences LLC,Verily Life Sciences LLC (United States),1,3,Verily Life Sciences,1,7,https://ror.org/047305x76,10
+Renal Research Institute,Renal Research Institute,1,4,Renal Research Institute,1,6,https://ror.org/032g46r36,10
+ZOE,ZOE (United Kingdom),1,1,ZOE,1,9,https://ror.org/014r5ah89,10
+Amway,Amway (United States),1,3,Amway,1,7,https://ror.org/0255w3r50,10
+Cell Signaling Technology,Cell Signaling Technology (United States),1,2,Cell Signaling Technology,1,8,https://ror.org/03k4zc121,10
+"Novus International, Inc.","Novus International, Inc. (United States)",1,5,Novus International,1,5,https://ror.org/01z6d3p29,10
+Redx Pharma,Redx Pharma (United Kingdom),1,2,Redx Pharma,1,8,https://ror.org/04wysdg63,10
+Philip Morris International,Philip Morris International (Switzerland),1,5,Philip Morris International,1,5,https://ror.org/005rxfw29 | https://ror.org/03z9zz970,10
+Rubius Therapeutics,Rubius Therapeutics (United States),1,1,Rubius Therapeutics,1,9,https://ror.org/014em8n15,10
+Organ Technologies,Organ Technologies (Japan),1,4,Organ Technologies,1,6,https://ror.org/05g91z486,10
+Fonterra,Fonterra (New Zealand),1,3,Fonterra,1,7,https://ror.org/01qjmkr85 | https://ror.org/02x909r11,10
+LFB,LFB (France) | LFB (United States),2,2,LFB,1,8,https://ror.org/030vz3726 | https://ror.org/03af82z38,10
+Tsubota Laboratory Incorporated,Tsubota Laboratory Incorporated (Japan),1,5,Tsubota Laboratory,1,5,https://ror.org/03jeq5x38,10
+Genos,Genos (Croatia),1,4,Genos,1,6,https://ror.org/03av1g763,10
+Tata Consultancy Services,Tata Consultancy Services (India),1,5,Tata Consultancy Services,1,5,https://ror.org/01b9n8m42,10
+Biomedal,Biomedal (Spain),1,4,Biomedal,1,6,https://ror.org/05b3zn620,10
+"Ocean Spray Cranberries, Inc.","Ocean Spray Cranberries, Inc. (United States)",1,4,Ocean Spray Cranberries,1,6,https://ror.org/043gx1t37,10
+Collaborations Pharmaceuticals,Collaborations Pharmaceuticals (United States),1,5,Collaborations Pharmaceuticals,1,5,https://ror.org/04m718665,10
+ASKA Pharmaceutical,ASKA Pharmaceutical (Japan),1,2,ASKA Pharmaceutical,1,7,https://ror.org/0097kbr85,9
+Intarcia Therapeutics,Intarcia Therapeutics (United States),1,1,Intarcia Therapeutics,1,8,https://ror.org/00s0pgz81,9
+Visterra,Visterra (United States),1,1,Visterra,1,8,https://ror.org/01ph20k51,9
+United Therapeutics,United Therapeutics (United States),1,1,United Therapeutics,1,8,https://ror.org/03wgxjb31,9
+VHsquared,VHsquared (United Kingdom),1,3,VHsquared,1,6,https://ror.org/03sz3nv18,9
+VIR Biotechnology,Vir Biotechnology (Switzerland),1,1,VIR Biotechnology,1,8,https://ror.org/01ew95g57 | https://ror.org/030pjfg04,9
+Galectin Therapeutics,Galectin Therapeutics (United States),1,3,Galectin Therapeutics,1,6,https://ror.org/00zjmte69,9
+Pharma Nord,Pharma Nord (United Kingdom),1,2,Pharma Nord,1,7,https://ror.org/00hz19x62,9
+Schrodinger,Schrodinger (United States),1,3,Schrodinger,1,6,https://ror.org/05a3z6914,9
+Eloxx Pharmaceuticals,Eloxx Pharmaceuticals (United States),1,2,Eloxx Pharmaceuticals,1,7,https://ror.org/0021myq38,9
+Scynexis,Scynexis (United States),1,1,Scynexis,1,8,https://ror.org/03drnt809,9
+Cadila Pharmaceuticals,Cadila Pharmaceuticals (India),1,1,Cadila Pharmaceuticals,1,8,https://ror.org/01yknwh75,9
+Optum,Optum (United States),1,3,Optum,1,6,https://ror.org/0370sjj75,9
+Evotec,Evotec (Germany) | Evotec (United Kingdom),2,4,Evotec,1,5,https://ror.org/01j538c21 | https://ror.org/03d3v3e93 | https://ror.org/04qvy9k41,9
+MorphoSys,MorphoSys (Germany),1,1,MorphoSys,1,8,https://ror.org/00ew7rg06,9
+Geneton,Geneton (Slovakia),1,4,Geneton,1,5,https://ror.org/051nezy81,9
+TAmiRNA,TAmiRNA (Austria),1,3,TAmiRNA,1,6,https://ror.org/05p5qhn13,9
+Bayer Consumer Health,Bayer Consumer Health (Germany),1,4,Bayer Consumer Health,1,5,https://ror.org/05dz2s881,9
+Allergy Therapeutics,Allergy Therapeutics (United Kingdom),1,1,Allergy Therapeutics,1,8,https://ror.org/04vgd1s66,9
+LifeGlimmer,LifeGlimmer (Germany),1,4,LifeGlimmer,1,4,https://ror.org/058f8dm33,8
+Mars,Mars (United States),1,2,Mars,1,6,https://ror.org/028vrr082,8
+Alector,Alector (United States),1,1,Alector,1,7,https://ror.org/03vagve85,8
+Seralogix,Seralogix (United States),1,4,Seralogix,1,4,https://ror.org/00ktagp72,8
+Cajal Neuroscience,Cajal Therapeutics (United States),1,1,Cajal Neuroscience,1,7,https://ror.org/05pdc0q70,8
+Canon,Canon (Netherlands),1,1,Canon,1,7,https://ror.org/02jv94566 | https://ror.org/03nvvdm73,8
+Coherus BioSciences,Coherus BioSciences (United States),1,1,Coherus BioSciences,1,7,https://ror.org/00mjj2d85,8
+Colgate-Palmolive,Colgate-Palmolive (United States),1,3,Colgate-Palmolive,1,5,https://ror.org/03q50jp21,8
+Cyclerion,Cyclerion (United States),1,1,Cyclerion,1,7,https://ror.org/05tzg1b68,8
+NTT,NTT (Japan),1,4,NTT,1,4,https://ror.org/004cn7092 | https://ror.org/00berct97,8
+Nihon Medi-Physics,Nihon Medi-Physics (Japan),1,1,Nihon Medi-Physics,1,7,https://ror.org/04cc2md17,8
+Pharmaxis,Pharmaxis (Australia),1,4,Pharmaxis,1,4,https://ror.org/02w4b7q15 | https://ror.org/054xyc945,8
+Oncoceutics,Oncoceutics (United States),1,1,Oncoceutics,1,7,https://ror.org/032rwz169,8
+Morinaga,Morinaga (Japan),1,7,Morinaga,1,1,https://ror.org/01tqja591,8
+Resphera Biosciences,Resphera Biosciences,1,4,Resphera Biosciences,1,4,https://ror.org/0519z1231,8
+Conaris,Conaris,1,2,Conaris,1,6,https://ror.org/01j9kqj67,8
+Sapporo Holdings,Sapporo Holdings (Japan),1,4,Sapporo Holdings,1,4,https://ror.org/02hes1t22,8
+Medicover Genetics,Medicover Genetics (Cyprus),1,4,NIPD Genetics,1,4,https://ror.org/01hx2yw16,8
+Max Zeller Söhne,Max Zeller Söhne (Switzerland),1,4,Max Zeller Söhne,1,4,https://ror.org/02bkjp178,8
+BGI Genomics,BGI Genomics,1,5,BGI Genomics,1,3,https://ror.org/0155ctq43,8
+Simcere Pharmaceutical,Simcere Pharmaceutical (China),1,5,Simcere Pharmaceutical,1,3,https://ror.org/00t01w369,8
+Dicerna Pharmaceuticals,Dicerna Pharmaceuticals (United States),1,1,Dicerna Pharmaceuticals,1,7,https://ror.org/03qcf9t82,8
+"Kagome Co., Ltd.","Kagome Co., Ltd. (Japan)",1,4,Kagome,1,4,https://ror.org/057c9m085,8
+TheraSource,TheraSource (United States),1,4,TheraSource,1,4,https://ror.org/04aq4w176,8
+Immunai,Immunai (United States),1,1,Immunai,1,7,https://ror.org/00saq8k02,8
+HeartFlow,HeartFlow (United States),1,1,HeartFlow,1,7,https://ror.org/0301tkm88,8
+Ifm Therapeutics,Ifm Therapeutics (United States),1,1,Ifm Therapeutics,1,7,https://ror.org/00hq8t831,8
+Werfen,Werfen (United States),1,1,Werfen,1,7,https://ror.org/04h9yzf84 | https://ror.org/05f5zcx75,8
+Winclove Probiotics,Winclove Probiotics (Netherlands),1,2,Winclove Probiotics,1,6,https://ror.org/02c0pn910,8
+Hero España,Hero España (Spain),1,2,Hero España,1,6,https://ror.org/03s1jks46,8
+Arkray,Arkray (Japan),1,1,Arkray,1,7,https://ror.org/02wn17b67,8
+Amorepacific,Amorepacific (South Korea),1,4,Amorepacific,1,4,https://ror.org/031p65n62,8
+Ambrx,Ambrx (United States),1,1,Ambrx,1,6,https://ror.org/01r1pft76,7
+Akoya Biosciences,Akoya Biosciences (United States),1,2,Akoya Biosciences,1,5,https://ror.org/05exhz950,7
+PamGene,PamGene (Netherlands),1,3,PamGene,1,4,https://ror.org/03c9hf945,7
+PanTheryx,PanTheryx (United States),1,2,PanTheryx,1,5,https://ror.org/04kkkns02,7
+Heel,Heel (Germany),1,2,Heel,1,5,https://ror.org/03rkybp63,7
+Ottobock,Ottobock (Germany) | Ottobock (United States),2,3,Ottobock,1,4,https://ror.org/007tnc411 | https://ror.org/02yq51g52,7
+Herbalife,Herbalife (United States),1,1,Herbalife,1,6,https://ror.org/03kqavv21 | https://ror.org/040xtvv41,7
+Zimmer Biomet,Zimmer Biomet (United States),1,1,Zimmer Biomet,1,6,https://ror.org/02bn55144,7
+Immundiagnostik,Immundiagnostik (Germany),1,2,Immundiagnostik,1,5,https://ror.org/0335jxq92,7
+Treeline Biosciences,Treeline Biosciences,1,1,Treeline Biosciences,1,6,https://ror.org/04525s131,7
+Quest Diagnostics,Quest Diagnostics (United States),1,1,Quest Diagnostics,1,6,https://ror.org/010g9bb70,7
+Xeltis,Xeltis (Netherlands),1,2,Xeltis,1,5,https://ror.org/04g13vm48,7
+Tymora Analytical Operations,Tymora Analytical Operations (United States),1,4,Tymora Analytical Operations,1,3,https://ror.org/04dd14e02,7
+Novavax,Novavax (United States),1,1,Novavax,1,6,https://ror.org/01bhs6g30,7
+BD Biosciences,BD Biosciences (United States),1,3,BD Biosciences,1,4,https://ror.org/02h9td068,7
+Dai Nippon Printing,Dai Nippon Printing (Japan),1,2,Dai Nippon Printing,1,5,https://ror.org/01be2k939,7
+Orbsen Therapeutics,Orbsen Therapeutics (Ireland),1,2,Orbsen Therapeutics,1,5,https://ror.org/056h3fs04,7
+TRIM edicine,TRIM edicine (United States),1,1,TRIM-edicine,1,6,https://ror.org/02cmcc109,7
+Kerecis,Kerecis (Iceland),1,3,Kerecis,1,4,https://ror.org/05yp26r95,7
+Probiotical,Probiotical (Italy),1,6,Probiotical,1,1,https://ror.org/02v5ekm10,7
+Perspectum Ltd.,Perspectum Ltd. (United Kingdom),1,4,Perspectum,1,3,https://ror.org/014knkt22,7
+"HiberCell, Inc.","HiberCell, Inc. (United States)",1,1,HiberCell,1,6,https://ror.org/01kvd5e47,7
+Hitachi High-Tech,Hitachi High-Tech (Japan),1,2,Hitachi High-Tech,1,5,https://ror.org/033a1rv92,7
+AB-Biotics,AB-Biotics (Spain),1,2,AB-Biotics,1,5,https://ror.org/040yzj036,7
+AM–Pharma,AM–Pharma (Netherlands),1,1,AM–Pharma,1,6,https://ror.org/02bpbnv34,7
+3M,3M (United States),1,1,3M,1,6,https://ror.org/00mgss748,7
+"insitro, inc.","insitro, inc. (United States)",1,1,"insitro, inc.",1,6,https://ror.org/02evt3n51,7
+"Gelesis, Inc.","Gelesis, Inc. (United States)",1,1,Gelesis,1,6,https://ror.org/04tctxj42,7
+Lycera,Lycera (United States),1,1,Lycera,1,6,https://ror.org/04k8pqm06,7
+Global Blood Therapeutics,Global Blood Therapeutics (United States),1,1,Global Blood Therapeutics,1,6,https://ror.org/03cr60k70,7
+LG Chem,LG Chem (South Korea),1,2,LG Chem,1,5,https://ror.org/04pjzv747,7
+Roquette Frères,Roquette Frères (France),1,2,Roquette Frères,1,5,https://ror.org/00bywv891,7
+STMicroelectronics,STMicroelectronics (Italy),1,3,STMicroelectronics,1,4,https://ror.org/01f8c3y78 | https://ror.org/053bqv655,7
+"NanOlogy, LLC","NanOlogy, LLC (United States)",1,3,NanOlogy,1,4,https://ror.org/00ye3dd93,7
+ReproCELL,ReproCELL (United Kingdom),1,2,ReproCELL,1,5,https://ror.org/01m5n8597 | https://ror.org/0374p0y44,7
+Medipan,Medipan (Germany),1,1,Medipan,1,6,https://ror.org/01b9t8b35,7
+Soterix Medical,Soterix Medical (United States),1,1,Soterix Medical,1,6,https://ror.org/00ceqya16,7
+Dräger,Dräger (Germany),1,1,Dräger,1,6,https://ror.org/0401v0x80 | https://ror.org/0415p9s42,7
+Senju Pharmaceutical,Senju Pharmaceutical (Japan),1,1,Senju Pharmaceutical,1,6,https://ror.org/0135fer63 | https://ror.org/03hq4qb06,7
+BioLineRx Ltd.,BioLineRx Ltd. (Israel),1,1,BioLineRX,1,6,https://ror.org/01d7sbt11,7
+BioVersys AG,BioVersys AG (Switzerland),1,1,BioVersys,1,6,https://ror.org/03san1588,7
+Microsoft,Microsoft (Israel) | Microsoft (United States),2,2,Microsoft,1,5,https://ror.org/00d0nc645 | https://ror.org/03819cc96,7
+Bühlmann,Bühlmann (Switzerland),1,2,Buhlmann,1,5,https://ror.org/03qhzdc37,7
+CN Bio Innovations,CN Bio Innovations (United Kingdom),1,3,CN Bio Innovations,1,4,https://ror.org/03gy09487,7
+NutriLeads,NutriLeads (Netherlands),1,4,NutriLeads,1,3,https://ror.org/05nvt9206,7
+Naturex,Naturex (France),1,1,Naturex,1,6,https://ror.org/01jj57g95,7
+DiaSorin,DiaSorin (Ireland),1,1,DiaSorin,1,6,https://ror.org/02dbn9a54,7
+Capricor Therapeutics,Capricor Therapeutics (United States),1,1,Capricor Therapeutics,1,6,https://ror.org/029mmrr68,7
+Coare Biotechnology,Coare Biotechnology (United States),1,3,Coare Biotechnology,1,4,https://ror.org/05w2g7m94,7
+Oxford Nanopore Technologies,Oxford Nanopore Technologies (United Kingdom),1,1,Oxford Nanopore Technologies,1,6,https://ror.org/04hyfx005,7
+New Hope Liuhe,New Hope Liuhe (China),1,5,New Hope Liuhe,1,2,https://ror.org/04h9a4v60,7
+OSE Immunotherapeutics,OSE Immunotherapeutics (France),1,1,OSE Immunotherapeutics,1,5,https://ror.org/00p3g3670,6
+Genovis,Genovis (Sweden),1,3,Genovis,1,3,https://ror.org/04e77ta80,6
+KWS Saat,KWS Saat (Germany),1,3,KWS Saat,1,3,https://ror.org/02p9c1e58,6
+Terumo Aortic,Terumo Aortic (United Kingdom),1,1,Terumo Aortic,1,5,https://ror.org/02z8fgy02,6
+Daiichi Sankyo RD Novare,Daiichi Sankyo RD Novare (Japan),1,3,Daiichi Sankyo RD Novare,1,3,https://ror.org/03ey07j79,6
+DSM-Firmenich AG,DSM-Firmenich AG (Switzerland),1,3,DSM-firmenich,1,3,https://ror.org/01c00kj47,6
+Synlogic,Synlogic (United States),1,1,Synlogic,1,5,https://ror.org/019hezp12,6
+"Taiyo Kagaku Co., Ltd.","Taiyo Kagaku Co., Ltd. (Japan)",1,2,Taiyo Kagaku,1,4,https://ror.org/05f7v9a12,6
+Takeda Oncology,Takeda Oncology (United States),1,1,Takeda Oncology,1,5,https://ror.org/05vm7p871,6
+Tasly Holding Group,Tasly Holding Group (China),1,4,Tasly Holding Group,1,2,https://ror.org/034kb7s93,6
+Igenomix,Igenomix,1,3,Igenomix,1,3,https://ror.org/04mjvsy78,6
+ImaginAb,ImaginAb (United States),1,1,ImaginAb,1,5,https://ror.org/020pq6t22,6
+Intel,Intel (United States) | Intel (Israel),2,3,Intel,1,3,https://ror.org/01ek73717 | https://ror.org/027t2s119,6
+"Actuate Therapeutics, Inc.","Actuate Therapeutics, Inc. (United States)",1,1,Actuate Therapeutics,1,5,https://ror.org/0183brd71,6
+Affibody,Affibody (Sweden),1,2,Affibody,1,4,https://ror.org/05w9s5139,6
+HemoShear,HemoShear (United States),1,1,HemoShear,1,5,https://ror.org/02s4ke886,6
+KBP Biosciences,KBP Biosciences (Singapore),1,1,KBP Biosciences,1,5,https://ror.org/013awcs65,6
+KLS Martin,KLS Martin (Germany),1,1,KLS Martin,1,5,https://ror.org/03m85x183,6
+Amazon,Amazon (United States),1,1,Amazon,1,5,https://ror.org/04mv4n011,6
+HAL Allergy,HAL Allergy (Netherlands),1,1,HAL Allergy,1,5,https://ror.org/04bksfs41,6
+Wala Heilmittel,Wala Heilmittel (Germany),1,3,Wala Heilmittel,1,3,https://ror.org/046tk5b58,6
+Walgreens Boots Alliance,Walgreens Boots Alliance (United Kingdom) | Walgreens Boots Alliance (United States),2,3,Walgreens Boots Alliance,1,3,https://ror.org/002nnaj78 | https://ror.org/02ktw5c97,6
+Infinitus,Infinitus (China),1,3,Infinitus,1,3,https://ror.org/03pchte23,6
+Infinant Health Inc.,Infinant Health Inc. (United States),1,3,Infinant Health,1,3,https://ror.org/037ckvs34,6
+ImmunoGenes,ImmunoGenes (Hungary),1,3,ImmunoGenes,1,3,https://ror.org/00bdga736,6
+AlzChem,AlzChem (Germany),1,1,AlzChem,1,5,https://ror.org/0521ccd18,6
+Monasterium Laboratory Skin & Hair Research Solutions,Monasterium Laboratory Skin & Hair Research Solutions (Germany),1,1,Monasterium Laboratory Skin & Hair Research Solutions,1,5,https://ror.org/03s20bw89,6
+Orphazyme,Orphazyme (Denmark),1,1,Orphazyme,1,5,https://ror.org/00qverm02,6
+Creatv MicroTech,Creatv MicroTech (United States),1,3,Creatv MicroTech,1,3,https://ror.org/02htbg024,6
+Libbs,Libbs (Brazil),1,1,Libbs,1,5,https://ror.org/055kp8612,6
+Fera Science,Fera Science (United Kingdom),1,3,Fera Science,1,3,https://ror.org/05299tt38,6
+Straumann,Straumann (Switzerland),1,1,Straumann,1,5,https://ror.org/01a8wgs29,6
+Eurofins,Eurofins (United States),1,2,Eurofins,1,4,https://ror.org/05sy37k83,6
+Lerøy,Lerøy (Norway),1,3,Lerøy,1,3,https://ror.org/03cnzfb68,6
+Symrise,Symrise (Germany),1,2,Symrise,1,4,https://ror.org/023yqa482,6
+Medmain,Medmain (Japan),1,3,Medmain,1,3,https://ror.org/049wfx235,6
+MolMed,MolMed (Italy),1,2,MolMed,1,4,https://ror.org/00jf98d65,6
+Miromatrix Medical,Miromatrix Medical (United States),1,1,Miromatrix Medical,1,5,https://ror.org/038vwxf79,6
+Saneron CCEL Therapeutics,Saneron CCEL Therapeutics (United States),1,2,Saneron CCEL Therapeutics,1,4,https://ror.org/01x0vtk27,6
+SINTX Technologies,SINTX Technologies (United States),1,3,SINTX Technologies,1,3,https://ror.org/05q4hby07,6
+MedSIR,MedSIR (Spain),1,1,MedSIR,1,5,https://ror.org/00t6sz979,6
+Emergent BioSolutions,Emergent BioSolutions (Canada),1,1,Emergent BioSolutions,1,5,https://ror.org/027970q43 | https://ror.org/03g7wzf21,6
+GE Global Research,GE Global Research (United States),1,5,GE Global Research,1,1,https://ror.org/03e06qt98,6
+QuSpin,QuSpin (United States),1,3,QuSpin,1,3,https://ror.org/02mb9ff20,6
+Phenex Pharmaceuticals,Phenex Pharmaceuticals (Germany),1,1,Phenex Pharmaceuticals,1,5,https://ror.org/00g3t5227,6
+Polish Stem Cell Bank,Polish Stem Cell Bank,1,3,Polish Stem Cell Bank,1,3,https://ror.org/03s2zgf58,6
+Nippon Zoki,Nippon Zoki (Japan),1,1,Nippon Zoki,1,5,https://ror.org/00f86gt02,6
+Enterprise Therapeutics Ltd.,Enterprise Therapeutics Ltd. (United Kingdom),1,2,Enterprise Therapeutics,1,4,https://ror.org/023en2f83,6
+Monsanto,Monsanto (United States),1,2,Monsanto,1,4,https://ror.org/00j83wy46,6
+"Pharmazz, Inc.","Pharmazz, Inc. (United States)",1,3,Pharmazz,1,3,https://ror.org/02regsd59,6
+ALX Oncology Inc.,ALX Oncology Inc. (United States),1,1,ALX Oncology,1,5,https://ror.org/05bw1xb15,6
+Geistlich Pharma,Geistlich Pharma (Switzerland),1,2,Geistlich Pharma,1,4,https://ror.org/055f9sm34,6
+MaaT Pharma,MaaT Pharma (France),1,1,MaaT Pharma,1,5,https://ror.org/043sy2246,6
+Innovent Biologics,Innovent Biologics (China),1,1,Innovent Biologics,1,5,https://ror.org/01p82gg75,6
+Integra LifeSciences,Integra LifeSciences (United States),1,1,Integra LifeSciences,1,5,https://ror.org/04qce9v53,6
+VisMederi,VisMederi (Italy),1,3,VisMederi,1,3,https://ror.org/05sv6xe54,6
+Air Water,AIR Water Inc. (Japan),1,3,Air Water,1,3,https://ror.org/02faq6h04,6
+Airbus Defence and Space GmbH,Airbus Defence and Space GmbH (Germany),1,3,Airbus Defence and Space GmbH,1,3,https://ror.org/052xgjt73,6
+"ImmunoBiome, Inc. (Korea)","ImmunoBiome, Inc. (Korea)",1,2,"ImmunoBiome, Inc.",1,3,https://ror.org/027pp3z40,5
+Zora Biosciences,Zora Biosciences (Finland),1,2,Zora Biosciences,1,3,https://ror.org/00t2dw182,5
+ZOLL Medical Corporation,ZOLL Medical Corporation (United States),1,1,ZOLL Medical Corporation,1,4,https://ror.org/036wkjd70,5
+Zenyaku Kogyo,Zenyaku Kogyo (Japan),1,1,Zenyaku Kogyo,1,4,https://ror.org/00vx6je85,5
+Wren Laboratories,Wren Laboratories (United States),1,1,Wren Laboratories,1,4,https://ror.org/03mdbpg08,5
+"Proterris, Inc.","Proterris, Inc. (United States)",1,1,Proterris,1,4,https://ror.org/050g8e195,5
+Trio Medicines,Trio Medicines (United Kingdom),1,2,Trio Medicines,1,3,https://ror.org/047svmk39,5
+JEOL,JEOL (United States) | JEOL (China) | JEOL (United Kingdom),3,3,JEOL,1,2,https://ror.org/0057m5255 | https://ror.org/0080fc349 | https://ror.org/01tz5yb12,5
+Abcam,Abcam (United Kingdom),1,1,Abcam,1,4,https://ror.org/02e1wjw63 | https://ror.org/05wzrja17,5
+"3D Medicines, Inc.","3D Medicines, Inc. (China)",1,2,"3D Medicines, Inc.",1,3,https://ror.org/02grx1t29,5
+Vaccinex,Vaccinex (United States),1,1,Vaccinex,1,4,https://ror.org/047jxj944,5
+MED-EL,MED-EL (Austria),1,2,MED-EL,1,3,https://ror.org/05e41x347,5
+"Galera Therapeutics, Inc.","Galera Therapeutics, Inc. (United States)",1,1,Galera Therapeutics,1,4,https://ror.org/00g2rvr59,5
+GV20 Therapeutics,GV20 Therapeutics (United States),1,1,GV20 Therapeutics,1,4,https://ror.org/02ssw1840,5
+Lipotype,Lipotype (Germany),1,2,Lipotype,1,3,https://ror.org/01whvgq68,5
+Luminex,Luminex (United States),1,1,Luminex,1,4,https://ror.org/03fef0h61,5
+Kyowa Kirin International,Kyowa Kirin International (United Kingdom),1,1,Kyowa Kirin International,1,4,https://ror.org/017hh7b56,5
+Glykos,Glykos (Finland),1,2,Glykos,1,3,https://ror.org/04nmcca26,5
+Genome Insight,Genome Insight (South Korea),1,3,Genome Insight,1,2,https://ror.org/031bshh03,5
+Exemplar Genetics,Exemplar Genetics (United States),1,1,Exemplar Genetics,1,4,https://ror.org/05e2txa39,5
+Eureka Therapeutics,Eureka Therapeutics (United States),1,1,Eureka Therapeutics,1,4,https://ror.org/0056pgw95,5
+Axcella Health,Axcella Health (United States),1,1,Axcella Health,1,4,https://ror.org/0553bq478,5
+Syngenta,Syngenta (United Kingdom) | Syngenta (United States),2,3,Syngenta,1,2,https://ror.org/000bdn450 | https://ror.org/00shfq002,5
+Steigerwald Arzneimittelwerk,Steigerwald Arzneimittelwerk (Germany),1,3,Steigerwald Arzneimittelwerk,1,2,https://ror.org/016tgjt09,5
+Silexon AI Technology,Silexon AI Technology (China),1,1,Silexon AI Technology,1,4,https://ror.org/04r7av415,5
+Genomics Institute of the Novartis Research Foundation,Genomics Institute of the Novartis Research Foundation,1,2,Genomics Institute of the Novartis Research Foundation,1,3,https://ror.org/017136v53,5
+Kobayashi Pharmaceutical,Kobayashi Pharmaceutical (Japan),1,1,Kobayashi Pharmaceutical,1,4,https://ror.org/04vf2n046,5
+Tataa Biocenter,Tataa Biocenter (Sweden),1,1,Tataa Biocenter,1,4,https://ror.org/03x8wy758,5
+Synthetic Biologics,Theriva Biologics (United States),1,2,Synthetic Biologics,1,3,https://ror.org/04trz4q34,5
+TELA Bio,TELA Bio (United States),1,1,TelaBio,1,4, | https://ror.org/00gmenm38,5
+Kirin,Kirin (Japan),1,1,Kirin,1,4,https://ror.org/03jkda953 | https://ror.org/0586k5242,5
+Erytech Pharma,Erytech Pharma (France),1,1,Erytech Pharma,1,4,https://ror.org/02hp9qz46,5
+Dr. August Wolff,Dr. August Wolff (Germany),1,4,Dr. August Wolff,1,1,https://ror.org/000m3hy37,5
+Sekisui Medical,Sekisui Medical (Japan),1,1,Sekisui Medical,1,4,https://ror.org/02deetg88,5
+Sangamo BioSciences,Sangamo BioSciences (United States),1,2,Sangamo BioSciences,1,3,https://ror.org/046dwx283,5
+Sana Biotechnology,Sana Biotechnology (United States),1,1,Sana Biotechnology,1,4,https://ror.org/00n7khb11,5
+CJ CheilJedang,CJ CheilJedang (South Korea),1,3,CJ CheilJedang,1,2,https://ror.org/02bb4dw78,5
+Biognosys,Biognosys (Switzerland),1,1,Biognosys,1,4,https://ror.org/03dr7j353,5
+SBI Pharmaceuticals,SBI Pharmaceuticals (Japan),1,1,SBI Pharmaceuticals,1,4,https://ror.org/028mhrr87,5
+Menicon,Menicon (Japan),1,2,Menicon,1,3,https://ror.org/032a2g603,5
+Nutrasorb,Nutrasorb (United States),1,1,Nutrasorb,1,4,https://ror.org/01k379e18,5
+Decipher Biosciences,Decipher Biosciences (Canada),1,2,Decipher Biosciences,1,3,https://ror.org/022vy2r94,5
+DIGESTAID,DIGESTAID (Portugal),1,2,DIGESTAID,1,3,https://ror.org/002jzkf60,5
+Nikon,Nikon (Japan),1,1,Nikon,1,4,https://ror.org/01bvqg661 | https://ror.org/0280y9h11,5
+NEC,NEC (Japan),1,2,NEC,1,3,https://ror.org/01v791m31 | https://ror.org/04jndar25,5
+Orchard Therapeutics,Orchard Therapeutics (United Kingdom),1,1,Orchard Therapeutics,1,4,https://ror.org/050adjk75,5
+Carl Zeiss,Carl Zeiss (China) | Carl Zeiss (Germany),2,2,Carl Zeiss,1,3,https://ror.org/01xk5xs43 | https://ror.org/02mp31p96 | https://ror.org/03q4q6w91,5
+CalciMedica,CalciMedica (United States),1,1,CalciMedica,1,4,https://ror.org/03zt57v78,5
+Recombinetics,Recombinetics (United States),1,2,Recombinetics,1,3,https://ror.org/00hghab13,5
+Psychogenics,Psychogenics (United States),1,2,Psychogenics,1,3,https://ror.org/021k6d838,5
+Pulse Biosciences,Pulse Biosciences (United States),1,2,Pulse Biosciences,1,3,https://ror.org/03y756411,5
+Clarity Pharmaceuticals Ltd.,Clarity Pharmaceuticals Ltd. (Australia),1,1,Clarity Pharmaceuticals,1,4,https://ror.org/05jced525,5
+Charles River Laboratories,Charles River Laboratories (Netherlands),1,2,Charles River Laboratories,1,3,https://ror.org/01tasya06 | https://ror.org/03ndmsg87,5
+Promega,Promega (United States),1,1,Promega,1,4,https://ror.org/01dra3713,5
+Pohl Boskamp,Pohl Boskamp (Germany),1,1,Pohl Boskamp,1,4,https://ror.org/040v3rp82,5
+Palatin Technologies,Palatin Technologies (United States),1,1,Palatin Technologies,1,4,https://ror.org/01mntwa59,5
+Pantarhei Bioscience,Pantarhei Bioscience (Netherlands),1,3,Pantarhei Bioscience,1,2,https://ror.org/03hagz796,5
+"Haisco Pharmaceutical Group Co., Ltd.","Haisco Pharmaceutical Group Co., Ltd. (China)",1,2,Haisco Pharmaceutical Group,1,3,https://ror.org/03982zt15,5
+Hamamatsu Photonics,Hamamatsu Photonics (Japan),1,1,Hamamatsu Photonics,1,4,https://ror.org/03natb733 | https://ror.org/04nb6x947,5
+Ixico,Ixico (United Kingdom),1,1,Ixico,1,4,https://ror.org/00paezp73,5
+AiCuris,AiCuris (Germany),1,1,AiCuris,1,4,https://ror.org/048jsd987,5
+Analysis Group,Analysis Group (United States),1,1,Analysis Group,1,4,https://ror.org/044jp1563,5
+Ambry Genetics,Ambry Genetics (United States),1,2,Ambry Genetics,1,3,https://ror.org/051ae8e94,5
+Virbac,Virbac (France),1,2,Virbac,1,3,https://ror.org/05maa9n89,5
+Vtesse,Vtesse (United States),1,1,Vtesse,1,3,https://ror.org/01jya0847,4
+Xenios AG,Xenios AG (Germany),1,1,Xenios,1,3,https://ror.org/044jrbg07,4
+Adidas,Adidas (Germany),1,1,Adidas,1,3,https://ror.org/01n54ed02 | https://ror.org/03tam1j96,4
+Indena,Indena (Italy),1,2,Indena,1,2,https://ror.org/047tk1g21 | https://ror.org/052d5f872,4
+"Human Metabolome Technologies, Inc.","Human Metabolome Technologies, Inc. (Japan)",1,2,Human Metabolome Technologies,1,2,https://ror.org/04t4rvp17,4
+Inovarion,Inovarion (France),1,2,Inovarion,1,2,https://ror.org/00j7y6z55,4
+Acuitas Therapeutics,Acuitas Therapeutics (Canada),1,2,Acuitas Therapeutics,1,2,https://ror.org/04eaec870,4
+Aclaris Therapeutics,Aclaris Therapeutics (United States),1,1,Aclaris Therapeutics,1,3,https://ror.org/00q1zbc26,4
+Immuno Technologies,Immuno Technologies (United States),1,2,Immuno Technologies,1,2,https://ror.org/016ata990,4
+Ingredion,Ingredion (United States),1,2,Ingredion,1,2,https://ror.org/002h3mc90,4
+InVivo Analytics,InVivo Analytics (United States),1,2,InVivo Analytics,1,2,https://ror.org/05kpzb522,4
+Institut AllergoSan Pharmazeutische Produkte Forschungs- und Vertriebs GmbH,Institut AllergoSan Pharmazeutische Produkte Forschungs- und Vertriebs GmbH (Austria),1,2,Institut AllergoSan Pharmazeutische Produkte Forschungs- und Vertriebs GmbH,1,2,https://ror.org/0029ze972,4
+"Japan Tissue Engineering Co., Ltd.","Japan Tissue Engineering Co., Ltd. (Japan)",1,1,Japan Tissue Engineering,1,3,https://ror.org/00r4g4w23,4
+Suntory Global Innovation Center Ltd.,Suntory Global Innovation Center Ltd. (Japan),1,2,Suntory Global Innovation Center,1,2,https://ror.org/045pr7b22,4
+Attocube Systems,Attocube Systems (Germany),1,1,Attocube Systems,1,3,https://ror.org/03j4qkf39,4
+Aurigene Discovery Technologies,Aurigene Discovery Technologies (India),1,2,Aurigene Discovery Technologies,1,2,https://ror.org/05k1y3v43,4
+Suntory Wellness Limited,Suntory Wellness Limited (Japan),1,2,Suntory Wellness,1,2,https://ror.org/04s60hf65,4
+SynBalance SRL,SynBalance SRL (Italy),1,2,Synbalance,1,2,https://ror.org/048bsfj72,4
+Groupe Lactalis,Groupe Lactalis (France),1,2,Groupe Lactalis,1,2,https://ror.org/048j2ty77,4
+Azevan Pharmaceuticals,Azevan Pharmaceuticals (United States),1,2,Azevan Pharmaceuticals,1,2,https://ror.org/049aafr84,4
+Avon,Avon (United States),1,2,Avon,1,2,https://ror.org/057kqtj87,4
+B Food Science,B Food Science (Japan),1,1,B Food Science,1,3,https://ror.org/01e1wtt71,4
+Takara BIO Inc.,Takara BIO Inc. (Japan),1,1,Takara Bio,1,3,https://ror.org/028t8vy11,4
+Synta Pharmaceuticals,Synta Pharmaceuticals (United States),1,2,Synta Pharmaceuticals,1,2,https://ror.org/00rkhrg48,4
+JPT Peptide Technologies,JPT Peptide Technologies (Germany),1,2,JPT Peptide Technologies,1,2,https://ror.org/0008zj958,4
+Jiangsu Hengrui Medicine,Jiangsu Hengrui Medicine (China),1,2,Jiangsu Hengrui Medicine,1,2,https://ror.org/04ayvvz32,4
+JenLab,JenLab (Germany),1,1,JenLab,1,3,https://ror.org/056j0ka11,4
+Jefo Nutrition,Jefo Nutrition (Canada),1,2,Jefo Nutrition,1,2,https://ror.org/01xw6p144,4
+GC Image,GC Image (United States),1,2,GC Image,1,2,https://ror.org/005kew443,4
+Sana Kliniken Duisburg,Sana Kliniken Duisburg,1,2,Sana Kliniken Duisburg,1,2,https://ror.org/008htsm20,4
+Samsung Electronics,Samsung Electronics (South Korea),1,2,Samsung Electronics,1,2,https://ror.org/020m7t761,4
+Sami Labs,Sami Labs (India),1,2,Sami Labs,1,2,https://ror.org/01cryga93,4
+GTx,GTx (United States),1,1,GTx,1,3,https://ror.org/0400j3f74,4
+Biosearch Life,Biosearch Life (Spain),1,2,Biosearch Life,1,2,https://ror.org/01g0kzv83,4
+"Bolder Biotechnology, Inc.","Bolder Biotechnology, Inc.",1,2,"Bolder Biotechnology, Inc.",1,2,https://ror.org/050qew682,4
+Lipidomix,Lipidomix (Germany),1,2,Lipidomix,1,2,https://ror.org/03qxwkk89,4
+LaCell,LaCell (United States),1,2,LaCell,1,2,https://ror.org/03djana98,4
+Fuji Chemical Industries,Fuji Chemical Industries (Japan),1,2,Fuji Chemical Industries,1,2,https://ror.org/00z0wts96,4
+Fotona,Fotona (Slovenia),1,1,Fotona,1,3,https://ror.org/03vpyey53,4
+GenesisCare,GenesisCare,1,1,GenesisCare,1,3,https://ror.org/03sxgeg61,4
+Solvo Biotechnology,Solvo Biotechnology (Hungary),1,2,Solvo Biotechnology,1,2,https://ror.org/04q1p4j28,4
+SomaLogic,SomaLogic (United States),1,2,SomaLogic,1,2,https://ror.org/00yvkcc48,4
+Kimberly-Clark,Kimberly-Clark (United States),1,1,Kimberly-Clark,1,3,https://ror.org/03791d618,4
+Giellepi SpA,Giellepi SpA (Italy),1,2,Giellepi,1,2,https://ror.org/03whtkx33,4
+Kwangdong Pharmaceutical,Kwangdong Pharmaceutical,1,2,Kwangdong Pharmaceutical,1,2,https://ror.org/03baef921,4
+Kanion Pharmaceutical,Kanion Pharmaceutical (China),1,2,Kanion Pharmaceutical,1,2,https://ror.org/00rn0n724,4
+Kancera,Kancera (Sweden),1,1,Kancera,1,3,https://ror.org/01sqjdr55,4
+Softronics,Softronics (United States),1,2,Softronics,1,2,https://ror.org/04q7s3d74,4
+BioNano Genomics,BioNano Genomics (United States),1,2,BioNano Genomics,1,2,https://ror.org/014pv7733,4
+Berry Oncology,Berry Oncology (China),1,2,Berry Oncology,1,2,https://ror.org/03ey0nh96,4
+Bevital,Bevital (Norway),1,2,Bevital,1,2,https://ror.org/03whyax55,4
+Signatope GmbH,Signatope GmbH (Germany),1,2,Signatope GmbH,1,2,https://ror.org/01zzsqn40,4
+BioLegend,BioLegend (United States),1,2,BioLegend,1,2,https://ror.org/006vvv981,4
+BioActor,BioActor (Netherlands),1,2,BioActor,1,2,https://ror.org/052z4yp15,4
+BioStrategies,BioStrategies (United States),1,2,BioStrategies,1,2,https://ror.org/03mex2a54,4
+BioZyme,BioZyme (United States),1,1,BioZyme,1,3,https://ror.org/00yq70636,4
+Biotropics Malaysia,Biotropics Malaysia (Malaysia),1,2,Biotropics Malaysia,1,2,https://ror.org/00jsvb253,4
+Lonza,Lonza (United States),1,2,Lonza,1,2,https://ror.org/04g4p0a45,4
+Hemarina,Hemarina (France),1,2,Hemarina,1,2,https://ror.org/04g2mk116,4
+Henkel,Henkel (Germany),1,2,Henkel,1,2,https://ror.org/01h0eq657 | https://ror.org/0526cz443,4
+Sectra,Sectra (Sweden),1,1,Sectra,1,3,https://ror.org/025nk1308,4
+Sanaria,Sanaria,1,2,Sanaria,1,2,https://ror.org/0092qhe76,4
+OTR3,OTR3 (France),1,2,OTR3,1,2,https://ror.org/01gtbbz35,4
+Ossur,Össur (Iceland),1,1,Ossur,1,3,https://ror.org/00z14xy49 | https://ror.org/026meq292,4
+Nofima,Nofima,1,2,Nofima,1,2,https://ror.org/02v1rsx93,4
+Neurotune,Neurotune (Switzerland),1,2,Neurotune,1,2,https://ror.org/03c3qzd14,4
+Nichirei Corporation,Nichirei Corporation (Japan),1,2,Nichirei,1,2,https://ror.org/03n9gk658,4
+"Denka Seiken Co., Ltd.","Denka Seiken Co., Ltd. (Japan)",1,1,Denka Seiken,1,3,https://ror.org/00krjjz98,4
+Novogene Bioinformatics Institute,Novogene Bioinformatics Institute,1,3,Novogene Bioinformatics Institute,1,1,https://ror.org/0105k4695,4
+Monash IVF,Monash IVF,1,3,Monash IVF,1,1,https://ror.org/03j50y383,4
+EpiVax,EpiVax (United States),1,1,EpiVax,1,3,https://ror.org/055qxpb63,4
+Mycosynthetix,Mycosynthetix (United States),1,2,Mycosynthetix,1,2,https://ror.org/04h2exm50,4
+Novonesis,Novonesis (Denmark),1,2,Novonesis,1,2,https://ror.org/02vm0w635,4
+Diafir,Diafir (France),1,2,Diafir,1,2,https://ror.org/04yn1kj34,4
+Nutrasource,Nutrasource,1,3,Nutrasource,1,1,https://ror.org/03qtzhe36,4
+Deargen,Deargen (South Korea),1,1,Deargen,1,3,https://ror.org/04j4j9405,4
+Alacris,Alacris (Germany),1,2,Alacris,1,2,https://ror.org/04a0gnr15,4
+AlgaPlus,AlgaPlus (Portugal),1,2,AlgaPlus,1,2,https://ror.org/04vafcv05,4
+Ampel BioSolutions,Ampel BioSolutions (United States),1,2,Ampel BioSolutions,1,2,https://ror.org/01z71je29,4
+AnaBios,AnaBios (United States),1,1,AnaBios,1,3,https://ror.org/00yjxga86,4
+Angiocrine Bioscience,Angiocrine Bioscience (United States),1,1,Angiocrine Bioscience,1,3,https://ror.org/02hpd7j03,4
+Annoroad Gene Technology,Annoroad Gene Technology (China),1,2,Annoroad Gene Technology,1,2,https://ror.org/03gyd9q58,4
+AquaGen,AquaGen (Norway),1,2,AquaGen,1,2,https://ror.org/04ppv9r66,4
+US Biotest,US Biotest (United States),1,2,US Biotest,1,2,https://ror.org/040e62975,4
+Ultimovacs,Ultimovacs (Norway),1,1,Ultimovacs,1,3,https://ror.org/05d3ht335,4
+Aileron,Aileron (United States),1,1,Aileron,1,3,https://ror.org/014w49905,4
+NovaMechanics,NovaMechanics (Cyprus),1,2,NovaMechanics,1,2,https://ror.org/03wwn0z54,4
+Nortis,Nortis (United States),1,1,Nortis,1,3,https://ror.org/048mdnr65,4
+Velleja Research,Velleja Research,1,3,Velleja Research,1,1,https://ror.org/01e99h158,4
+Valio,Valio (Finland),1,2,Valio,1,2,https://ror.org/00yb5c421,4
+Vaxxas,Vaxxas (Australia),1,1,Vaxxas,1,3,https://ror.org/05x3zk779,4
+3Shape,3Shape (Denmark),1,2,3Shape,1,2,https://ror.org/042cmjn68,4
+"Alkahest, Inc.","Alkahest, Inc. (United States)",1,1,Alkahest,1,3,https://ror.org/01y7mep45,4
+"Otsuka Pharmaceutical Development & Commercialization, Inc.","Otsuka Pharmaceutical Development & Commercialization, Inc. (United States)",1,3,Otsuka Pharmaceutical Development and Commercialization,1,1,https://ror.org/001nxvg84,4
+Pola Chemical Industries,Pola Chemical Industries (Japan),1,2,Pola Chemical Industries,1,2,https://ror.org/021gh4f04,4
+ProLynx,ProLynx (United States),1,1,ProLynx,1,3,https://ror.org/02r8vvy38,4
+Fidia Farmaceutici,Fidia Farmaceutici (Italy),1,1,Fidia Farmaceutici,1,3,https://ror.org/00dy5wm60,4
+Flint Rehabilitation Devices,Flint Rehabilitation Devices (United States),1,2,Flint Rehabilitation Devices,1,2,https://ror.org/01rg81308,4
+Megmilk Snow Brand,Megmilk Snow Brand (Japan),1,2,Megmilk Snow Brand,1,2,https://ror.org/03y46gc61,4
+Meiji,Meiji (Japan),1,1,Meiji,1,3,https://ror.org/027tjex48,4
+Cook Biotech,Cook Biotech (United States),1,2,Cook Biotech,1,2,https://ror.org/029eqtm48,4
+Molecular Networks,Molecular Networks (Germany),1,2,Molecular Networks,1,2,https://ror.org/04rtnbn65,4
+Molecular Discovery,Molecular Discovery (United Kingdom),1,2,Molecular Discovery,1,2,https://ror.org/0576dtf44,4
+"Elan Pharmaceuticals, Inc.","Elan Pharmaceuticals, Inc. (Ireland)",1,1,Elan Pharmaceuticals,1,3,https://ror.org/02s1xv184,4
+"Chugai Research Institute For Medical Science, Inc.","Chugai Research Institute For Medical Science, Inc. (Japan)",1,2,Chugai Research Institute for Medical Science,1,2,https://ror.org/04rcjr647,4
+PeopleBio,PeopleBio (South Korea),1,1,PeopleBio,1,3,https://ror.org/03gzkvf55,4
+Macopharma,Macopharma (France),1,1,Macopharma,1,3,https://ror.org/0437zex07 | https://ror.org/057zb9e55,4
+Euler Technology,Euler Technology (China),1,2,Euler Technology,1,2,https://ror.org/02m9dsv14,4
+Cipher Gene,Cipher Gene (China),1,2,Cipher Gene,1,2,https://ror.org/03fqvdm62,4
+Circuit Therapeutics,Circuit Therapeutics (United States),1,1,Circuit Therapeutics,1,3,https://ror.org/00zs45r78,4
+Provexis,Provexis (United Kingdom),1,1,Provexis,1,3,https://ror.org/046pkq184,4
+Luzhou Laojiao,Luzhou Laojiao (China),1,2,Luzhou Laojiao,1,2,https://ror.org/03r6cjj65,4
+"Euglena Co., Ltd.","Euglena Co., Ltd. (Japan)",1,2,euglena,1,2,https://ror.org/009vypj91,4
+Experimental Pathology Laboratories,Experimental Pathology Laboratories,1,2,Experimental Pathology Laboratories,1,2,https://ror.org/00dv9aw81,4
+Exosome Diagnostics,Exosome Diagnostics (United States),1,1,Exosome Diagnostics,1,3,https://ror.org/0032wbe47,4
+Quretec,Quretec (Estonia),1,2,Quretec,1,2,https://ror.org/02ca38p84,4
+ReNeuron,ReNeuron (United Kingdom),1,1,ReNeuron,1,3,https://ror.org/0233by794,4
+Canget BioTekpharma,Canget BioTekpharma (United States),1,2,Canget BioTekpharma,1,2,https://ror.org/03b51p242,4
+Rune Labs,Rune Labs (United States),1,1,Rune Labs,1,3,https://ror.org/0265tjx65,4
+"Riken Vitamin Co., Ltd.","Riken Vitamin Co., Ltd. (Japan)",1,2,RIKEN VITAMIN,1,2,https://ror.org/04fn24t06,4
+Contipro,Contipro (Czechia),1,2,Contipro,1,2,https://ror.org/02fzn1g05,4
+OncoArendi Therapeutics,OncoArendi Therapeutics (Poland),1,2,OncoArendi Therapeutics,1,2,https://ror.org/03q2tdj19,4
+Oroboros Instruments,Oroboros Instruments (Austria),1,2,Oroboros Instruments,1,2,https://ror.org/02d84sx83,4
+Organovo,Organovo (United States),1,1,Organovo,1,3,https://ror.org/020e47v47,4
+ContextVision,ContextVision (Sweden),1,1,ContextVision,1,3,https://ror.org/01jw22w13,4
+Crown Bioscience,Crown Bioscience (China),1,1,Crown Bioscience,1,3,https://ror.org/055faex28,4
+"SEED Co., Ltd.","SEED Co., Ltd. (Japan)",1,1,"Seed Co., Ltd.",1,2,https://ror.org/04q1n7j96,3
+Brain,Brain (Germany),1,2,BRAIN AG,1,1,https://ror.org/01gamcy45,3
+"Shenzhen YHLO Biotech Co., Ltd.","Shenzhen YHLO Biotech Co., Ltd. (China)",1,2,Shenzhen YHLO Biotech,1,1,https://ror.org/05heqcx75,3
+Shijiazhuang Yiling Pharmaceutical,Shijiazhuang Yiling Pharmaceutical (China),1,1,Shijiazhuang Yiling Pharmaceutical,1,2,https://ror.org/043v0a663,3
+BlueDot,BlueDot (Canada),1,1,BlueDot,1,2,https://ror.org/047hw1v81,3
+LSI Medience Corporation,LSI Medience Corporation (Japan),1,1,LSI Medience,1,2,https://ror.org/04k75jj88,3
+LTT Bio-Pharma,LTT Bio-Pharma (Japan),1,1,LTT Bio-Pharma,1,2,https://ror.org/016yy9j09,3
+GemVax & KAEL,GemVax & KAEL (South Korea),1,1,GemVax & KAEL,1,2,https://ror.org/00wvvxx15,3
+Lightpoint Medical,Lightpoint Medical (United Kingdom),1,1,Lightpoint Medical,1,2,https://ror.org/04zym2g32,3
+Glycotope,Glycotope (Germany),1,1,Glycotope,1,2,https://ror.org/004aq9x60,3
+"Ginkgo Bioworks, Inc.","Ginkgo Bioworks, Inc. (United States)",1,1,"Ginkgo Bioworks, Inc.",1,2,https://ror.org/0311zp875,3
+Signify,Signify (Netherlands),1,1,Philips Lighting,1,2,https://ror.org/0532vdr17,3
+Berg,Berg (United States),1,1,Berg,1,2,https://ror.org/02twaqp73,3
+SignaBlok,SignaBlok (United States),1,1,SignaBlok,1,2,https://ror.org/013r61763,3
+Specific Technologies,Specific Technologies (United States),1,1,Specific Technologies,1,2,https://ror.org/00fwkdt40,3
+StaGen,StaGen (Japan),1,1,StaGen,1,2,https://ror.org/01x53gx71,3
+"Biofermin Pharmaceutical Co., Ltd.","Biofermin Pharmaceutical Co., Ltd. (Japan)",1,1,Biofermin Pharmaceutical,1,2,https://ror.org/003q2j980,3
+Biocrates Life Sciences,Biocrates Life Sciences (Austria),1,1,Biocrates Life Sciences,1,2,https://ror.org/05168x816,3
+KeraNetics,KeraNetics (United States),1,1,KeraNetics,1,2,https://ror.org/007b9a961,3
+GeoVax,GeoVax (United States),1,1,GeoVax,1,2,https://ror.org/04vkzy908,3
+Helsinn Therapeutics,Helsinn Therapeutics (United States),1,1,Helsinn Therapeutics,1,2,https://ror.org/05xfrjs60,3
+Helixmith,Helixmith (South Korea),1,1,Helixmith,1,2,https://ror.org/05n9nsw73,3
+BrainsWay,BrainsWay (Israel),1,1,Brainsway,1,2,https://ror.org/03by3f970,3
+Brain Innovation,Brain Innovation (Netherlands),1,1,Brain Innovation,1,2,https://ror.org/03nbnyc28,3
+GP Pharm,GP Pharm (Spain),1,1,GP Pharm,1,2,https://ror.org/015d6sb27,3
+Health Economics and Outcomes Research,Health Economics and Outcomes Research (United Kingdom),1,2,Health Economics and Outcomes Research,1,1,https://ror.org/047933096,3
+HCA Healthcare,HCA Healthcare,1,2,HCA Healthcare,1,1,https://ror.org/0237c2m81,3
+AxoSim,AxoSim (United States),1,1,AxoSim,1,2,https://ror.org/02mpfyr18,3
+TauRx,TauRx (United Kingdom),1,2,TauRx,1,1,https://ror.org/059a53184,3
+Avacta,Avacta (United Kingdom),1,1,Avacta,1,2,https://ror.org/02vd9xc25,3
+Inmunotek,Inmunotek (Spain),1,1,Inmunotek,1,2,https://ror.org/01e2spe61,3
+InSightec,InSightec (Israel),1,1,InSightec,1,2,https://ror.org/04ee51h57,3
+Huawei Technologies,Huawei Technologies (China),1,2,Huawei Technologies,1,1,https://ror.org/00cmhce21 | https://ror.org/03jyqk712,3
+IDT Biologika,IDT Biologika (Germany),1,2,IDT Biologika,1,1,https://ror.org/03pmvdv44,3
+VivoSight,VivoSight (United Kingdom),1,1,Michelson Diagnostics,1,2,https://ror.org/00hc1y308,3
+aTyr Pharma,aTyr Pharma (United States),1,1,aTyr Pharma,1,2,https://ror.org/05edt5833,3
+XtalPi,XtalPi (China),1,1,XtalPi,1,2,https://ror.org/032kk6v87,3
+Zucero Therapeutics,Zucero Therapeutics,1,1,Zucero Therapeutics,1,2,,3
+Activ'Inside,Activ'Inside (France),1,1,Activ’Inside,1,2, | https://ror.org/054gdez93,3
+APDM,APDM (United States),1,1,APDM,1,2,https://ror.org/00jaqhx10,3
+"IDEA Consultants, Inc.","IDEA Consultants, Inc. (Japan)",1,1,IDEA Consultants,1,2,https://ror.org/01d2jxb65,3
+Advanced Bioscience Laboratories,Advanced Bioscience Laboratories (United States),1,1,Advanced Bioscience Laboratories,1,2,https://ror.org/04v1j8c44,3
+InFlectis BioScience,InFlectis BioScience,1,1,InFlectis BioScience,1,2,https://ror.org/025mn7712,3
+Thieme Medical Publishers,Thieme Medical Publishers (Germany),1,1,Thieme Medical Publishers,1,2,https://ror.org/01zg9j813,3
+Harbour BioMed,Harbour BioMed (Netherlands),1,1,Harbour BioMed,1,2,https://ror.org/02e2kms34,3
+Gradient,Gradient (United States),1,1,Gradient,1,2,https://ror.org/014qf4206,3
+Tate & Lyle,Tate & Lyle (United Kingdom),1,1,Tate & Lyle,1,2,https://ror.org/01m39r121,3
+Tencent,Tencent (China),1,2,Tencent,1,1,https://ror.org/00hhjss72,3
+Toshiba,Toshiba (Japan),1,2,Toshiba,1,1,https://ror.org/0326v3z14 | https://ror.org/051vpgk97,3
+Balchem Corporation,Balchem Corporation (United States),1,1,Balchem,1,2,https://ror.org/05k8adp97,3
+IGM Biosciences,IGM Biosciences (United States),1,1,IGM Biosciences,1,2,https://ror.org/03f6bb727,3
+"Asubio Pharma Co., Ltd.","Asubio Pharma Co., Ltd. (Japan)",1,1,Asubio Pharma,1,2,https://ror.org/01m1rez02,3
+Genome Pharmaceuticals Institute,Genome Pharmaceuticals Institute (Japan),1,1,Genome Pharmaceuticals Institute,1,2,https://ror.org/01czce990,3
+KBR,KBR (United States),1,1,KBR,1,2,https://ror.org/01g1xae87,3
+Khondrion,Khondrion (Netherlands),1,1,Khondrion,1,2,https://ror.org/02a1g6f69,3
+Kewpie Corporation,Kewpie Corporation (Japan),1,1,Kewpie,1,2,https://ror.org/03rr54c41,3
+Iconeus,"Iconeus (6 Rue Calvin, 75005 Paris - France)",1,1,Iconeus,1,2,,3
+Suntory,Suntory (Japan),1,2,Suntory,1,1,https://ror.org/00rn98z33 | https://ror.org/02jg1fa85,3
+Covance,Covance (United States),1,1,Covance,1,2,https://ror.org/02hhsqf45,3
+Corteva,Corteva (United States),1,1,Corteva,1,2,https://ror.org/02pm1jf23,3
+Fluidigm,Fluidigm (Canada),1,1,Fluidigm,1,2,https://ror.org/00xvbmj91 | https://ror.org/01pgswx52,3
+Moberg Pharma,Moberg Pharma (Sweden),1,1,Moberg Pharma,1,2,https://ror.org/00kchf187,3
+Modulation Therapeutics,Modulation Therapeutics (United States),1,1,Modulation Therapeutics,1,2,https://ror.org/046hxmc98,3
+Molsoft,Molsoft (United States),1,1,Molsoft,1,2,https://ror.org/024712k05,3
+Dr. Pfleger Arzneimittel,Dr. Pfleger Arzneimittel (Germany),1,1,Dr. Pfleger Arzneimittel,1,2,https://ror.org/00jhkj736,3
+Mitsubishi Chemical,Mitsubishi Chemical (Japan),1,1,Mitsubishi Chemical,1,2,https://ror.org/015c8af10 | https://ror.org/05d8avs16,3
+Ping An,Ping An (China),1,1,Ping An,1,2,https://ror.org/004yv2z91,3
+PharmaIN,PharmaIN (United States),1,1,PharmaIN,1,2,https://ror.org/04780k350,3
+PRA Health Sciences,PRA Health Sciences,1,1,PRA Health Sciences,1,2,https://ror.org/02k5t6c64,3
+PLUX - Wireless Biosignals,PLUX - Wireless Biosignals (Portugal),1,1,PLUX - Wireless Biosignals,1,2,https://ror.org/03jzc4108,3
+PTT Exploration and Production Public Company Limited,PTT Exploration and Production Public Company Limited (Thailand),1,1,PTT Exploration and Production Public Company,1,2,https://ror.org/04xwv0715,3
+Parion Sciences,Parion Sciences (United States),1,1,Parion Sciences,1,2,https://ror.org/05epvtb78,3
+Cyberdyne,Cyberdyne (Japan),1,1,Cyberdyne,1,2,https://ror.org/00wrdbm93,3
+Egis Pharmaceuticals,Egis Pharmaceuticals (Hungary),1,1,Egis,1,2,https://ror.org/00qzn0672,3
+"China Tobacco Yunnan Industrial Co., Ltd.","China Tobacco Yunnan Industrial Co., Ltd. (China)",1,2,China Tobacco Yunnan Industrial,1,1,https://ror.org/047dzr841,3
+China Southern Power Grid,China Southern Power Grid (China),1,2,China Southern Power Grid,1,1,https://ror.org/03hkh9419,3
+"Predictive, LLC","Predictive, LLC",1,1,Predictive,1,2,https://ror.org/02e5h5s20,3
+Quantitative Genomics Medicine Laboratories (qGenomics),Quantitative Genomics Medicine Laboratories (qGenomics),1,1,qGenomics,1,2,https://ror.org/0404psf52,3
+Cermaq,Cermaq (Canada),1,1,Cermaq,1,2,https://ror.org/00hw5ad77,3
+Renishaw,Renishaw (United Kingdom),1,1,Renishaw,1,2,https://ror.org/02v3j1y79,3
+CYBO,CYBO (Japan),1,1,CYBO,1,2,https://ror.org/003md6g43,3
+MandalMed,MandalMed (United States),1,1,MandalMed,1,2,https://ror.org/016jbz672,3
+Luye Pharma,Luye Pharma (China),1,1,Luye Pharma,1,2,https://ror.org/02qbaz641 | https://ror.org/04apy5543,3
+Luoda Pharma,Luoda Pharma (Australia),1,1,Luoda Pharma,1,2,https://ror.org/036mqtw20,3
+Gene and GreenTK,Gene and GreenTK (France),1,1,Gene and Green TK,1,2, | https://ror.org/00mcmgh21,3
+Medica,Medica (Italy),1,1,Medica,1,2,https://ror.org/02qtpb069 | https://ror.org/0405fd303,3
+Church & Dwight,Church & Dwight (United States),1,1,Church & Dwight,1,2,https://ror.org/01vaj9161,3
+Pure Biologics,Pure Biologics (Poland),1,1,Pure Biologics,1,2,https://ror.org/010c3p773,3
+Cisco Systems,Cisco Systems (Canada),1,1,Cisco Systems,1,2,https://ror.org/02af0qw97 | https://ror.org/03yt1ez60,3
+China National Petroleum Corporation,China National Petroleum Corporation (China),1,2,China National Petroleum Corporation,1,1,https://ror.org/05269d038,3
+Sab Biotherapeutics,Sab Biotherapeutics (United States),1,1,Sab Biotherapeutics,1,2,https://ror.org/03gnk9609,3
+"Calidi Biotherapeutics, Inc.","Calidi Biotherapeutics, Inc. (United States)",1,1,Calidi Biotherapeutics,1,2,https://ror.org/03k8xxe54,3
+Reig Jofre,Reig Jofre (Spain),1,2,Reig Jofre,1,1,https://ror.org/016apz495,3
+Estée Lauder,Estée Lauder (United States),1,1,Estée Lauder,1,2,https://ror.org/0411v1p84,3
+"Qilu Pharmaceutical Co., Ltd.","Qilu Pharmaceutical Co., Ltd. (China)",1,1,Qilu pharmaceutical,1,2,https://ror.org/0155cg005,3
+Equilume,Equilume (Ireland),1,1,Equilume,1,2,https://ror.org/02bvdyv86,3
+Nano3D Biosciences,Nano3D Biosciences (United States),1,2,Nano3D Biosciences,1,1,https://ror.org/051r8dh72,3
+Najít Technologies,Najít Technologies (United States),1,1,Najít Technologies,1,2,https://ror.org/04x2kaj78,3
+Croda,Croda (United Kingdom),1,1,Croda,1,2,https://ror.org/016j39z10,3
+OWL,OWL (Spain),1,1,OWL,1,2,https://ror.org/01wc0pn13,3
+Neurochlore,Neurochlore (France),1,1,Neurochlore,1,2,https://ror.org/05dngkv23,3
+Competence Center CHASE GmbH,Competence Center CHASE GmbH (Austria),1,2,Competence Center CHASE GmbH,1,1,https://ror.org/05rq5rv71,3
+Nestlé Research Center,Nestle Research Center,1,1,Nestlé Research Center,1,2,,3
+NantOmics LLC,NantOmics LLC (United States),1,1,NantOmics,1,2,https://ror.org/01mr8kc18,3
+Morphotek,Morphotek (United States),1,1,Morphotek,1,2,https://ror.org/02yq5yf84,3
+New England Biolabs,New England Biolabs (United States),1,1,New England Biolabs,1,2,https://ror.org/04ywg3445,3
+Erbe Elektromedizin,Erbe Elektromedizin (Germany),1,1,Erbe Elektromedizin,1,2,https://ror.org/05qjv1f51,3
+Datar Cancer Genetics,Datar Cancer Genetics (India),1,1,Datar Cancer Genetics,1,2,https://ror.org/03p3h5q71,3
+Uni Pharma,Uni Pharma (Greece),1,1,UniPharma,1,2, | https://ror.org/052ts0e23,3
+DNAnexus,DNAnexus (United States),1,1,DNAnexus,1,2,https://ror.org/043pjwk57,3
+Nordic Nanovector,Nordic Nanovector (Norway),1,1,Nordic Nanovector,1,2,https://ror.org/00a1z4k38,3
+Asahi Breweries,Asahi Breweries (Japan),1,2,Asahi Breweries,1,1,https://ror.org/014aeyd41,3
+Archer Daniels Midland,Archer Daniels Midland (United States),1,1,Archer Daniels Midland,1,2,https://ror.org/0499r1e09,3
+Analytical Biosciences,Analytical Biosciences (China),1,1,Analytical Biosciences,1,2,https://ror.org/05wry3r65,3
+VistaGen Therapeutics,VistaGen Therapeutics (United States),1,1,VistaGen Therapeutics,1,2,https://ror.org/01fkvbf41,3
+A. Vogel AG,A. Vogel AG (Switzerland),1,2,A Vogel,1,1,https://ror.org/04z1mz580,3
+Txcell,Txcell (France),1,1,Txcell,1,2,https://ror.org/013x77c65,3
+UNEEG medical A/S,UNEEG medical A/S (Denmark),1,1,UNEEG medical,1,2,https://ror.org/0417tvb47,3
+Twist Bioscience,Twist Bioscience (United States),1,1,Twist Bioscience,1,2,https://ror.org/02trmev56,3
+Verasci,Verasci (United States),1,1,Verasci,1,2,https://ror.org/03knm9781,3
+ViaCyte,ViaCyte (United States),1,1,ViaCyte,1,2,https://ror.org/05acvka91,3
+Vascular Biogenics,Vascular Biogenics (Israel),1,1,Vascular Biogenics,1,2,https://ror.org/04nm92h93,3
+Imaging Biometrics,Imaging Biometrics (United States),1,1,Imaging Biometrics,1,1,https://ror.org/049040e46,2
+Akari Therapeutics,Akari Therapeutics (United Kingdom),1,1,Akari Therapeutics,1,1,https://ror.org/05h7r9v23,2
+Aker BP,Aker BP (Norway),1,1,Aker BP,1,1,https://ror.org/05g9srn20,2
+Alberta Pacific Forest Industries,Alberta Pacific Forest Industries,1,1,Alberta Pacific Forest Industries,1,1,https://ror.org/036hgj583,2
+Alcyomics,Alcyomics (United Kingdom),1,1,Alcyomics,1,1,https://ror.org/029hqwk21,2
+Alfact Innovation,Alfact Innovation (France),1,1,Alfact Innovation,1,1,https://ror.org/01b03vk69,2
+Alpes Lasers,Alpes Lasers (Switzerland),1,1,Alpes Lasers,1,1,https://ror.org/01nms9j09,2
+VMware,VMware (United States),1,1,VMware,1,1,https://ror.org/01mwmh458,2
+Trellis Bioscience,Trellis Bioscience (United States),1,1,Trellis Bioscience,1,1,https://ror.org/03862pz95,2
+Immunosciences Lab,Immunosciences Lab (United States),1,1,Immunosciences Lab,1,1,https://ror.org/030gh7x86,2
+Immunovaccine,Immunovaccine (Canada),1,1,Immunovaccine,1,1,https://ror.org/05c2mc090,2
+Immusoft,Immusoft (United States),1,1,Immusoft,1,1,https://ror.org/00vhzxs21,2
+Impel Neuropharma,Impel Neuropharma (United States),1,1,Impel Neuropharma,1,1,https://ror.org/02ck4xq38,2
+ImunomedicA,ImunomedicA (Czechia),1,1,ImunomedicA,1,1,https://ror.org/0114d3n76,2
+InDevR,InDevR (United States),1,1,InDevR,1,1,https://ror.org/054wvh509,2
+Information Management Services,Information Management Services,1,1,Information Management Services,1,1,https://ror.org/020k7fn51,2
+The eNose,The eNose (Netherlands),1,1,eNose,1,1,https://ror.org/018wek193,2
+Thomson Reuters,Thomson Reuters (United States),1,1,Thomson Reuters,1,1,https://ror.org/00m7gt169,2
+Thorlabs,Thorlabs (United States),1,1,Thorlabs,1,1,https://ror.org/04gsnvb07,2
+Tianjin Institute of Pharmaceutical Research,Tianjin Institute of Pharmaceutical Research (China),1,1,Tianjin Institute of Pharmaceutical Research,1,1,https://ror.org/01g9y2x13,2
+Tofwerk,Tofwerk (Switzerland),1,1,Tofwerk,1,1,https://ror.org/01wpzjj95,2
+Topigs Norsvin,Topigs Norsvin (Netherlands),1,1,Topigs Norsvin,1,1,https://ror.org/02n5mme38,2
+Toshiba Digital Solutions Corporation,Toshiba Digital Solutions Corporation (Japan),1,1,Toshiba Digital Solutions,1,1,https://ror.org/014ex0552,2
+ToxStrategies LLC,ToxStrategies LLC (United States),1,1,ToxStrategies LLC,1,1,https://ror.org/02cfpj844,2
+Aviagen,Aviagen (United Kingdom),1,1,Aviagen,1,1,https://ror.org/05xb57658,2
+Axxam,Axxam (Italy),1,1,Axxam,1,1,https://ror.org/019xk8h36,2
+Behavioral Diagnostics,Behavioral Diagnostics (United States),1,1,Behavioral Diagnostics,1,1,https://ror.org/03bwk1778,2
+Sysnav,Sysnav (France),1,1,Sysnav,1,1,https://ror.org/02191ha15,2
+Tecnologie Avanzate,Tecnologie Avanzate (Italy),1,1,Tecnologie Avanzate,1,1,https://ror.org/04kevy945,2
+Teral Inc.,Teral Inc. (Japan),1,1,Teral,1,1,https://ror.org/02j6x2g22,2
+Tetracore,Tetracore (United States),1,1,Tetracore,1,1,https://ror.org/05bwzbr45,2
+The Nisshin OilliO Group,The Nisshin OilliO Group (Japan),1,1,Nisshin Oillio Group,1,1,https://ror.org/010k79j48,2
+Green Cross,Green Cross (South Korea),1,1,Green Cross,1,1,https://ror.org/00qcpjx94 | https://ror.org/01k0xxh86,2
+Green Has Italia,Green Has Italia (Italy),1,1,Green Has Italia,1,1,https://ror.org/00ww7te53,2
+"Guizhou Power Grid Co., Ltd.","Guizhou Power Grid Co., Ltd. (China)",1,1,Guizhou Power Grid,1,1,https://ror.org/04n5vvh78,2
+Gunze,Gunze (Japan),1,1,Gunze,1,1,https://ror.org/033yxp207,2
+Hammersmith Medicines Research,Hammersmith Medicines Research,1,1,Hammersmith Medicines Research,1,1,https://ror.org/00hj12c83,2
+"Hangzhou Valgen Medtech Co., Ltd.","Hangzhou Valgen Medtech Co., Ltd. (China)",1,1,Hangzhou Valgen Medtech,1,1,https://ror.org/03h6h4z07,2
+Ausvet,Ausvet (Australia),1,1,Ausvet,1,1,https://ror.org/05fp35w93,2
+Avantea,Avantea,1,1,Avantea,1,1,https://ror.org/0340d8j26,2
+Morishita Jintan,Morishita Jintan (Japan),1,1,Morishita Jintan,1,1,https://ror.org/044tp0a91,2
+Motac Neuroscience,Motac Neuroscience (United Kingdom),1,1,Motac Neuroscience,1,1,https://ror.org/04pc38187,2
+Mycovia Pharmaceuticals,Mycovia Pharmaceuticals (United States),1,1,Mycovia Pharmaceuticals,1,1,https://ror.org/04j9kzt69,2
+"NTT DOCOMO, Inc.","NTT DOCOMO, Inc. (Japan)",1,1,NTT DOCOMO,1,1,https://ror.org/03n2yfa15,2
+NanoImaging Services,NanoImaging Services,1,1,NanoImaging Services,1,1,https://ror.org/00s6c1066,2
+Natural Remedies,Natural Remedies (India),1,1,Natural Remedies,1,1,https://ror.org/00nanf268,2
+NeuroGEARS,NeuroGEARS (United Kingdom),1,1,NeuroGEARS,1,1,https://ror.org/00bdw9n86,2
+NeuroProof,NeuroProof (Germany),1,1,NeuroProof,1,1,https://ror.org/03r32j025,2
+Nucro Technics,Nucro Technics,1,1,Nucro Technics,1,1,https://ror.org/03yxrd274,2
+Nutrition Sciences,Nutrition Sciences (Belgium),1,1,Nutrition Sciences,1,1,https://ror.org/03yfpyd14,2
+Ella-Cs,Ella-Cs (Czechia),1,1,Ella-Cs,1,1,https://ror.org/03v5b4741,2
+Enamine,Enamine (Ukraine),1,1,Enamine,1,1,https://ror.org/02t6zky14,2
+"Epi Biotech Co., Ltd.","Epi Biotech Co., Ltd. (South Korea)",1,1,Epi Biotech,1,1,https://ror.org/02gqdm821,2
+Ericsson,Ericsson (Croatia),1,1,Ericsson,1,1,https://ror.org/04bsh3r03,2
+Esaote,Esaote (Italy),1,1,Esaote,1,1,https://ror.org/02fwpc710 | https://ror.org/02vmgn461,2
+"Momoya Co., Ltd.","Momoya Co., Ltd. (Japan)",1,1,momoya,1,1,https://ror.org/04ajrha20,2
+Diageo,Diageo (Ireland),1,1,Diageo,1,1,https://ror.org/03d6z8b09 | https://ror.org/05m15kh47,2
+Diamond V,Diamond V (United States),1,1,Diamond V,1,1,https://ror.org/019mv8a21,2
+Digital Science,Digital Science (United States),1,1,Digital Science,1,1,https://ror.org/020h4b682,2
+DiscoveRx,DiscoveRx (United States),1,1,DiscoveRx,1,1,https://ror.org/01jtghg16,2
+Dominion Diagnostics,Dominion Diagnostics (United States),1,1,Dominion Diagnostics,1,1,https://ror.org/059xf0t91,2
+Dong-A ST,Dong-A ST (South Korea),1,1,Dong-A ST,1,1,https://ror.org/00mfpj979,2
+DormaTarg,DormaTarg (United States),1,1,DormaTarg,1,1,https://ror.org/01txw1935,2
+Dovetail Genomics,Dovetail Genomics (United States),1,1,Dovetail Genomics,1,1,https://ror.org/049wrg704,2
+Novelda,Novelda (Norway),1,1,Novelda,1,1,https://ror.org/02730rb40,2
+Novita Healthcare,Novita Healthcare (Australia),1,1,Avexa,1,1,https://ror.org/00fgz4k79,2
+DMG,DMG (Germany),1,1,DMG,1,1,https://ror.org/05916vc09,2
+DNV,DNV (Norway),1,1,DNV,1,1,https://ror.org/03nydrc16 | https://ror.org/04c235406,2
+Dairygold Co-Operative Society,Dairygold Co-Operative Society (Ireland),1,1,Dairygold Co-Operative Society,1,1,https://ror.org/03tap5z28,2
+Daiwa Pharmaceutical Co.,Daiwa Pharmaceutical Co. (Japan),1,1,Daiwa Pharmaceutical Co.,1,1,https://ror.org/02ge6fe64,2
+Demuris,Demuris (United Kingdom),1,1,Demuris,1,1,https://ror.org/009mt7c73,2
+Dermatologikum Hamburg,Dermatologikum Hamburg,1,1,Dermatologikum Hamburg,1,1,https://ror.org/04whsde46,2
+Meito Sangyo,Meito Sangyo (Japan),1,1,Meito Sangyo,1,1,https://ror.org/00e27px16,2
+Meso Scale Discovery,Meso Scale Discovery (United States),1,1,Meso Scale Discovery,1,1,https://ror.org/05jgy0m16,2
+Mesoestetic Pharma,Mesoestetic Pharma (Spain),1,1,Mesoestetic Pharma,1,1,https://ror.org/047z1nr02,2
+Microsonics,"Microsonics (39 rue des Granges Galand, 37550 Saint-Avertin - France)",1,1,Microsonics,1,1,,2
+MilliporeSigma,MilliporeSigma (United States),1,1,MilliporeSigma,1,1,https://ror.org/04cyww122,2
+Minophagen Pharmaceutical,Minophagen Pharmaceutical (Japan),1,1,Minophagen Pharmaceutical,1,1,https://ror.org/0092gmc55,2
+Mitsubishi Space Software,Mitsubishi Space Software (Japan),1,1,Mitsubishi Space Software,1,1,https://ror.org/04t23sv93,2
+Mizuno Corporation,Mizuno Corporation (Japan),1,1,Mizuno,1,1,https://ror.org/02xp4d141,2
+Connecting Health Innovations,Connecting Health Innovations (United States),1,1,Connecting Health Innovations,1,1,https://ror.org/05g9y6w44,2
+ConsulTech GmbH,ConsulTech GmbH (Germany),1,1,Consultech,1,1,https://ror.org/035k5ve33,2
+Cook Research,Cook Research (United States),1,1,Cook Research,1,1,https://ror.org/033tvvz33,2
+Credentis,Credentis (Switzerland),1,1,Credentis,1,1,https://ror.org/05qkht728,2
+CrystalGenomics,CrystalGenomics (South Korea),1,1,CrystalGenomics,1,1,https://ror.org/05gk7hr65,2
+Fibralign,Fibralign (United States),1,1,Fibralign,1,1,https://ror.org/01z8avt53,2
+Fios Genomics,Fios Genomics (United Kingdom),1,1,Fios Genomics,1,1,https://ror.org/046z4vn34,2
+First Automotive Works,First Automotive Works (China),1,1,China FAW Group,1,1,https://ror.org/0353t4m91,2
+Olea Medical,Olea Medical (France),1,1,Olea Medical,1,1,https://ror.org/03w43f812,2
+Olink Bioscience,Olink Bioscience (Sweden),1,1,Olink Bioscience,1,1,https://ror.org/0240jmg04,2
+OncoTab,OncoTab (United States),1,1,OncoTab,1,1,https://ror.org/02bf51786,2
+Oticon Medical,Oticon Medical (Sweden),1,1,Oticon Medical,1,1,https://ror.org/03c5ds320 | https://ror.org/05axykz72,2
+Collaborative Drug Discovery,Collaborative Drug Discovery (United States),1,1,Collaborative Drug Discovery,1,1,https://ror.org/04b4sq284,2
+Computer Modelling Group,Computer Modelling Group (Canada),1,1,Computer Modelling Group,1,1,https://ror.org/03fjpw289,2
+Concept Life Sciences,Concept Life Sciences (United Kingdom),1,1,Concept Life Sciences,1,1,https://ror.org/03zm7w502,2
+ConfometRx,ConfometRx (United States),1,1,ConfometRx,1,1,https://ror.org/042bat638,2
+"Nihon Trim Co., Ltd.","Nihon Trim Co., Ltd. (Japan)",1,1,Nihon Trim,1,1,https://ror.org/02wt8vg81,2
+"Nitto Kohki Co., Ltd.","Nitto Kohki Co., Ltd. (Japan)",1,1,NITTO KOHKI,1,1,https://ror.org/0559y8n71,2
+Nivalis Therapeutics,Nivalis Therapeutics (United States),1,1,N30 Pharmaceuticals,1,1,https://ror.org/0042p7m09,2
+O&O Alpan,O&O Alpan (United States),1,1,O&O Alpan,1,1,https://ror.org/03rxcr397,2
+"OMRON Healthcare Co., Ltd.","OMRON Healthcare Co., Ltd. (Japan)",1,1,Omron Healthcare,1,1,https://ror.org/05jy5pk94,2
+ObeTherapy Biotechnology,ObeTherapy Biotechnology (France),1,1,ObeTherapy Biotechnology,1,1,https://ror.org/05mn8kz17,2
+Observational & Pragmatic Research Institute,Observational & Pragmatic Research Institute,1,1,Observational & Pragmatic Research Institute,1,1,https://ror.org/02gq3ch54,2
+Oil and Natural Gas Corporation,Oil and Natural Gas Corporation (India),1,1,ONGC Energy Centre,1,1,https://ror.org/01j8exy17,2
+Pharming Group,Pharming Group (Netherlands),1,1,Pharming Group,1,1,https://ror.org/0233s3730,2
+Phrixus Pharmaceuticals,Phrixus Pharmaceuticals (United States),1,1,Phrixus Pharmaceuticals,1,1,https://ror.org/005nrbr06,2
+Pigeon,Pigeon (Japan),1,1,Pigeon,1,1,https://ror.org/014pnrs95,2
+Poietis,Poietis (France),1,1,Poietis,1,1,https://ror.org/03xrww068,2
+Policy Analysis,Policy Analysis (United States),1,1,Policy Analysis,1,1,https://ror.org/02jxrxr40,2
+Postnova Analytics,Postnova Analytics (United States),1,1,Postnova Analytics,1,1,https://ror.org/05vs3ac92,2
+Pozitron-Diagnosztika Kft,Pozitron-Diagnosztika Kft,1,1,Pozitron-Diagnosztika Kft,1,1,https://ror.org/00m3bfx83,2
+PreSens Precision Sensing,PreSens Precision Sensing (Germany),1,1,PreSens Precision Sensing,1,1,https://ror.org/018qv1e85,2
+PatientsLikeMe,PatientsLikeMe (United States),1,1,PatientsLikeMe,1,1,https://ror.org/05hsp8041,2
+Pelago Bioscience,Pelago Bioscience (Sweden),1,1,Pelago Bioscience,1,1,https://ror.org/03grydy67,2
+Pentracor,Pentracor (Germany),1,1,Pentracor,1,1,https://ror.org/05b58s093,2
+Peptidream,Peptidream (Japan),1,1,Peptidream,1,1,https://ror.org/0520j5d52,2
+Perimed,Perimed (Sweden),1,1,Perimed,1,1,https://ror.org/00be47m52,2
+Pharmaron,Pharmaron (China),1,1,Pharmaron,1,1,https://ror.org/012qm0r35 | https://ror.org/01fn7y155,2
+Pharmathen,Pharmathen (Greece),1,1,Pharmathen,1,1,https://ror.org/03h3wjd71,2
+Pharmicell,Pharmicell (South Korea),1,1,Pharmicell,1,1,https://ror.org/02j0mrt81,2
+Cumberland Pharmaceuticals,Cumberland Pharmaceuticals (United States),1,1,Cumberland Pharmaceuticals,1,1,https://ror.org/04raazs21,2
+Curl Bio,Curl Bio (United States),1,1,CurlBio,1,1, | https://ror.org/03p8mx045,2
+Cytori Therapeutics,Cytori Therapeutics (United States),1,1,Cytori Therapeutics,1,1,https://ror.org/05tcvzc03,2
+Cytovac,Cytovac (Denmark),1,1,Cytovac,1,1,https://ror.org/0577zeb92,2
+OvaScience,OvaScience (United States),1,1,OvaScience,1,1,https://ror.org/03drnns50,2
+PT Bio Farma,PT Bio Farma (Indonesia),1,1,PT Bio Farma,1,1,https://ror.org/04q421571,2
+Partron,Partron (South Korea),1,1,Partron,1,1,https://ror.org/03ej4ab68,2
+PathSensors,PathSensors (United States),1,1,PathSensors,1,1,https://ror.org/026z1cz75,2
+Modulim,Modulim (United States),1,1,Modulim,1,1,https://ror.org/01zd81893,2
+Dynamis Pharmaceuticals,Dynamis Pharmaceuticals (United States),1,1,Dynamis Pharmaceuticals,1,1,https://ror.org/010h0ab29,2
+ECBio,ECBio (Portugal),1,1,ECBio,1,1,https://ror.org/000jqak13,2
+East Japan Railway,East Japan Railway (Japan),1,1,East Japan Railway,1,1,https://ror.org/00mh5ga26,2
+Eastman Chemical Company,Eastman Chemical Company (United States),1,1,Eastman Chemical Company,1,1,https://ror.org/053ng1p06,2
+Ecovative Design,Ecovative Design (United States),1,1,Ecovative Design,1,1,https://ror.org/05cw2ys85,2
+Educell,Educell,1,1,Educell,1,1,https://ror.org/03yajhg79,2
+Cultech,Cultech (United Kingdom),1,1,Cultech,1,1,https://ror.org/00555bk04,2
+Medical Prognosis Institute,Medical Prognosis Institute (Denmark),1,1,Medical Prognosis Institute,1,1,https://ror.org/05582qg24,2
+Medicon Pharmaceuticals,Medicon Pharmaceuticals (United States),1,1,Medicon Pharmaceuticals,1,1,https://ror.org/01e4j9x81,2
+"Medifast, Inc.","Medifast, Inc. (United States)",1,1,Medifast,1,1,https://ror.org/03680f261,2
+Medipost,Medipost (South Korea),1,1,Medipost,1,1,https://ror.org/03vnxht79,2
+Mediprobe Research,Mediprobe Research (Canada),1,1,Mediprobe Research,1,1,https://ror.org/02x3bf117,2
+Medistem,Medistem (Panama),1,1,Medistem,1,1,https://ror.org/03andxb27,2
+Evear Extraction,Evear Extraction,1,1,Evear Extraction,1,1,,2
+Ewos Innovation,Ewos Innovation (Norway),1,1,Ewos Innovation,1,1,https://ror.org/03mj2tv58,2
+Qiaqia Food,Qiaqia Food (China),1,1,Qiaqia Food,1,1,https://ror.org/048xmw175,2
+Gene Solutions,Gene Solutions (Vietnam),1,1,Gene Solutions,1,1,https://ror.org/02d22pe28,2
+Lunit,Lunit (South Korea),1,1,Lunit,1,1,https://ror.org/02kf5zf45,2
+MBF Bioscience,MBF Bioscience (United States),1,1,MBF Bioscience,1,1,https://ror.org/02zynam48,2
+MGI,MGI,1,1,MGI,1,1,https://ror.org/02yrqby68,2
+Mapp Biopharmaceutical,Mapp Biopharmaceutical (United States),1,1,Mapp Biopharmaceutical,1,1,https://ror.org/01e47qp55,2
+Marigot,Marigot (Ireland),1,1,Marigot,1,1,https://ror.org/05kmpn815,2
+"Maruzen Pharmaceuticals Co., Ltd.","Maruzen Pharmaceuticals Co., Ltd. (Japan)",1,1,Maruzen Pharmaceuticals,1,1,https://ror.org/012cmnj62,2
+Circulatory Technology,Circulatory Technology (United States),1,1,Circulatory Technology,1,1,https://ror.org/04s4z3495,2
+Cirrus Logic,Cirrus Logic (United States),1,1,Cirrus Logic,1,1,https://ror.org/05t96az61,2
+Cisbio,Cisbio (France),1,1,Cisbio,1,1,https://ror.org/04bfjpv87,2
+Cleveland BioLabs,Cleveland BioLabs (United States),1,1,Cleveland BioLabs,1,1,https://ror.org/02bxsr265,2
+Clinical Microbiomics,Clinical Microbiomics (Denmark),1,1,Clinical Microbiomics,1,1,https://ror.org/00g934978,2
+Cobb-Vantress,Cobb-Vantress (United States),1,1,Cobb Vantress,1,1, | https://ror.org/00vaecb94,2
+Codon,Codon (Germany),1,1,CO.DON,1,1, | https://ror.org/059030y69,2
+Puratos,Puratos (Belgium),1,1,Puratos,1,1,https://ror.org/019gvtj90,2
+Preditox,PrediTox (31100 Toulouse - France),1,1,Preditox,1,1,,2
+Proderm,Proderm (Germany),1,1,Proderm,1,1,https://ror.org/011z6ge83,2
+Profil Institute for Clinical Research,Profil Institute for Clinical Research,1,1,Profil Institute for Clinical Research,1,1,https://ror.org/03f2dkv17,2
+Prognosys Biosciences,Prognosys Biosciences (United States),1,1,Prognosys Biosciences,1,1,https://ror.org/02y2p9e58,2
+China Telecom,China Telecom (China) | China Telecom,2,1,China Telecom,1,1,https://ror.org/03jgnzt20 | https://ror.org/05p67dv18,2
+"China Tobacco Hunan Industrial Co., Ltd.","China Tobacco Hunan Industrial Co., Ltd. (China)",1,1,China Tobacco Hunan Industrial,1,1,https://ror.org/037m25169,2
+Chitose Laboratory Corp.,Chitose Laboratory Corp. (Japan),1,1,Chitose Laboratory,1,1,https://ror.org/016zba674,2
+Circe Biotechnologie GmbH,Circe Biotechnologie GmbH,1,1,Circe Biotechnologie,1,1,https://ror.org/0392s2x98,2
+Central Research Institute of Building and Construction,Central Research Institute of Building and Construction (China),1,1,Central Research Institute of Building and Construction,1,1,https://ror.org/01crbbm32,2
+Cereal Partners Worldwide,Cereal Partners Worldwide (Switzerland),1,1,Cereal Partners Worldwide,1,1,https://ror.org/04d8ew893,2
+Cerexa,Cerexa (United States),1,1,Cerexa,1,1,https://ror.org/057xv8209,2
+Repha,Repha (Germany),1,1,Repha,1,1,https://ror.org/0130ebz28,2
+Reply,Reply (Italy),1,1,Reply,1,1,https://ror.org/03ma9mt41,2
+Research Corporation Technologies,Research Corporation Technologies (United States),1,1,Research Corporation Technologies,1,1,https://ror.org/03cac6636,2
+Resonance,Resonance (United States),1,1,Resonance,1,1,https://ror.org/044ze3t60,2
+ReveraGen BioPharma,ReveraGen BioPharma (United States),1,1,ReveraGen BioPharma,1,1,https://ror.org/0315xr544,2
+"Calpis Co., Ltd.","Calpis Co., Ltd. (Japan)",1,1,Calpis,1,1,https://ror.org/00a9d5922,2
+CapSenze,CapSenze (Sweden),1,1,CapSenze,1,1,https://ror.org/01qznp021,2
+Cascade Biosystems,Cascade Biosystems (United States),1,1,Cascade Biosystems,1,1,https://ror.org/00bwzfm31,2
+Cell Biotech,Cell Biotech (South Korea),1,1,Cell Biotech,1,1,https://ror.org/01dpe0a21,2
+Cell Preservation Services,Cell Preservation Services (United States),1,1,CPSI Biotech,1,1,https://ror.org/03p5x8053,2
+Cell and Tissue Systems,Cell and Tissue Systems (United States),1,1,Cell and Tissue Systems,1,1,https://ror.org/04rxn4y96,2
+Celon Pharma,Celon Pharma (Poland),1,1,Celon Pharma,1,1,https://ror.org/00y35qw13,2
+Celsense,Celsense (United States),1,1,Celsense,1,1,https://ror.org/01pghxv94,2
+Quorumetrix Studio,Quorumetrix Studio,1,1,Quorumetrix Studio,1,1,,2
+RISC Software,RISC Software (Austria),1,1,RISC Software,1,1,https://ror.org/0533vxh11,2
+Ramboll,Ramboll (Denmark),1,1,Ramboll,1,1,https://ror.org/00w3adw05 | https://ror.org/01ftjhs10,2
+Rancho BioSciences,Rancho BioSciences (United States),1,1,Rancho BioSciences,1,1,https://ror.org/0114vcr39,2
+ReacTech,ReacTech (United States),1,1,ReacTech,1,1,https://ror.org/00yp48s31,2
+"Relmada Therapeutics, Inc.","Relmada Therapeutics, Inc. (United States)",1,1,Relmada Therapeutics,1,1,https://ror.org/024ryxb59,2
+CPS Research,CPS Research,1,1,CPS Research,1,1,https://ror.org/03hmdtw84,2
+CROSS Research SA,CROSS Research SA (Switzerland),1,1,CROSS Research,1,1,https://ror.org/03nqjwm69,2
+Exai Bio,Exai Bio (United States),1,1,exai bio,1,1,https://ror.org/01cnmjw44,2
+Ezaki Glico,Ezaki Glico (Japan),1,1,Ezaki Glico,1,1,https://ror.org/03ntya366,2
+Farmaceutici Damor,Farmaceutici Damor (Italy),1,1,Farmaceutici Damor,1,1,https://ror.org/04cd7aa36,2
+Fauji Fertilizer,Fauji Fertilizer (Pakistan),1,1,Fauji Fertilizer,1,1,https://ror.org/01tqtaq02,2
+Federated Co-operatives,Federated Co-operatives (Canada),1,1,Federated Co-operatives,1,1,https://ror.org/03x725c05,2
+Qima Life Sciences,Qima Life Sciences,1,1,Qima Life Sciences,1,1,,2
+Quantia Consulting,Quantia Consulting (Italy),1,1,Quantia Consulting,1,1,https://ror.org/03ypz6a83,2
+Quantify Research,Quantify Research (Sweden),1,1,Quantify Research,1,1,https://ror.org/05nqb8479,2
+Lati Industria Termoplastici,Lati Industria Termoplastici (Italy),1,1,Lati Industria Termoplastici,1,1,https://ror.org/049twep74,2
+Leucid Bio,Leucid Bio (United Kingdom),1,1,Leucid Bio,1,1,https://ror.org/045pe3119,2
+Lipella Pharmaceuticals,Lipella Pharmaceuticals (United States),1,1,Lipella Pharmaceuticals,1,1,https://ror.org/03j6e9476,2
+Lipigon Pharmaceuticals,Lipigon Pharmaceuticals (Sweden),1,1,Lipigon Pharmaceuticals,1,1,https://ror.org/02q3gyw25,2
+Lipocine,Lipocine (United States),1,1,Lipocine,1,1,https://ror.org/03hh80g63,2
+Liquid Biosciences,Liquid Biosciences (United States),1,1,Liquid Biosciences,1,1,https://ror.org/03ev6dz76,2
+Ludger,Ludger (United Kingdom),1,1,Ludger,1,1,https://ror.org/05bm86k51,2
+Fosun Pharma,Fosun Pharma (China),1,1,Fosun Pharma,1,1,https://ror.org/01kk11s67,2
+Biotherapy Services Limited,Biotherapy Services Limited (United Kingdom),1,1,Biotherapy Services,1,1,https://ror.org/051cgjr52,2
+Bourbon Corporation,Bourbon Corporation (Japan),1,1,bourbon,1,1,https://ror.org/03yewvc55,2
+GlaxoSmithKline Research & Development Limited,GlaxoSmithKline Research & Development Limited (United Kingdom),1,1,GlaxoSmithKline Research and Development,1,1,https://ror.org/05mayyh83,2
+Global VetPathology,Global VetPathology,1,1,Global Vet Pathology,1,1, | https://ror.org/03r790h08,2
+Glucox Biotech,Glucox Biotech (Sweden),1,1,Glucox Biotech,1,1,https://ror.org/01w1ayy11,2
+Glycodisplay,Glycodisplay,1,1,GlycoDisplay,1,1,https://ror.org/038x91r09,2
+LIMR Chemical Genomics Center,LIMR Chemical Genomics Center,1,1,LIMR Chemical Genomics Center,1,1,https://ror.org/00939wg75,2
+Labvantage - Biomax GmbH,Labvantage - Biomax GmbH (Germany),1,1,Labvantage - Biomax GmbH,1,1,https://ror.org/04ed9da67,2
+SARomics Biostructures,SARomics Biostructures (Sweden),1,1,SARomics Biostructures,1,1,https://ror.org/00md1r011,2
+SGS Institut Fresenius,SGS Institut Fresenius (Germany),1,1,SGS Institut Fresenius,1,1,https://ror.org/03bmdtg34,2
+SI-Bone,SI-Bone (United States),1,1,SI-Bone,1,1,https://ror.org/00zm1zp35,2
+STgenetics,STgenetics (United States),1,1,Sexing Technologies,1,1,https://ror.org/05h4bm507,2
+Bionap Srl,Bionap Srl (Italy),1,1,Bionap,1,1,https://ror.org/02fh97n20,2
+Bioqual,Bioqual,1,1,Bioqual,1,1,https://ror.org/01na5rp93,2
+Bioquell,Bioquell (United Kingdom),1,1,Bioquell,1,1,https://ror.org/043m06r15,2
+Bioseutica,Bioseutica (Netherlands),1,1,Bioseutica,1,1,https://ror.org/02e58j402,2
+Rho,Rho (United States),1,1,Rho,1,1,https://ror.org/049ba1e57,2
+Riasearch,Riasearch (Portugal),1,1,Riasearch,1,1,https://ror.org/01gm4bw78,2
+RiboMed Biotechnologies,RiboMed Biotechnologies (United States),1,1,RiboMed Biotechnologies,1,1,https://ror.org/030n06868,2
+Ricardo,Ricardo (United Kingdom),1,1,Ricardo,1,1,https://ror.org/05q07rr84,2
+Ricerca sul Sistema Energetico,Ricerca sul Sistema Energetico (Italy),1,1,Ricerca sul Sistema Energetico,1,1,https://ror.org/03n6cf849,2
+Richmond Pharmacology Limited,Richmond Pharmacology Limited (United Kingdom),1,1,Richmond Pharmacology,1,1,https://ror.org/00c1ht118,2
+RxFunction,RxFunction (United States),1,1,RxFunction,1,1,https://ror.org/05nv8db86,2
+"SAN-EI Sucrochemical Co., Ltd.","SAN-EI Sucrochemical Co., Ltd. (Japan)",1,1,San-ei Sucrochemical,1,1,https://ror.org/04j56zf52,2
+"Shenyang Sinochem Agrochemicals R&D Co., Ltd.","Shenyang Sinochem Agrochemicals R&D Co., Ltd. (China)",1,1,"Shenyang Sinochem Agrochemicals R&D Co., Ltd.",1,1,https://ror.org/042t2dj58,2
+Shimadzu Techno-Research,Shimadzu Techno-Research (Japan),1,1,Shimadzu Techno Research,1,1, | https://ror.org/0283mdy12,2
+"Showa Denko Materials Co., Ltd.","Showa Denko Materials Co., Ltd. (Japan)",1,1,"Showa Denko Materials Co., Ltd.",1,1,https://ror.org/01vgenm18,2
+Siga Technologies,Siga Technologies (United States),1,1,Siga Technologies,1,1,https://ror.org/05q9t1y70,2
+Johnson & Johnson Vision Care,Johnson & Johnson Vision Care (United States),1,1,Johnson & Johnson Vision Care,1,1,https://ror.org/05snhe788,2
+Johnson Matthey,Johnson Matthey (United Kingdom),1,1,Johnson Matthey,1,1,https://ror.org/00wbcgc67 | https://ror.org/01411sx56,2
+K3Y Ltd,K3Y Ltd (Bulgaria),1,1,K3Y,1,1,https://ror.org/02y5h1w10,2
+KMT Hepatech,KMT Hepatech (Canada),1,1,KMT Hepatech,1,1,https://ror.org/0052kfx70,2
+Sangi,Sangi (Japan),1,1,Sangi,1,1,https://ror.org/020wsgn47,2
+Saudi Aramco,Saudi Aramco (Saudi Arabia),1,1,Saudi Aramco,1,1,https://ror.org/035n7q728 | https://ror.org/03ypap427,2
+SciGenom Labs,SciGenom Labs (India),1,1,SciGenom Labs,1,1,https://ror.org/04mm8xb27,2
+SciTech Strategies,SciTech Strategies (United States),1,1,SciTech Strategies,1,1,https://ror.org/03ta32r20,2
+Sensocure,Sensocure (Norway),1,1,Sensocure,1,1,https://ror.org/01f3n2767,2
+Sentimetrix,Sentimetrix (United States),1,1,Sentimetrix,1,1,https://ror.org/00yfk0297,2
+SeqOmics Biotechnology,SeqOmics Biotechnology (Hungary),1,1,SeqOmics Biotechnology,1,1,https://ror.org/00j3qdn40,2
+Shal Technologies,Shal Technologies (United States),1,1,Shal Technologies,1,1,https://ror.org/02rv94a40,2
+Bühler,Bühler (Switzerland),1,1,Bühler,1,1,https://ror.org/01vvnn702,2
+C2N Diagnostics,C2N Diagnostics (United States),1,1,C2N Diagnostics,1,1,https://ror.org/00ymmrt60,2
+CEVA Phylaxia,Ceva-Phylaxia (Hungary),1,1,CEVA Phylaxia,1,1,,2
+CMIC Pharma Science,CMIC Pharma Science (Japan),1,1,CMIC Pharma Science,1,1,https://ror.org/003hhee23,2
+Sakata SEED Corporation,Sakata SEED Corporation (Japan),1,1,Sakata Seed,1,1,https://ror.org/00s61j119,2
+Salzburg Research Forschungsgesellschaft mbH,Salzburg Research Forschungsgesellschaft mbH (Austria),1,1,Salzburg Research Forschungsgesellschaft mbH,1,1,https://ror.org/05rmjys46,2
+Samsung Medison,Samsung Medison (South Korea),1,1,Samsung Medison,1,1,https://ror.org/05k6h9r09,2
+Samsung SDS,Samsung SDS (South Korea),1,1,Samsung SDS,1,1,https://ror.org/0476bn305,2
+Fuji Oil,Fuji Oil (Japan),1,1,Fuji Oil,1,1,https://ror.org/05av30w60,2
+"Fujicco Co., Ltd.","Fujicco Co., Ltd. (Japan)",1,1,Fujicco,1,1,https://ror.org/04g0bs696,2
+GPI SpA,GPI SpA (Italy),1,1,GPI,1,1,https://ror.org/05s2nwq29,2
+Gad Consulting Services,Gad Consulting Services (United States),1,1,Gad Consulting Services,1,1,https://ror.org/00cwr8424,2
+Ganeden Biotech,Ganeden Biotech (United States),1,1,Ganeden Biotech,1,1,https://ror.org/05de34168,2
+"Brooks Sports, Inc.","Brooks Sports, Inc. (United States)",1,1,"Brooks Sports, Inc.",1,1,https://ror.org/05fw9zk80,2
+Burning Rock Biotech,Burning Rock Biotech (China),1,1,Burning Rock Biotech,1,1,https://ror.org/01bdtz792,2
+Büchi Labortechnik,Büchi Labortechnik,1,1,Büchi Labortechnik,1,1,https://ror.org/03b7qtd49,2
+Biobot Analytics,Biobot Analytics (United States),1,1,Biobot Analytics,1,1,https://ror.org/000fvcq66,2
+Bioglobe,Bioglobe (Germany),1,1,Bioglobe,1,1,https://ror.org/01x33g729,2
+Biognos,Biognos (Sweden),1,1,Biognos,1,1,https://ror.org/02pap8190,2
+State Grid Henan Electric Power Company,State Grid Henan Electric Power Company (China),1,1,State Grid Henan Electric Power,1,1,https://ror.org/04sf3y026,2
+State Grid Jiangsu Electric Power,State Grid Jiangsu Electric Power (China),1,1,State Grid Jiangsu Electric Power,1,1,https://ror.org/056wxrm96,2
+State Grid Sichuan Electric Power Corporation,State Grid Sichuan Electric Power Corporation (China),1,1,State Grid Sichuan Electric Power,1,1,https://ror.org/059k2yd77,2
+StelaGenomics,StelaGenomics (United States),1,1,StelaGenomics,1,1,https://ror.org/00v119x08,2
+Stemmatters,Stemmatters (Portugal),1,1,Stemmatters,1,1,https://ror.org/0392txn84,2
+BillionToOne,BillionToOne (United States),1,1,BillionToOne,1,1,https://ror.org/05nfch282,2
+BioAtlantis,BioAtlantis (Ireland),1,1,BioAtlantis,1,1,https://ror.org/03mr4tp73,2
+BioAxone BioSciences,BioAxone BioSciences (United States),1,1,BioAxone BioSciences,1,1,https://ror.org/05wtrjf23,2
+BioBlast Pharma,BioBlast Pharma (Israel),1,1,BioBlast Pharma,1,1,https://ror.org/042p1vp06,2
+BioControl Jena,BioControl Jena (Germany),1,1,BioControl Jena,1,1,https://ror.org/00k9nmv77,2
+BioDetection Systems,BioDetection Systems (Netherlands),1,1,BioDetection Systems,1,1,https://ror.org/05396f476,2
+BioScientia,BioScientia (Poland),1,1,BioScientia,1,1,https://ror.org/00vtf4k85,2
+BioSolutions Halle,BioSolutions Halle (Germany),1,1,BioSolutions Halle,1,1,https://ror.org/04n6dab73,2
+Genus,Genus (United States),1,1,Genus,1,1,https://ror.org/03qvyw596,2
+Geron,Geron (United States),1,1,Geron,1,1,https://ror.org/026vpvt76,2
+Silab,Silab (France),1,1,Silab,1,1,https://ror.org/02x5h6n54,2
+Simulations Plus,Simulations Plus (United States),1,1,Simulations Plus,1,1,https://ror.org/02p0yhm49,2
+Sonova,Sonova (Switzerland),1,1,Sonova,1,1,https://ror.org/027rr8795 | https://ror.org/05k0hd440,2
+SpaceX,SpaceX (United States),1,1,SpaceX,1,1,https://ror.org/03x0jax93,2
+Beijing Chemical Industry Research Institute,Beijing Chemical Industry Research Institute (China),1,1,Beijing Chemical Industry Research Institute,1,1,https://ror.org/01nz7sp31,2
+"Berry Consultants, LLC","Berry Consultants, LLC (United States)",1,1,Berry Consultants,1,1,https://ror.org/054btrt70,2
+KOSÉ,KOSÉ (Japan),1,1,KOSÉ,1,1,https://ror.org/00jep9q10,2
+Klox Technologies,Klox Technologies (Canada),1,1,Klox Technologies,1,1,https://ror.org/018mtsg06,2
+Kompetenzzentrum Holz,Kompetenzzentrum Holz,1,1,Kompetenzzentrum Holz,1,1,https://ror.org/01gpw0445,2
+Kyocera,Kyocera (Japan),1,1,Kyocera,1,1,https://ror.org/025y1g718 | https://ror.org/05wdyxj97,2
+GeneXplain,GeneXplain (Germany),1,1,GeneXplain,1,1,https://ror.org/02qeyb550,2
+Genelux,Genelux (United States),1,1,Genelux,1,1,https://ror.org/055afwm56,2
+Genetrix,Genetrix (Spain),1,1,Genetrix,1,1,https://ror.org/02hq5p840,2
+Genomed,Genomed (Poland),1,1,Genomed,1,1,https://ror.org/04ja6xk17,2
+Iterion Therapeutics,Iterion Therapeutics (United States),1,1,Iterion Therapeutics,1,1,https://ror.org/03nrt0w36,2
+J-OIL Mills. Inc.,J-OIL Mills. Inc. (Japan),1,1,J-OIL MILLS,1,1,https://ror.org/02qxbps09,2
+Janus Biotherapeutics,Janus Biotherapeutics (United States),1,1,Janus Biotherapeutics,1,1,https://ror.org/02mmrmf21,2
+Japan BCG Laboratory,Japan BCG Laboratory,1,1,Japan BCG Laboratory,1,1,https://ror.org/02675s371,2
+Japan Bio Products,Japan Bio Products (Japan),1,1,Japan Bio Products,1,1,https://ror.org/03tv82d64,2
+Jellagen,Jellagen (United Kingdom),1,1,Jellagen,1,1,https://ror.org/00erz7p38,2
+Gradalis,Gradalis (United States),1,1,Gradalis,1,1,https://ror.org/00jv1ms45,2
+Graphenea,Graphenea (Spain),1,1,Graphenea,1,1,https://ror.org/03rj6e862,2
+Attana,Attana (Sweden),1,1,Attana,1,1,https://ror.org/02ca2n422,2
+IRBM Science Park,IRBM,1,1,IRBM Science Park,1,1,https://ror.org/03ndq5j60,2
+Ichor Medical Systems,Ichor Medical Systems (United States),1,1,Ichor Medical Systems,1,1,https://ror.org/03vgdd632,2
+Ilya Pharma,Ilya Pharma (Sweden),1,1,Ilya Pharma,1,1,https://ror.org/00dpzpk69,2
+Integrated DNA Technologies,Integrated DNA Technologies (United States),1,1,Integrated DNA Technologies,1,1,https://ror.org/009jvpf03,2
+Intravacc,Intravacc (Netherlands),1,1,Intravacc,1,1,https://ror.org/01mmx3p40,2
+Invenio Imaging,Invenio Imaging (United States),1,1,Invenio Imaging,1,1,https://ror.org/01prj3807,2
+Isto Biologics,Isto Biologics (United States),1,1,Arteriocyte,1,1,https://ror.org/043q2sq69,2
+Swedish Nuclear Fuel and Waste Management,Swedish Nuclear Fuel and Waste Management (Sweden),1,1,Swedish Nuclear Fuel and Waste Management,1,1,https://ror.org/00azwtc53,2
+SyMO-Chem,SyMO-Chem (Netherlands),1,1,SyMO-Chem,1,1,https://ror.org/03em0vf53,2
+SymBio Pharmaceuticals Limited,SymBio Pharmaceuticals Limited (Japan),1,1,SymBio Pharmaceuticals Limited,1,1,https://ror.org/02g42wq61,2
+SymbioPharm,SymbioPharm (Germany),1,1,SymbioPharm,1,1,https://ror.org/03d8m2k26,2
+Synaptic Research,Synaptic Research (United States),1,1,Synaptic Research,1,1,https://ror.org/03zxxbe81,2
+Syngene International,Syngene International (India),1,1,Syngene International,1,1,https://ror.org/04k99et05,2
+Asus,Asus (Taiwan),1,1,Asus,1,1,https://ror.org/00bxkz165,2
+Athira Pharma,Athira Pharma (United States),1,1,Athira Pharma,1,1,https://ror.org/01e1qb944,2
+"Stoke Therapeutics, Inc.","Stoke Therapeutics, Inc. (United States)",1,1,Stoke Therapeutics,1,1,https://ror.org/020bhbq26,2
+StratiCELL,StratiCELL (Belgium),1,1,StratiCELL,1,1,https://ror.org/0472xg466,2
+"Sumitomo Forestry Co., Ltd.","Sumitomo Forestry Co., Ltd. (Japan)",1,1,Sumitomo Forestry,1,1,https://ror.org/00gaw9n28,2
+Sunny BioDiscovery,Sunny BioDiscovery (United States),1,1,Sunny BioDiscovery,1,1,https://ror.org/04x5cyt12,2
+SupraPolix,SupraPolix (Netherlands),1,1,SupraPolix,1,1,https://ror.org/01cmxpj21,2
+Sur180 Therapeutics,Sur180 Therapeutics (United States),1,1,Sur180 Therapeutics,1,1,https://ror.org/038bmqx75,2
+Suzano,Suzano (Brazil),1,1,Suzano,1,1,https://ror.org/01rt6qg79,2
+"Suzhou Kintor Pharmaceuticals, Inc.","Suzhou Kintor Pharmaceuticals, Inc. (China)",1,1,Suzhou Kintor Pharmaceuticals,1,1,https://ror.org/017sgsf74,2
+Xemed,Xemed (United States),1,1,Xemed,1,1,https://ror.org/02mxbtp76,2
+Xenopat SL,Xenopat SL (Spain),1,1,Xenopat,1,1,https://ror.org/00rbwjz14,2
+Yandex,Yandex (Russia),1,1,Yandex,1,1,https://ror.org/04dbch786,2
+Yangtze River Pharmaceutical Group,Yangtze River Pharmaceutical Group (China),1,1,Yangtze River Pharmaceutical Group,1,1,https://ror.org/03n5f7689,2
+Zeteo Tech,Zeteo Tech (United States),1,1,Zeteo Tech,1,1,https://ror.org/01k1p7y49,2
+Zhe jiang Research Institute of Traditional Chinese Medicine,Zhe jiang Research Institute of Traditional Chinese Medicine (China),1,1,Zhejiang Research Institute of Traditional Chinese Medicine,1,1, | https://ror.org/02vnfe476,2
+Zinpro,Zinpro (United States),1,1,Zinpro,1,1,https://ror.org/03se72f21,2
+VSN International,VSN International (United Kingdom),1,1,VSN International,1,1,https://ror.org/00qxtrj15,2
+Adeka,Adeka (Japan),1,1,Adeka,1,1,https://ror.org/02e0cj066,2
+Advanced Cell Diagnostics,Advanced Cell Diagnostics (United States),1,1,Advanced Cell Diagnostics,1,1,https://ror.org/0555q8a52,2
+Advanced Engineering Services,Advanced Engineering Services (Japan),1,1,Advanced Engineering Services,1,1,https://ror.org/036999x25,2
+Advanced Enzyme Technologies Limited,Advanced Enzyme Technologies Limited (India),1,1,Advanced Enzyme Technologies,1,1,https://ror.org/04fkxmv96,2
+Advanced MRI Technologies,Advanced MRI Technologies (United States),1,1,Advanced MRI Technologies,1,1,https://ror.org/00w2xsv89,2
+Aecom,Aecom (United States),1,1,Aecom,1,1,https://ror.org/02gr2sm80,2
+Wandercraft,Wandercraft (France),1,1,Wandercraft,1,1,https://ror.org/0077bac94,2
+Winchester Technologies,Winchester Technologies (United States),1,1,Winchester Technologies,1,1,https://ror.org/04cd0dy46,2
+Huons,Huons (South Korea),1,1,Huons,1,1,https://ror.org/0514yze14,2
+Hybrigenics,Hybrigenics (France),1,1,Hybrigenics,1,1,https://ror.org/04nj1pt13,2
+IFlyTek,IFlyTek (China),1,1,IFlyTek,1,1,https://ror.org/009pwww24,2
+IGEA Clinical Biophysics,IGEA Clinical Biophysics (Italy),1,1,IGEA Clinical Biophysics,1,1,https://ror.org/01bws2668,2
+ARDEC Academy,ARDEC Academy,1,1,ARDEC Academy,1,1,https://ror.org/01zezwk04,2
+ASLAB Science,ASLAB Science,1,1,ASLAB Science,1,1,https://ror.org/02m86se66,2
+Actinobac Biomed,Actinobac Biomed (United States),1,1,Actinobac Biomed,1,1,https://ror.org/0135jsc12,2
+Acumen,Acumen (United States),1,1,Acumen LLC,1,1,https://ror.org/01c0hdt76,2
+"Infraredx, Inc.","Infraredx, Inc. (United States)",1,1,Infraredx,1,1,https://ror.org/03s377g11,2
+Ingredia,Ingredia (France),1,1,Ingredia,1,1,https://ror.org/03psazt82,2
+Innoprot,Innoprot (Spain),1,1,Innoprot,1,1,https://ror.org/01dz62b56,2
+Innovative BioTherapies,Innovative BioTherapies (United States),1,1,Innovative BioTherapies,1,1,https://ror.org/04f3tp286,2
+HistoGeneX,HistoGeneX (Belgium),1,1,HistoGeneX,1,1,https://ror.org/035xa5s96,2
+Horphag Research,Horphag Research (Switzerland),1,1,Horphag Research,1,1,https://ror.org/003n34405,2
+House Wellness Foods Corporation,House Wellness Foods Corporation (Japan),1,1,House Wellness Foods,1,1,https://ror.org/00bjet085,2
+Humanetics Corporation,Humanetics Corporation (United States),1,1,Humanetics Corporation,1,1,https://ror.org/002vxyf08,2
+Ariadne Diagnostics,Ariadne Diagnostics (United States),1,1,Ariadne Diagnostics,1,1,https://ror.org/04mzbw652,2
+Artron Bioresearch,Artron Bioresearch (Canada),1,1,Artron Bioresearch,1,1,https://ror.org/02jj9nh46,2
+Aerogen,Aerogen (Ireland),1,1,Aerogen,1,1,https://ror.org/019g1wb57,2
+Agrobiogen,Agrobiogen (Germany),1,1,Agrobiogen,1,1,https://ror.org/05tbrqg27,2
+Air Products,Air Products (United Kingdom),1,1,Air Products,1,1,https://ror.org/0132fct87 | https://ror.org/01ydrx675,2
+NonInvasive Technologies,NonInvasive Technologies (United States),1,1,NonInvasive Technologies,1,1,https://ror.org/02kxycv91,2
+NovaBay Pharmaceuticals,NovaBay Pharmaceuticals (United States),1,1,NovaBay Pharmaceuticals,1,1,https://ror.org/03kaj7n58,2
+Novaliq,Novaliq (Germany),1,1,Novaliq,1,1,https://ror.org/00ef78t34,2
+UES,UES (United States),1,1,UES,1,1,https://ror.org/05rpnj507,2
+Uninett,Uninett (Norway),1,1,Uninett,1,1,https://ror.org/03etn8e63,2
+Analyze & Realize,Analyze & Realize (Germany),1,1,Analyze & Realize,1,1,https://ror.org/008adck89,2
+Androfert,Androfert,1,1,ANDROFERT,1,1,https://ror.org/019g4tc51,2
+Anheuser-Busch InBev,Anheuser-Busch InBev (Belgium),1,1,Anheuser-Busch InBev,1,1,https://ror.org/023es3c27 | https://ror.org/035bjd142,2
+Antigen Discovery,Antigen Discovery (United States),1,1,Antigen Discovery,1,1,https://ror.org/025fs6666,2
+Apeptico,Apeptico (Austria),1,1,Apeptico,1,1,https://ror.org/04nnjw512,2
+Apogee Biotechnology,Apogee Biotechnology (United States),1,1,Apogee Biotechnology,1,1,https://ror.org/04rqx2b83,2
+Vitacress,Vitacress (United Kingdom),1,1,Vitacress,1,1,https://ror.org/01seqfb61,2
+advanceCOR,advanceCOR (Germany),1,1,advanceCOR,1,1,https://ror.org/05gg6a906,2
+"AIGENDRUG Co., Ltd.","AIGENDRUG Co., Ltd. (South Korea)",1,1,Aigendrug,1,1,https://ror.org/024hrkc58,2
+AB Agri,AB Agri,1,1,AB Agri,1,1,https://ror.org/036n9m383,2
+Trevigen,Trevigen,1,1,Trevigen,1,1,https://ror.org/01ghsr491,2
+TriNetX,TriNetX (United States),1,1,TriNetX,1,1,https://ror.org/05skpc353,2
+TropIQ Health Sciences,TropIQ Health Sciences,1,1,TropIQ Health Sciences,1,1,https://ror.org/050xscb48,2
+Trophogen,Trophogen (United States),1,1,Trophogen,1,1,https://ror.org/05vga3150,2
+Valneva,Valneva (Austria),1,1,Valneva,1,1,https://ror.org/039baqv34 | https://ror.org/03xk4a758,2
+Vascular Flow Technologies,Vascular Flow Technologies (United Kingdom),1,1,Vascular Flow Technologies,1,1,https://ror.org/04wnpe888,2
+"VaxForm, LLC","VaxForm, LLC (United States)",1,1,VaxForm,1,1,https://ror.org/0272xmm10,2
+Veroscience,Veroscience (United States),1,1,Veroscience,1,1,https://ror.org/0596vwe73,2
+Vioryl,Vioryl (Greece),1,1,Vioryl,1,1,https://ror.org/04vt6h473,2
+Viroclinics Biosciences,Viroclinics Biosciences (Netherlands),1,1,Viroclinics Biosciences,1,1,https://ror.org/00ddsq322,2
+Virtici,Virtici (United States),1,1,Virtici,1,1,https://ror.org/04r3ghh39,2
+Vision Engineering,Vision Engineering (Italy),1,1,Vision Engineering,1,1,https://ror.org/0056qvz32,2

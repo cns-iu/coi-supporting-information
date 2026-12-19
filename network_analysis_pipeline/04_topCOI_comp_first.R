@@ -1,3 +1,6 @@
+#!/usr/bin/env Rscript
+# Fig. 10: per period, top 30 COI-companies by degree, then the top 30 AA-institutions by weight to them; river plots.
+
 
 suppressPackageStartupMessages({
   library(igraph)
@@ -248,6 +251,7 @@ create_river_plot <- function(node_positions, edge_df, period_name, top_k_label)
     ) +
     scale_fill_manual(
       name = "Node type",
+    breaks = c("COI_only", "Shared", "AA_only"),  # legend in the left-to-right order of the figure (2026-12-18)
       values = c(
         "COI_only" = "#1f77b4",
         "Shared"   = "#2ca02c",
@@ -369,12 +373,17 @@ process_period <- function(df_joined, period_name, years, outdir) {
     return(NULL)
   }
 
-  # 7) Degree + Strength on main component
-  node_degree <- degree(g_main, mode = "all", loops = FALSE)
-  node_degree[is.na(node_degree)] <- 0
-
-  node_strength <- strength(g_main, weights = E(g_main)$weight)
-  node_strength[is.na(node_strength)] <- 0
+  # 7) Degree + strength on the COI-company side only. A shared entity is one node in the graph, so its total degree
+  #    also counts the companies it is linked to as an AA-institution; ranking by total degree would mix the two roles
+  #    (same rule as in 03_topAA_inst_first.R). degree = distinct partners linked as a COI-company (self-links excluded);
+  #    strength = their weight.
+  side_edges <- edge_list %>% filter(AA_institution %in% nodes_main, COI_company %in% nodes_main)
+  deg_tbl <- side_edges %>% filter(AA_institution != COI_company) %>% count(COI_company, name = "d")
+  str_tbl <- side_edges %>% group_by(COI_company) %>% summarise(s = sum(weight), .groups = "drop")
+  node_degree <- setNames(rep(0, length(nodes_main)), nodes_main)
+  node_degree[deg_tbl$COI_company] <- deg_tbl$d
+  node_strength <- setNames(rep(0, length(nodes_main)), nodes_main)
+  node_strength[str_tbl$COI_company] <- str_tbl$s
 
   # 8) Org stats (for total_count tie-break)
   organization_stats <- calculate_org_stats(df_unique)
