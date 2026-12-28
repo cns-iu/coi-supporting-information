@@ -1,16 +1,26 @@
 # The Hidden Backbone of Industry-Academia Ties: A Longitudinal Network Analysis of Conflict of Interest Statements in the Human Reference Atlas Corpus
 
-Code and data for the paper above (Wang, Milojević & Börner; under revision at *Scientometrics*).
+Congcong Wang<sup>1,2</sup>, Staša Milojević<sup>1</sup>, Katy Börner<sup>1,\*</sup>
 
-The paper uses Conflict of Interest (COI) statements as a relational data source for industry-academia ties. An LLM pipeline extracts authors, organizations and relationships from the COI statements in a corpus of 260,855 Human Reference Atlas (HRA) publications and identifies 13,455 publications with industry disclosures (2009–2024). The resulting bipartite network links author-affiliated institutions (AA-institutions) to disclosed companies (COI-companies). Disclosed linkages grew sharply over the period, concentrate in a small set of institutions, and are anchored by a persistent core of multinational pharmaceutical firms and leading academic and medical institutions.
+<sup>1</sup> Indiana University; <sup>2</sup> Beijing University of Technology
+
+\* Corresponding author
+
+---
+
+## Abstract
+
+This study introduces Conflict of Interest (COI) statements as a novel relational data source to map the evolving network of industry-academia ties, connections often missed by conventional indicators such as co-authorship or patent citations. Leveraging a corpus of 260,855 biomedical publications from the Human Reference Atlas (HRA), we employ a Large Language Model (LLM) pipeline, validated against a manually annotated gold standard, to extract and link entities, identifying 13,455 publications with explicit industry disclosures between 2009 and 2024. We construct a longitudinal bipartite network linking author-affiliated institutions (AA-institutions) to disclosed commercial entities (COI-companies). Disclosed industry-academia linkages increased sharply over the study period, alongside growth in the corpus and the expanding capture of machine-readable COI statements. Among publications with a captured statement, the share reporting a commercial disclosure remained broadly stable, while disclosing publications contained more distinct institution-company pairs. Disclosed linkages were concentrated in a small set of institutions beyond what institutional publication volume alone would predict. The network is anchored by a persistent core of multinational pharmaceutical firms and leading academic and medical institutions, and includes "shared entities", companies that appear both as author affiliations and as disclosed sponsors. These findings show how COI statements can provide a timely, complementary indicator of disclosed industry ties for the Science of Science.
 
 ## Workflow
 
-<p align="center">
- <img src="vis/fig1_pipeline.png" alt="Three-phase pipeline for constructing the COI-company–AA-institution linkage network" width="900"/>
-</p>
+The pipeline has three phases (Fig. 1 of the paper):
 
-*Fig. 1 of the paper. This repository covers Phases II and III.*
+- **Phase I: Data filtering.** COI statements from PubMed Central are combined with author affiliations from OpenAlex.
+- **Phase II: LLM-based entity and relationship extraction.** An LLM extracts organizations, relationships and authors from the COI statements.
+- **Phase III: Network construction.** A bipartite network links AA-institutions to COI-companies.
+
+This repository covers Phases II and III.
 
 | Workflow | Input | Script | Output |
 |----------|-------|--------|--------|
@@ -27,7 +37,6 @@ The paper uses Conflict of Interest (COI) statements as a relational data source
 ├── coi_extraction_pipeline     # WF1, with a sample of 44 COI statements
 ├── author_match_pipeline       # WF2, code only
 ├── network_analysis_pipeline   # WF3, WF4 and the final network data
-├── vis                         # Fig. 1
 ```
 
 Each directory has its own README with inputs, outputs and usage.
