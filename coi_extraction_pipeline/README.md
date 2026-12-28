@@ -69,7 +69,7 @@ Copy `.env.example` to `.env` and fill in these values. The model (gpt-oss-120b)
 ### Required Python Packages
 
 ```bash
-pip install openai requests tqdm sentence-transformers rapidfuzz cleanco numpy python-dotenv
+pip install openai requests tqdm ddgs sentence-transformers rapidfuzz cleanco numpy python-dotenv
 ```
 
 ## Project Structure

@@ -56,7 +56,7 @@ Rscript 04_topCOI_comp_first.R
 
 ## Requirements
 
-- Python 3.8+. Packages are listed in `coi_extraction_pipeline/requirements.txt` and `author_match_pipeline/requirements.txt`; `network_analysis_pipeline` needs only pandas.
+- Python 3.10+. Packages are listed in `coi_extraction_pipeline/requirements.txt` and `author_match_pipeline/requirements.txt`; `network_analysis_pipeline` needs only pandas.
 - R 4.0+ with igraph, dplyr, ggplot2, ggrepel and ggnewscale
 
 ## Citation
